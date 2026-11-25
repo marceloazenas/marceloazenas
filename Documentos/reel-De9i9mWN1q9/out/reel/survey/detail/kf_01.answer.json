@@ -1,0 +1,10 @@
+{"filled": true, "look": "live_action .9",
+ "shots": {
+  "shot_001": {"frames": {"00":"first","02":"enter .8","04":"last"}},
+  "shot_007": {"look": "live_action .6", "frames": {"00":"first","01":"framing .7"}},
+  "shot_008": {"look": "film_footage .8"}, "shot_009": {"look": "film_footage .8"}, "shot_010": {"look": "film_footage .8"},
+  "shot_011": {"look": "film_footage .8"}, "shot_012": {"look": "film_footage .7"},
+  "shot_013": {"frames": {"00":"first","01":"move_end .7","03":"enter .8","04":"last"}},
+  "shot_014": {"frames": {"00":"first","01":"framing .8","02":"enter .7","05":"enter .8","08":"last"}, "missing": ["00-01"]},
+  "shot_015": {"frames": {"00":"first","03":"enter .8","05":"last"}}
+ }}

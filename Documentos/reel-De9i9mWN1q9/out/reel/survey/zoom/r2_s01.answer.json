@@ -1,0 +1,4 @@
+{"filled": true,
+ "scenes": {"r2_01":"00 grille logo with text, 02 blue body logo, 05 wheel hub logo","r2_02":"00 blue SUV taillight, 08 whip blur","r2_03":"00 gear shifter hand, 08 SUV on road 7 SEATER","r2_04":"00 SUV front 7 SEATER, 04 SUV rear 7 SEATER","r2_05":"00 man walking past SUV GREAT PRICE, 10 white flash","r2_06":"00 headlight close-up, 07 dark whip blur"},
+ "gaps": {"r2_01.01":"cut","r2_01.04":"cut","r2_02.07":"transition whip .7","r2_02.08":"transition whip .6","r2_03.06":"busy .6","r2_03.07":"cut","r2_04.03":"cut .85","r2_05.09":"transition fade .6","r2_06.06":"transition whip .7","r2_06.07":"transition whip .6"}
+}

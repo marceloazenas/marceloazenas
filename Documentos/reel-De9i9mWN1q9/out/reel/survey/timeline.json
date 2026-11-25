@@ -1,0 +1,3067 @@
+{
+  "version": 4,
+  "source": {
+    "path": "reel.mp4",
+    "duration": 57.32,
+    "size": [
+      1440,
+      1080
+    ],
+    "fps": 25.0
+  },
+  "rounds": 2,
+  "shots_estimate": {
+    "answer": 62,
+    "range": [
+      55,
+      72
+    ]
+  },
+  "shots": 68,
+  "cuts": [
+    {
+      "t": 1.6,
+      "frame": 40,
+      "kind": "cut",
+      "span": [
+        1.6,
+        1.6
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 2.6,
+      "frame": 65,
+      "kind": "cut",
+      "span": [
+        2.6,
+        2.6
+      ],
+      "p": 0.8,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 2.68,
+      "frame": 67,
+      "kind": "cut",
+      "span": [
+        2.68,
+        2.68
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 2.8,
+      "frame": 70,
+      "kind": "cut",
+      "span": [
+        2.8,
+        2.8
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 2.92,
+      "frame": 73,
+      "kind": "cut",
+      "span": [
+        2.92,
+        2.92
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 3.04,
+      "frame": 76,
+      "kind": "cut",
+      "span": [
+        3.04,
+        3.04
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 3.4,
+      "frame": 85,
+      "kind": "zoom",
+      "span": [
+        3.36,
+        3.44
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 4.36,
+      "frame": 109,
+      "kind": "cut",
+      "span": [
+        4.36,
+        4.36
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 5.16,
+      "frame": 129,
+      "kind": "cut",
+      "span": [
+        5.16,
+        5.16
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 6.0,
+      "frame": 150,
+      "kind": "cut",
+      "span": [
+        6.0,
+        6.0
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 7.0,
+      "frame": 175,
+      "kind": "cut",
+      "span": [
+        7.0,
+        7.0
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 7.92,
+      "frame": 198,
+      "kind": "slide",
+      "span": [
+        7.72,
+        8.04
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 9.48,
+      "frame": 237,
+      "kind": "cut",
+      "span": [
+        9.48,
+        9.48
+      ],
+      "p": 0.7,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 12.8,
+      "frame": 320,
+      "kind": "cut",
+      "span": [
+        12.8,
+        12.8
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 14.36,
+      "frame": 359,
+      "kind": "cut",
+      "span": [
+        14.36,
+        14.36
+      ],
+      "p": 0.8,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 14.72,
+      "frame": 368,
+      "kind": "cut",
+      "span": [
+        14.72,
+        14.72
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 15.72,
+      "frame": 393,
+      "kind": "whip",
+      "span": [
+        15.68,
+        15.76
+      ],
+      "p": 0.65,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 15.84,
+      "frame": 396,
+      "kind": "cut",
+      "span": [
+        15.84,
+        15.84
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 16.28,
+      "frame": 407,
+      "kind": "cut",
+      "span": [
+        16.28,
+        16.28
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 16.76,
+      "frame": 419,
+      "kind": "cut",
+      "span": [
+        16.76,
+        16.76
+      ],
+      "p": 0.85,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 17.12,
+      "frame": 428,
+      "kind": "cut",
+      "span": [
+        17.12,
+        17.12
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 18.08,
+      "frame": 452,
+      "kind": "fade",
+      "span": [
+        18.04,
+        18.08
+      ],
+      "p": 0.6,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 18.24,
+      "frame": 456,
+      "kind": "cut",
+      "span": [
+        18.24,
+        18.24
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 19.04,
+      "frame": 476,
+      "kind": "cut",
+      "span": [
+        19.04,
+        19.04
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 20.16,
+      "frame": 504,
+      "kind": "whip",
+      "span": [
+        20.12,
+        20.2
+      ],
+      "p": 0.65,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 20.4,
+      "frame": 510,
+      "kind": "zoom",
+      "span": [
+        20.36,
+        20.84
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 21.28,
+      "frame": 532,
+      "kind": "cut",
+      "span": [
+        21.28,
+        21.28
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 22.28,
+      "frame": 557,
+      "kind": "cut",
+      "span": [
+        22.28,
+        22.28
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 23.24,
+      "frame": 581,
+      "kind": "cut",
+      "span": [
+        23.24,
+        23.24
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 23.8,
+      "frame": 595,
+      "kind": "cut",
+      "span": [
+        23.8,
+        23.8
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 24.48,
+      "frame": 612,
+      "kind": "blur",
+      "span": [
+        24.36,
+        24.84
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 24.88,
+      "frame": 622,
+      "kind": "cut",
+      "span": [
+        24.88,
+        24.88
+      ],
+      "p": 0.761,
+      "by": "tool"
+    },
+    {
+      "t": 25.36,
+      "frame": 634,
+      "kind": "cut",
+      "span": [
+        25.36,
+        25.36
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 25.76,
+      "frame": 644,
+      "kind": "cut",
+      "span": [
+        25.76,
+        25.76
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 26.32,
+      "frame": 658,
+      "kind": "cut",
+      "span": [
+        26.32,
+        26.32
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 27.12,
+      "frame": 678,
+      "kind": "cut",
+      "span": [
+        27.12,
+        27.12
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 27.92,
+      "frame": 698,
+      "kind": "cut",
+      "span": [
+        27.92,
+        27.92
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 28.64,
+      "frame": 716,
+      "kind": "whip",
+      "span": [
+        28.56,
+        28.64
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 29.04,
+      "frame": 726,
+      "kind": "cut",
+      "span": [
+        29.04,
+        29.04
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 30.16,
+      "frame": 754,
+      "kind": "cut",
+      "span": [
+        30.16,
+        30.16
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 31.6,
+      "frame": 790,
+      "kind": "cut",
+      "span": [
+        31.6,
+        31.6
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 32.44,
+      "frame": 811,
+      "kind": "whip",
+      "span": [
+        32.4,
+        32.44
+      ],
+      "p": 0.7,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 32.52,
+      "frame": 813,
+      "kind": "cut",
+      "span": [
+        32.52,
+        32.52
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 33.2,
+      "frame": 830,
+      "kind": "cut",
+      "span": [
+        33.2,
+        33.2
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 34.2,
+      "frame": 855,
+      "kind": "cut",
+      "span": [
+        34.2,
+        34.2
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 35.52,
+      "frame": 888,
+      "kind": "cut",
+      "span": [
+        35.52,
+        35.52
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 36.24,
+      "frame": 906,
+      "kind": "whip",
+      "span": [
+        36.2,
+        36.24
+      ],
+      "p": 0.7,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 36.32,
+      "frame": 908,
+      "kind": "cut",
+      "span": [
+        36.32,
+        36.32
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 37.32,
+      "frame": 933,
+      "kind": "cut",
+      "span": [
+        37.32,
+        37.32
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 38.08,
+      "frame": 952,
+      "kind": "cut",
+      "span": [
+        38.08,
+        38.08
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 38.64,
+      "frame": 966,
+      "kind": "blur",
+      "span": [
+        38.6,
+        38.68
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 39.8,
+      "frame": 995,
+      "kind": "cut",
+      "span": [
+        39.8,
+        39.8
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 42.36,
+      "frame": 1059,
+      "kind": "cut",
+      "span": [
+        42.36,
+        42.36
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 42.48,
+      "frame": 1062,
+      "kind": "cut",
+      "span": [
+        42.48,
+        42.48
+      ],
+      "p": 0.8,
+      "by": "survey",
+      "round": 3
+    },
+    {
+      "t": 43.36,
+      "frame": 1084,
+      "kind": "cut",
+      "span": [
+        43.36,
+        43.36
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 43.64,
+      "frame": 1091,
+      "kind": "cut",
+      "span": [
+        43.64,
+        43.64
+      ],
+      "p": 0.6,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 44.48,
+      "frame": 1112,
+      "kind": "wipe",
+      "span": [
+        44.28,
+        44.72
+      ],
+      "p": 1.0,
+      "by": "survey+tool",
+      "round": 1
+    },
+    {
+      "t": 45.36,
+      "frame": 1134,
+      "kind": "cut",
+      "span": [
+        45.36,
+        45.36
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 45.8,
+      "frame": 1145,
+      "kind": "cut",
+      "span": [
+        45.8,
+        45.8
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 46.84,
+      "frame": 1171,
+      "kind": "cut",
+      "span": [
+        46.84,
+        46.84
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 47.44,
+      "frame": 1186,
+      "kind": "cut",
+      "span": [
+        47.44,
+        47.44
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 48.04,
+      "frame": 1201,
+      "kind": "cut",
+      "span": [
+        48.04,
+        48.04
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 48.64,
+      "frame": 1216,
+      "kind": "cut",
+      "span": [
+        48.64,
+        48.64
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 49.68,
+      "frame": 1242,
+      "kind": "cut",
+      "span": [
+        49.68,
+        49.68
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 51.04,
+      "frame": 1276,
+      "kind": "cut",
+      "span": [
+        51.04,
+        51.04
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 52.6,
+      "frame": 1315,
+      "kind": "cut",
+      "span": [
+        52.6,
+        52.6
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 55.12,
+      "frame": 1378,
+      "kind": "cut",
+      "span": [
+        55.12,
+        55.12
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    }
+  ],
+  "busy": [
+    [
+      3.44,
+      3.68
+    ],
+    [
+      4.4,
+      4.72
+    ],
+    [
+      4.72,
+      5.0
+    ],
+    [
+      7.24,
+      7.68
+    ],
+    [
+      8.04,
+      8.56
+    ],
+    [
+      9.64,
+      10.2
+    ],
+    [
+      10.84,
+      11.52
+    ],
+    [
+      13.28,
+      13.96
+    ],
+    [
+      16.2,
+      16.24
+    ],
+    [
+      17.2,
+      17.68
+    ],
+    [
+      19.2,
+      19.88
+    ],
+    [
+      20.2,
+      20.36
+    ],
+    [
+      23.8,
+      24.08
+    ],
+    [
+      24.48,
+      24.72
+    ],
+    [
+      27.92,
+      28.4
+    ],
+    [
+      28.64,
+      28.96
+    ],
+    [
+      30.92,
+      31.44
+    ],
+    [
+      31.6,
+      32.08
+    ],
+    [
+      32.44,
+      32.48
+    ],
+    [
+      36.56,
+      37.24
+    ],
+    [
+      38.68,
+      38.92
+    ],
+    [
+      38.92,
+      39.52
+    ],
+    [
+      40.8,
+      41.56
+    ],
+    [
+      42.6,
+      43.04
+    ],
+    [
+      43.84,
+      43.88
+    ],
+    [
+      44.04,
+      44.08
+    ],
+    [
+      48.8,
+      49.56
+    ],
+    [
+      49.8,
+      50.36
+    ],
+    [
+      50.36,
+      50.96
+    ],
+    [
+      51.24,
+      51.88
+    ],
+    [
+      51.88,
+      52.44
+    ]
+  ],
+  "scene_names": [
+    {
+      "t": 2.6,
+      "name": "grille logo with text"
+    },
+    {
+      "t": 2.68,
+      "name": "blue body logo"
+    },
+    {
+      "t": 2.8,
+      "name": "wheel hub logo"
+    },
+    {
+      "t": 15.4,
+      "name": "blue SUV taillight"
+    },
+    {
+      "t": 15.72,
+      "name": "whip blur"
+    },
+    {
+      "t": 15.96,
+      "name": "gear shifter hand"
+    },
+    {
+      "t": 16.28,
+      "name": "SUV on road 7 SEATER"
+    },
+    {
+      "t": 16.6,
+      "name": "SUV front 7 SEATER"
+    },
+    {
+      "t": 16.76,
+      "name": "SUV rear 7 SEATER"
+    },
+    {
+      "t": 17.68,
+      "name": "man walking past SUV GREAT PRICE"
+    },
+    {
+      "t": 18.08,
+      "name": "white flash"
+    },
+    {
+      "t": 19.88,
+      "name": "headlight close-up"
+    },
+    {
+      "t": 20.16,
+      "name": "dark whip blur"
+    },
+    {
+      "t": 32.08,
+      "name": "two SUVs wide 7 SEATER"
+    },
+    {
+      "t": 32.44,
+      "name": "whip blur close"
+    },
+    {
+      "t": 36.0,
+      "name": "SUV wide trees"
+    },
+    {
+      "t": 36.24,
+      "name": "whip blur"
+    },
+    {
+      "t": 42.44,
+      "name": "blue whip blur"
+    },
+    {
+      "t": 42.48,
+      "name": "drive mode knob"
+    },
+    {
+      "t": 43.72,
+      "name": "dashboard drive-mode screen NORMAL"
+    }
+  ],
+  "rhythm": {
+    "shot_lengths": [
+      1.6,
+      1.0,
+      0.08,
+      0.12,
+      0.12,
+      0.12,
+      0.36,
+      0.96,
+      0.8,
+      0.84,
+      1.0,
+      0.92,
+      1.56,
+      3.32,
+      1.56,
+      0.36,
+      1.0,
+      0.12,
+      0.44,
+      0.48,
+      0.36,
+      0.96,
+      0.16,
+      0.8,
+      1.12,
+      0.24,
+      0.88,
+      1.0,
+      0.96,
+      0.56,
+      0.68,
+      0.4,
+      0.48,
+      0.4,
+      0.56,
+      0.8,
+      0.8,
+      0.72,
+      0.4,
+      1.12,
+      1.44,
+      0.84,
+      0.08,
+      0.68,
+      1.0,
+      1.32,
+      0.72,
+      0.08,
+      1.0,
+      0.76,
+      0.56,
+      1.16,
+      2.56,
+      0.12,
+      0.88,
+      0.28,
+      0.84,
+      0.88,
+      0.44,
+      1.04,
+      0.6,
+      0.6,
+      0.6,
+      1.04,
+      1.36,
+      1.56,
+      2.52,
+      2.2
+    ],
+    "mean_shot_s": 0.843,
+    "cuts_per_min": 70.1,
+    "change_step_s": 0.25,
+    "change": [
+      0.07,
+      0.08,
+      0.07,
+      0.09,
+      0.1,
+      0.1,
+      0.66,
+      0.08,
+      0.08,
+      0.08,
+      0.8,
+      0.8,
+      0.67,
+      0.81,
+      0.34,
+      0.25,
+      0.24,
+      0.74,
+      0.31,
+      0.53,
+      0.91,
+      0.07,
+      0.07,
+      0.11,
+      0.63,
+      0.17,
+      0.14,
+      0.14,
+      0.84,
+      0.29,
+      0.23,
+      0.36,
+      0.24,
+      0.16,
+      0.18,
+      0.2,
+      0.21,
+      0.67,
+      0.93,
+      0.12,
+      0.12,
+      0.12,
+      0.1,
+      0.14,
+      0.08,
+      0.06,
+      0.08,
+      0.09,
+      0.09,
+      0.06,
+      0.05,
+      0.65,
+      0.04,
+      0.05,
+      0.12,
+      0.12,
+      0.11,
+      0.12,
+      0.62,
+      0.29,
+      0.11,
+      0.04,
+      0.72,
+      0.8,
+      0.29,
+      0.77,
+      0.14,
+      0.53,
+      0.7,
+      0.17,
+      0.22,
+      0.15,
+      0.59,
+      0.6,
+      0.09,
+      0.08,
+      0.7,
+      0.1,
+      0.1,
+      0.08,
+      0.84,
+      0.94,
+      0.35,
+      0.12,
+      0.04,
+      0.66,
+      0.08,
+      0.07,
+      0.06,
+      0.74,
+      0.08,
+      0.08,
+      0.11,
+      0.69,
+      0.09,
+      0.87,
+      0.15,
+      0.33,
+      0.82,
+      0.76,
+      0.21,
+      0.52,
+      0.14,
+      0.72,
+      0.04,
+      0.93,
+      0.18,
+      0.15,
+      0.86,
+      0.11,
+      0.13,
+      0.59,
+      0.05,
+      0.25,
+      0.8,
+      0.09,
+      0.58,
+      0.08,
+      0.09,
+      0.08,
+      0.82,
+      0.03,
+      0.06,
+      0.28,
+      0.06,
+      0.78,
+      0.89,
+      0.08,
+      0.07,
+      0.75,
+      0.9,
+      0.07,
+      0.69,
+      0.14,
+      0.11,
+      0.15,
+      0.79,
+      0.08,
+      0.07,
+      0.08,
+      0.09,
+      0.07,
+      0.77,
+      0.04,
+      0.04,
+      0.97,
+      0.09,
+      0.09,
+      0.08,
+      0.87,
+      0.09,
+      0.06,
+      0.65,
+      0.13,
+      0.79,
+      0.41,
+      0.12,
+      0.13,
+      0.1,
+      0.94,
+      0.07,
+      0.09,
+      0.28,
+      0.11,
+      0.06,
+      0.05,
+      0.04,
+      0.03,
+      0.04,
+      0.96,
+      0.92,
+      0.25,
+      0.09,
+      0.88,
+      0.2,
+      0.31,
+      0.28,
+      0.21,
+      0.29,
+      0.1,
+      0.08,
+      0.86,
+      0.1,
+      0.43,
+      0.05,
+      0.05,
+      0.07,
+      0.87,
+      0.1,
+      0.69,
+      0.04,
+      0.04,
+      0.75,
+      0.09,
+      0.69,
+      0.06,
+      0.07,
+      0.06,
+      0.68,
+      0.16,
+      0.17,
+      0.13,
+      0.13,
+      0.12,
+      0.61,
+      0.1,
+      0.1,
+      0.11,
+      0.14,
+      0.17,
+      0.8,
+      0.05,
+      0.05,
+      0.06,
+      0.06,
+      0.05,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.73,
+      0.04,
+      0.04,
+      0.03,
+      0.03,
+      0.03,
+      0.04,
+      0.04,
+      0.03,
+      0.03
+    ]
+  },
+  "keyframes": {
+    "1": [
+      {
+        "frame": 0,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 0.0
+      },
+      {
+        "frame": 24,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 0.96
+      },
+      {
+        "frame": 39,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 1.56
+      }
+    ],
+    "2": [
+      {
+        "frame": 40,
+        "role": "first",
+        "by": "tool",
+        "t": 1.6
+      },
+      {
+        "frame": 52,
+        "role": "change",
+        "by": "tool",
+        "t": 2.08
+      },
+      {
+        "frame": 54,
+        "role": "change",
+        "by": "tool",
+        "t": 2.16
+      },
+      {
+        "frame": 63,
+        "role": "change",
+        "by": "tool",
+        "t": 2.52
+      },
+      {
+        "frame": 64,
+        "role": "last",
+        "by": "tool",
+        "t": 2.56
+      }
+    ],
+    "3": [
+      {
+        "frame": 65,
+        "role": "first",
+        "by": "tool",
+        "t": 2.6
+      },
+      {
+        "frame": 66,
+        "role": "last",
+        "by": "tool",
+        "t": 2.64
+      }
+    ],
+    "4": [
+      {
+        "frame": 67,
+        "role": "first",
+        "by": "tool",
+        "t": 2.68
+      }
+    ],
+    "5": [
+      {
+        "frame": 70,
+        "role": "first",
+        "by": "tool",
+        "t": 2.8
+      }
+    ],
+    "6": [
+      {
+        "frame": 73,
+        "role": "first",
+        "by": "tool",
+        "t": 2.92
+      }
+    ],
+    "7": [
+      {
+        "frame": 76,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 3.04
+      },
+      {
+        "frame": 84,
+        "role": "framing",
+        "p": 0.7,
+        "by": "ai",
+        "t": 3.36
+      }
+    ],
+    "8": [
+      {
+        "frame": 85,
+        "role": "first",
+        "by": "tool",
+        "t": 3.4
+      },
+      {
+        "frame": 97,
+        "role": "change",
+        "by": "tool",
+        "t": 3.88
+      },
+      {
+        "frame": 107,
+        "role": "change",
+        "by": "tool",
+        "t": 4.28
+      },
+      {
+        "frame": 108,
+        "role": "last",
+        "by": "tool",
+        "t": 4.32
+      }
+    ],
+    "9": [
+      {
+        "frame": 109,
+        "role": "first",
+        "by": "tool",
+        "t": 4.36
+      },
+      {
+        "frame": 121,
+        "role": "change",
+        "by": "tool",
+        "t": 4.84
+      },
+      {
+        "frame": 127,
+        "role": "change",
+        "by": "tool",
+        "t": 5.08
+      },
+      {
+        "frame": 128,
+        "role": "last",
+        "by": "tool",
+        "t": 5.12
+      }
+    ],
+    "10": [
+      {
+        "frame": 129,
+        "role": "first",
+        "by": "tool",
+        "t": 5.16
+      },
+      {
+        "frame": 142,
+        "role": "change",
+        "by": "tool",
+        "t": 5.68
+      },
+      {
+        "frame": 148,
+        "role": "change",
+        "by": "tool",
+        "t": 5.92
+      },
+      {
+        "frame": 149,
+        "role": "last",
+        "by": "tool",
+        "t": 5.96
+      }
+    ],
+    "11": [
+      {
+        "frame": 150,
+        "role": "first",
+        "by": "tool",
+        "t": 6.0
+      },
+      {
+        "frame": 162,
+        "role": "change",
+        "by": "tool",
+        "t": 6.48
+      },
+      {
+        "frame": 173,
+        "role": "change",
+        "by": "tool",
+        "t": 6.92
+      },
+      {
+        "frame": 174,
+        "role": "last",
+        "by": "tool",
+        "t": 6.96
+      }
+    ],
+    "12": [
+      {
+        "frame": 175,
+        "role": "first",
+        "by": "tool",
+        "t": 7.0
+      },
+      {
+        "frame": 187,
+        "role": "change",
+        "by": "tool",
+        "t": 7.48
+      },
+      {
+        "frame": 196,
+        "role": "change",
+        "by": "tool",
+        "t": 7.84
+      },
+      {
+        "frame": 197,
+        "role": "last",
+        "by": "tool",
+        "t": 7.88
+      }
+    ],
+    "13": [
+      {
+        "frame": 198,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 7.92
+      },
+      {
+        "frame": 210,
+        "role": "move_end",
+        "p": 0.7,
+        "by": "ai",
+        "t": 8.4
+      },
+      {
+        "frame": 235,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 9.4
+      },
+      {
+        "frame": 236,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 9.44
+      }
+    ],
+    "14": [
+      {
+        "frame": 237,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 9.48
+      },
+      {
+        "frame": 248,
+        "role": "missed",
+        "by": "ai+tool",
+        "t": 9.92
+      },
+      {
+        "frame": 249,
+        "role": "framing",
+        "p": 0.8,
+        "by": "ai",
+        "t": 9.96
+      },
+      {
+        "frame": 261,
+        "role": "enter",
+        "p": 0.7,
+        "by": "ai",
+        "t": 10.44
+      },
+      {
+        "frame": 297,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 11.88
+      },
+      {
+        "frame": 319,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 12.76
+      }
+    ],
+    "15": [
+      {
+        "frame": 320,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 12.8
+      },
+      {
+        "frame": 347,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 13.88
+      },
+      {
+        "frame": 358,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 14.32
+      }
+    ],
+    "16": [
+      {
+        "frame": 359,
+        "role": "first",
+        "by": "tool",
+        "t": 14.36
+      },
+      {
+        "frame": 366,
+        "role": "change",
+        "by": "tool",
+        "t": 14.64
+      },
+      {
+        "frame": 367,
+        "role": "last",
+        "by": "tool",
+        "t": 14.68
+      }
+    ],
+    "17": [
+      {
+        "frame": 368,
+        "role": "first",
+        "by": "tool",
+        "t": 14.72
+      },
+      {
+        "frame": 380,
+        "role": "change",
+        "by": "tool",
+        "t": 15.2
+      },
+      {
+        "frame": 391,
+        "role": "change",
+        "by": "tool",
+        "t": 15.64
+      },
+      {
+        "frame": 392,
+        "role": "last",
+        "by": "tool",
+        "t": 15.68
+      }
+    ],
+    "18": [
+      {
+        "frame": 393,
+        "role": "first",
+        "by": "tool",
+        "t": 15.72
+      },
+      {
+        "frame": 394,
+        "role": "change",
+        "by": "tool",
+        "t": 15.76
+      },
+      {
+        "frame": 395,
+        "role": "last",
+        "by": "tool",
+        "t": 15.8
+      }
+    ],
+    "19": [
+      {
+        "frame": 396,
+        "role": "first",
+        "by": "tool",
+        "t": 15.84
+      },
+      {
+        "frame": 405,
+        "role": "change",
+        "by": "tool",
+        "t": 16.2
+      },
+      {
+        "frame": 406,
+        "role": "last",
+        "by": "tool",
+        "t": 16.24
+      }
+    ],
+    "20": [
+      {
+        "frame": 407,
+        "role": "first",
+        "by": "tool",
+        "t": 16.28
+      },
+      {
+        "frame": 417,
+        "role": "change",
+        "by": "tool",
+        "t": 16.68
+      },
+      {
+        "frame": 418,
+        "role": "last",
+        "by": "tool",
+        "t": 16.72
+      }
+    ],
+    "21": [
+      {
+        "frame": 419,
+        "role": "first",
+        "by": "tool",
+        "t": 16.76
+      },
+      {
+        "frame": 426,
+        "role": "change",
+        "by": "tool",
+        "t": 17.04
+      },
+      {
+        "frame": 427,
+        "role": "last",
+        "by": "tool",
+        "t": 17.08
+      }
+    ],
+    "22": [
+      {
+        "frame": 428,
+        "role": "first",
+        "by": "tool",
+        "t": 17.12
+      },
+      {
+        "frame": 440,
+        "role": "change",
+        "by": "tool",
+        "t": 17.6
+      },
+      {
+        "frame": 450,
+        "role": "change",
+        "by": "tool",
+        "t": 18.0
+      },
+      {
+        "frame": 451,
+        "role": "last",
+        "by": "tool",
+        "t": 18.04
+      }
+    ],
+    "23": [
+      {
+        "frame": 452,
+        "role": "first",
+        "by": "tool",
+        "t": 18.08
+      },
+      {
+        "frame": 454,
+        "role": "change",
+        "by": "tool",
+        "t": 18.16
+      },
+      {
+        "frame": 455,
+        "role": "last",
+        "by": "tool",
+        "t": 18.2
+      }
+    ],
+    "24": [
+      {
+        "frame": 456,
+        "role": "first",
+        "by": "tool",
+        "t": 18.24
+      },
+      {
+        "frame": 468,
+        "role": "change",
+        "by": "tool",
+        "t": 18.72
+      },
+      {
+        "frame": 474,
+        "role": "change",
+        "by": "tool",
+        "t": 18.96
+      },
+      {
+        "frame": 475,
+        "role": "last",
+        "by": "tool",
+        "t": 19.0
+      }
+    ],
+    "25": [
+      {
+        "frame": 476,
+        "role": "first",
+        "by": "tool",
+        "t": 19.04
+      },
+      {
+        "frame": 488,
+        "role": "change",
+        "by": "tool",
+        "t": 19.52
+      },
+      {
+        "frame": 502,
+        "role": "change",
+        "by": "tool",
+        "t": 20.08
+      },
+      {
+        "frame": 503,
+        "role": "last",
+        "by": "tool",
+        "t": 20.12
+      }
+    ],
+    "26": [
+      {
+        "frame": 504,
+        "role": "first",
+        "by": "tool",
+        "t": 20.16
+      },
+      {
+        "frame": 508,
+        "role": "change",
+        "by": "tool",
+        "t": 20.32
+      },
+      {
+        "frame": 509,
+        "role": "last",
+        "by": "tool",
+        "t": 20.36
+      }
+    ],
+    "27": [
+      {
+        "frame": 510,
+        "role": "first",
+        "by": "tool",
+        "t": 20.4
+      },
+      {
+        "frame": 525,
+        "role": "change",
+        "by": "tool",
+        "t": 21.0
+      },
+      {
+        "frame": 531,
+        "role": "last",
+        "by": "tool",
+        "t": 21.24
+      }
+    ],
+    "28": [
+      {
+        "frame": 532,
+        "role": "first",
+        "by": "tool",
+        "t": 21.28
+      },
+      {
+        "frame": 544,
+        "role": "change",
+        "by": "tool",
+        "t": 21.76
+      },
+      {
+        "frame": 555,
+        "role": "change",
+        "by": "tool",
+        "t": 22.2
+      },
+      {
+        "frame": 556,
+        "role": "last",
+        "by": "tool",
+        "t": 22.24
+      }
+    ],
+    "29": [
+      {
+        "frame": 557,
+        "role": "first",
+        "by": "tool",
+        "t": 22.28
+      },
+      {
+        "frame": 569,
+        "role": "change",
+        "by": "tool",
+        "t": 22.76
+      },
+      {
+        "frame": 579,
+        "role": "change",
+        "by": "tool",
+        "t": 23.16
+      },
+      {
+        "frame": 580,
+        "role": "last",
+        "by": "tool",
+        "t": 23.2
+      }
+    ],
+    "30": [
+      {
+        "frame": 581,
+        "role": "first",
+        "by": "tool",
+        "t": 23.24
+      },
+      {
+        "frame": 593,
+        "role": "change",
+        "by": "tool",
+        "t": 23.72
+      },
+      {
+        "frame": 594,
+        "role": "last",
+        "by": "tool",
+        "t": 23.76
+      }
+    ],
+    "31": [
+      {
+        "frame": 595,
+        "role": "first",
+        "by": "tool",
+        "t": 23.8
+      },
+      {
+        "frame": 610,
+        "role": "change",
+        "by": "tool",
+        "t": 24.4
+      },
+      {
+        "frame": 611,
+        "role": "last",
+        "by": "tool",
+        "t": 24.44
+      }
+    ],
+    "32": [
+      {
+        "frame": 612,
+        "role": "first",
+        "by": "tool",
+        "t": 24.48
+      },
+      {
+        "frame": 620,
+        "role": "change",
+        "by": "tool",
+        "t": 24.8
+      },
+      {
+        "frame": 621,
+        "role": "last",
+        "by": "tool",
+        "t": 24.84
+      }
+    ],
+    "33": [
+      {
+        "frame": 622,
+        "role": "first",
+        "by": "tool",
+        "t": 24.88
+      },
+      {
+        "frame": 632,
+        "role": "change",
+        "by": "tool",
+        "t": 25.28
+      },
+      {
+        "frame": 633,
+        "role": "last",
+        "by": "tool",
+        "t": 25.32
+      }
+    ],
+    "34": [
+      {
+        "frame": 634,
+        "role": "first",
+        "by": "tool",
+        "t": 25.36
+      },
+      {
+        "frame": 642,
+        "role": "change",
+        "by": "tool",
+        "t": 25.68
+      },
+      {
+        "frame": 643,
+        "role": "last",
+        "by": "tool",
+        "t": 25.72
+      }
+    ],
+    "35": [
+      {
+        "frame": 644,
+        "role": "first",
+        "by": "tool",
+        "t": 25.76
+      },
+      {
+        "frame": 645,
+        "role": "change",
+        "by": "tool",
+        "t": 25.8
+      },
+      {
+        "frame": 656,
+        "role": "change",
+        "by": "tool",
+        "t": 26.24
+      },
+      {
+        "frame": 657,
+        "role": "last",
+        "by": "tool",
+        "t": 26.28
+      }
+    ],
+    "36": [
+      {
+        "frame": 658,
+        "role": "first",
+        "by": "tool",
+        "t": 26.32
+      },
+      {
+        "frame": 671,
+        "role": "change",
+        "by": "tool",
+        "t": 26.84
+      },
+      {
+        "frame": 676,
+        "role": "change",
+        "by": "tool",
+        "t": 27.04
+      },
+      {
+        "frame": 677,
+        "role": "last",
+        "by": "tool",
+        "t": 27.08
+      }
+    ],
+    "37": [
+      {
+        "frame": 678,
+        "role": "first",
+        "by": "tool",
+        "t": 27.12
+      },
+      {
+        "frame": 690,
+        "role": "change",
+        "by": "tool",
+        "t": 27.6
+      },
+      {
+        "frame": 695,
+        "role": "change",
+        "by": "tool",
+        "t": 27.8
+      },
+      {
+        "frame": 697,
+        "role": "last",
+        "by": "tool",
+        "t": 27.88
+      }
+    ],
+    "38": [
+      {
+        "frame": 698,
+        "role": "first",
+        "by": "tool",
+        "t": 27.92
+      },
+      {
+        "frame": 714,
+        "role": "change",
+        "by": "tool",
+        "t": 28.56
+      },
+      {
+        "frame": 715,
+        "role": "last",
+        "by": "tool",
+        "t": 28.6
+      }
+    ],
+    "39": [
+      {
+        "frame": 716,
+        "role": "first",
+        "by": "tool",
+        "t": 28.64
+      },
+      {
+        "frame": 723,
+        "role": "change",
+        "by": "tool",
+        "t": 28.92
+      },
+      {
+        "frame": 725,
+        "role": "last",
+        "by": "tool",
+        "t": 29.0
+      }
+    ],
+    "40": [
+      {
+        "frame": 726,
+        "role": "first",
+        "by": "tool",
+        "t": 29.04
+      },
+      {
+        "frame": 738,
+        "role": "change",
+        "by": "tool",
+        "t": 29.52
+      },
+      {
+        "frame": 752,
+        "role": "change",
+        "by": "tool",
+        "t": 30.08
+      },
+      {
+        "frame": 753,
+        "role": "last",
+        "by": "tool",
+        "t": 30.12
+      }
+    ],
+    "41": [
+      {
+        "frame": 754,
+        "role": "first",
+        "by": "tool",
+        "t": 30.16
+      },
+      {
+        "frame": 762,
+        "role": "change",
+        "by": "tool",
+        "t": 30.48
+      },
+      {
+        "frame": 764,
+        "role": "change",
+        "by": "tool",
+        "t": 30.56
+      },
+      {
+        "frame": 777,
+        "role": "change",
+        "by": "tool",
+        "t": 31.08
+      },
+      {
+        "frame": 783,
+        "role": "change",
+        "by": "tool",
+        "t": 31.32
+      },
+      {
+        "frame": 788,
+        "role": "change",
+        "by": "tool",
+        "t": 31.52
+      },
+      {
+        "frame": 789,
+        "role": "last",
+        "by": "tool",
+        "t": 31.56
+      }
+    ],
+    "42": [
+      {
+        "frame": 790,
+        "role": "first",
+        "by": "tool",
+        "t": 31.6
+      },
+      {
+        "frame": 802,
+        "role": "change",
+        "by": "tool",
+        "t": 32.08
+      },
+      {
+        "frame": 809,
+        "role": "change",
+        "by": "tool",
+        "t": 32.36
+      },
+      {
+        "frame": 810,
+        "role": "last",
+        "by": "tool",
+        "t": 32.4
+      }
+    ],
+    "43": [
+      {
+        "frame": 811,
+        "role": "first",
+        "by": "tool",
+        "t": 32.44
+      },
+      {
+        "frame": 812,
+        "role": "last",
+        "by": "tool",
+        "t": 32.48
+      }
+    ],
+    "44": [
+      {
+        "frame": 813,
+        "role": "first",
+        "by": "tool",
+        "t": 32.52
+      },
+      {
+        "frame": 828,
+        "role": "change",
+        "by": "tool",
+        "t": 33.12
+      },
+      {
+        "frame": 829,
+        "role": "last",
+        "by": "tool",
+        "t": 33.16
+      }
+    ],
+    "45": [
+      {
+        "frame": 830,
+        "role": "first",
+        "by": "tool",
+        "t": 33.2
+      },
+      {
+        "frame": 842,
+        "role": "change",
+        "by": "tool",
+        "t": 33.68
+      },
+      {
+        "frame": 853,
+        "role": "change",
+        "by": "tool",
+        "t": 34.12
+      },
+      {
+        "frame": 854,
+        "role": "last",
+        "by": "tool",
+        "t": 34.16
+      }
+    ],
+    "46": [
+      {
+        "frame": 855,
+        "role": "first",
+        "by": "tool",
+        "t": 34.2
+      },
+      {
+        "frame": 868,
+        "role": "change",
+        "by": "tool",
+        "t": 34.72
+      },
+      {
+        "frame": 880,
+        "role": "change",
+        "by": "tool",
+        "t": 35.2
+      },
+      {
+        "frame": 886,
+        "role": "change",
+        "by": "tool",
+        "t": 35.44
+      },
+      {
+        "frame": 887,
+        "role": "last",
+        "by": "tool",
+        "t": 35.48
+      }
+    ],
+    "47": [
+      {
+        "frame": 888,
+        "role": "first",
+        "by": "tool",
+        "t": 35.52
+      },
+      {
+        "frame": 903,
+        "role": "change",
+        "by": "tool",
+        "t": 36.12
+      },
+      {
+        "frame": 905,
+        "role": "last",
+        "by": "tool",
+        "t": 36.2
+      }
+    ],
+    "48": [
+      {
+        "frame": 906,
+        "role": "first",
+        "by": "tool",
+        "t": 36.24
+      },
+      {
+        "frame": 907,
+        "role": "last",
+        "by": "tool",
+        "t": 36.28
+      }
+    ],
+    "49": [
+      {
+        "frame": 908,
+        "role": "first",
+        "by": "tool",
+        "t": 36.32
+      },
+      {
+        "frame": 921,
+        "role": "change",
+        "by": "tool",
+        "t": 36.84
+      },
+      {
+        "frame": 931,
+        "role": "change",
+        "by": "tool",
+        "t": 37.24
+      },
+      {
+        "frame": 932,
+        "role": "last",
+        "by": "tool",
+        "t": 37.28
+      }
+    ],
+    "50": [
+      {
+        "frame": 933,
+        "role": "first",
+        "by": "tool",
+        "t": 37.32
+      },
+      {
+        "frame": 934,
+        "role": "change",
+        "by": "tool",
+        "t": 37.36
+      },
+      {
+        "frame": 950,
+        "role": "change",
+        "by": "tool",
+        "t": 38.0
+      },
+      {
+        "frame": 951,
+        "role": "last",
+        "by": "tool",
+        "t": 38.04
+      }
+    ],
+    "51": [
+      {
+        "frame": 952,
+        "role": "first",
+        "by": "tool",
+        "t": 38.08
+      },
+      {
+        "frame": 964,
+        "role": "change",
+        "by": "tool",
+        "t": 38.56
+      },
+      {
+        "frame": 965,
+        "role": "last",
+        "by": "tool",
+        "t": 38.6
+      }
+    ],
+    "52": [
+      {
+        "frame": 966,
+        "role": "first",
+        "by": "tool",
+        "t": 38.64
+      },
+      {
+        "frame": 978,
+        "role": "change",
+        "by": "tool",
+        "t": 39.12
+      },
+      {
+        "frame": 993,
+        "role": "change",
+        "by": "tool",
+        "t": 39.72
+      },
+      {
+        "frame": 994,
+        "role": "last",
+        "by": "tool",
+        "t": 39.76
+      }
+    ],
+    "53": [
+      {
+        "frame": 995,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 39.8
+      },
+      {
+        "frame": 1007,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 40.28
+      },
+      {
+        "frame": 1019,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 40.76
+      },
+      {
+        "frame": 1057,
+        "role": "move_end",
+        "p": 0.6,
+        "by": "ai",
+        "t": 42.28
+      },
+      {
+        "frame": 1058,
+        "role": "transition_mid",
+        "p": 0.7,
+        "by": "ai",
+        "t": 42.32
+      }
+    ],
+    "54": [
+      {
+        "frame": 1059,
+        "role": "first",
+        "by": "tool",
+        "t": 42.36
+      },
+      {
+        "frame": 1060,
+        "role": "change",
+        "by": "tool",
+        "t": 42.4
+      },
+      {
+        "frame": 1061,
+        "role": "last",
+        "by": "tool",
+        "t": 42.44
+      }
+    ],
+    "55": [
+      {
+        "frame": 1062,
+        "role": "first",
+        "by": "tool",
+        "t": 42.48
+      },
+      {
+        "frame": 1074,
+        "role": "change",
+        "by": "tool",
+        "t": 42.96
+      },
+      {
+        "frame": 1078,
+        "role": "change",
+        "by": "tool",
+        "t": 43.12
+      },
+      {
+        "frame": 1082,
+        "role": "change",
+        "by": "tool",
+        "t": 43.28
+      },
+      {
+        "frame": 1083,
+        "role": "last",
+        "by": "tool",
+        "t": 43.32
+      }
+    ],
+    "56": [
+      {
+        "frame": 1084,
+        "role": "first",
+        "by": "tool",
+        "t": 43.36
+      },
+      {
+        "frame": 1089,
+        "role": "change",
+        "by": "tool",
+        "t": 43.56
+      },
+      {
+        "frame": 1090,
+        "role": "last",
+        "by": "tool",
+        "t": 43.6
+      }
+    ],
+    "57": [
+      {
+        "frame": 1091,
+        "role": "first",
+        "by": "tool",
+        "t": 43.64
+      },
+      {
+        "frame": 1101,
+        "role": "change",
+        "by": "tool",
+        "t": 44.04
+      },
+      {
+        "frame": 1104,
+        "role": "change",
+        "by": "tool",
+        "t": 44.16
+      },
+      {
+        "frame": 1106,
+        "role": "change",
+        "by": "tool",
+        "t": 44.24
+      },
+      {
+        "frame": 1110,
+        "role": "change",
+        "by": "tool",
+        "t": 44.4
+      },
+      {
+        "frame": 1111,
+        "role": "last",
+        "by": "tool",
+        "t": 44.44
+      }
+    ],
+    "58": [
+      {
+        "frame": 1112,
+        "role": "first",
+        "by": "tool",
+        "t": 44.48
+      },
+      {
+        "frame": 1124,
+        "role": "change",
+        "by": "tool",
+        "t": 44.96
+      },
+      {
+        "frame": 1132,
+        "role": "change",
+        "by": "tool",
+        "t": 45.28
+      },
+      {
+        "frame": 1133,
+        "role": "last",
+        "by": "tool",
+        "t": 45.32
+      }
+    ],
+    "59": [
+      {
+        "frame": 1134,
+        "role": "first",
+        "by": "tool",
+        "t": 45.36
+      },
+      {
+        "frame": 1139,
+        "role": "change",
+        "by": "tool",
+        "t": 45.56
+      },
+      {
+        "frame": 1143,
+        "role": "change",
+        "by": "tool",
+        "t": 45.72
+      },
+      {
+        "frame": 1144,
+        "role": "last",
+        "by": "tool",
+        "t": 45.76
+      }
+    ],
+    "60": [
+      {
+        "frame": 1145,
+        "role": "first",
+        "by": "tool",
+        "t": 45.8
+      },
+      {
+        "frame": 1158,
+        "role": "change",
+        "by": "tool",
+        "t": 46.32
+      },
+      {
+        "frame": 1169,
+        "role": "change",
+        "by": "tool",
+        "t": 46.76
+      },
+      {
+        "frame": 1170,
+        "role": "last",
+        "by": "tool",
+        "t": 46.8
+      }
+    ],
+    "61": [
+      {
+        "frame": 1171,
+        "role": "first",
+        "by": "tool",
+        "t": 46.84
+      },
+      {
+        "frame": 1184,
+        "role": "change",
+        "by": "tool",
+        "t": 47.36
+      },
+      {
+        "frame": 1185,
+        "role": "last",
+        "by": "tool",
+        "t": 47.4
+      }
+    ],
+    "62": [
+      {
+        "frame": 1186,
+        "role": "first",
+        "by": "tool",
+        "t": 47.44
+      },
+      {
+        "frame": 1199,
+        "role": "change",
+        "by": "tool",
+        "t": 47.96
+      },
+      {
+        "frame": 1200,
+        "role": "last",
+        "by": "tool",
+        "t": 48.0
+      }
+    ],
+    "63": [
+      {
+        "frame": 1201,
+        "role": "first",
+        "by": "tool",
+        "t": 48.04
+      },
+      {
+        "frame": 1214,
+        "role": "change",
+        "by": "tool",
+        "t": 48.56
+      },
+      {
+        "frame": 1215,
+        "role": "last",
+        "by": "tool",
+        "t": 48.6
+      }
+    ],
+    "64": [
+      {
+        "frame": 1216,
+        "role": "first",
+        "by": "tool",
+        "t": 48.64
+      },
+      {
+        "frame": 1228,
+        "role": "change",
+        "by": "tool",
+        "t": 49.12
+      },
+      {
+        "frame": 1240,
+        "role": "change",
+        "by": "tool",
+        "t": 49.6
+      },
+      {
+        "frame": 1241,
+        "role": "last",
+        "by": "tool",
+        "t": 49.64
+      }
+    ],
+    "65": [
+      {
+        "frame": 1242,
+        "role": "first",
+        "by": "tool",
+        "t": 49.68
+      },
+      {
+        "frame": 1254,
+        "role": "change",
+        "by": "tool",
+        "t": 50.16
+      },
+      {
+        "frame": 1266,
+        "role": "change",
+        "by": "tool",
+        "t": 50.64
+      },
+      {
+        "frame": 1274,
+        "role": "change",
+        "by": "tool",
+        "t": 50.96
+      },
+      {
+        "frame": 1275,
+        "role": "last",
+        "by": "tool",
+        "t": 51.0
+      }
+    ],
+    "66": [
+      {
+        "frame": 1276,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 51.04
+      },
+      {
+        "frame": 1300,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 52.0
+      },
+      {
+        "frame": 1313,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 52.52
+      },
+      {
+        "frame": 1314,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 52.56
+      }
+    ],
+    "67": [
+      {
+        "frame": 1315,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 52.6
+      },
+      {
+        "frame": 1340,
+        "role": "enter",
+        "p": 0.8,
+        "by": "ai",
+        "t": 53.6
+      },
+      {
+        "frame": 1364,
+        "role": "enter",
+        "p": 0.7,
+        "by": "ai",
+        "t": 54.56
+      },
+      {
+        "frame": 1377,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 55.08
+      }
+    ],
+    "68": [
+      {
+        "frame": 1378,
+        "role": "first",
+        "p": 1.0,
+        "by": "ai",
+        "t": 55.12
+      },
+      {
+        "frame": 1393,
+        "role": "move_start",
+        "p": 0.6,
+        "by": "ai",
+        "t": 55.72
+      },
+      {
+        "frame": 1432,
+        "role": "last",
+        "p": 1.0,
+        "by": "ai",
+        "t": 57.28
+      }
+    ]
+  },
+  "looks": [
+    {
+      "span": [
+        0.0,
+        3.4
+      ],
+      "answer": "live_action",
+      "p": {
+        "live_action": 0.9
+      },
+      "by": "",
+      "shots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "span": [
+        3.4,
+        7.92
+      ],
+      "answer": "film_footage",
+      "p": {
+        "film_footage": 0.8
+      },
+      "by": "",
+      "shots": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "span": [
+        7.92,
+        57.32
+      ],
+      "answer": "live_action",
+      "p": {
+        "live_action": 0.9
+      },
+      "by": "",
+      "shots": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ]
+    }
+  ]
+}

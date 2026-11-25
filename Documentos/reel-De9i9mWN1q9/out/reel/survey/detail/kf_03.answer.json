@@ -1,0 +1,6 @@
+{"filled": true, "look": "live_action .9",
+ "shots": {
+  "shot_053": {"frames": {"00":"first","01":"enter .8","02":"enter .8","06":"move_end .6","07":"transition_mid .7"}},
+  "shot_066": {"frames": {"00":"first","02":"enter .8","03":"enter .8","04":"last"}},
+  "shot_067": {"frames": {"00":"first","02":"enter .8","04":"enter .7","06":"last"}}
+ }}

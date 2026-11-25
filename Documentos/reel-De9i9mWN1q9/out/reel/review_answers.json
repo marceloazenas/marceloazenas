@@ -1,0 +1,3996 @@
+{
+ "by": "claude",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-1.60",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host (young man, white tee, tattoos) stands by the open tailgate of a dark SUV, gimbal push-in; kinetic words 'If you're a fan of JAPANESE cars' pop around him",
+   "narrative": {
+    "role": "hook",
+    "point": "Open by naming the audience's identity (fans of a car culture) on camera"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host (young man, white tee, tattoos) stands by the open tailgate of a dark SUV, gimbal push-in; kinetic words 'If you're a fan of JAPANESE cars' pop around him",
+    "video_prompt_en": "Host (young man, white tee, tattoos) stands by the open tailgate of a dark SUV, gimbal push-in; kinetic words 'If you're a fan of JAPANESE cars' pop around him",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "If you're a fan of",
+    "JAPANESE",
+    "cars"
+   ]
+  },
+  {
+   "id": "shot_002",
+   "time": "1.60-2.60",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Close-up of the Mitsubishi three-diamond logo on the SUV grille, text 'you probably grew up around a' pops beside it",
+   "narrative": {
+    "role": "hook",
+    "point": "Tie the brand to the viewer's childhood nostalgia"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Close-up of the Mitsubishi three-diamond logo on the SUV grille, text 'you probably grew up around a' pops beside it",
+    "video_prompt_en": "Close-up of the Mitsubishi three-diamond logo on the SUV grille, text 'you probably grew up around a' pops beside it",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "you probably grew up around a"
+   ]
+  },
+  {
+   "id": "shot_003",
+   "time": "2.60-2.68",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Grille logo with text, final frames",
+   "narrative": {
+    "role": "hook",
+    "point": "Nostalgia line continues over a logo"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Grille logo with text, final frames",
+    "video_prompt_en": "Grille logo with text, final frames",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "2.68-2.80",
+   "label_probs": {
+    "live_action": 0.65,
+    "still_motion": 0.25,
+    "ai_video": 0.1
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Blue body-panel Mitsubishi badge, 3-frame flash cut (logo montage)",
+   "narrative": {
+    "role": "hook",
+    "point": "Rapid logo montage on the beat"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Blue body-panel Mitsubishi badge, 3-frame flash cut (logo montage)",
+    "video_prompt_en": "Blue body-panel Mitsubishi badge, 3-frame flash cut (logo montage)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "2.80-2.92",
+   "label_probs": {
+    "live_action": 0.65,
+    "still_motion": 0.25,
+    "ai_video": 0.1
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Wheel-hub center cap with the logo, 3-frame flash cut",
+   "narrative": {
+    "role": "hook",
+    "point": "Rapid logo montage on the beat"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Wheel-hub center cap with the logo, 3-frame flash cut",
+    "video_prompt_en": "Wheel-hub center cap with the logo, 3-frame flash cut",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "2.92-3.04",
+   "label_probs": {
+    "live_action": 0.99,
+    "ai_video": 0.01
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text",
+    "Same real steering wheel / instrument cluster seen in later interior shots (29-30, 56-57); the 3-frame clip is too short for AI artefacts, the tool's low-confidence AI score comes from compression"
+   ],
+   "description": "Steering-wheel airbag logo, 3-frame flash cut",
+   "narrative": {
+    "role": "hook",
+    "point": "Rapid logo montage on the beat"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Steering-wheel airbag logo, 3-frame flash cut",
+    "video_prompt_en": "Steering-wheel airbag logo, 3-frame flash cut",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "3.04-3.40",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "'MITSUBISHI MOTORS' badge then rear tailgate logo with Dubai plate",
+   "narrative": {
+    "role": "hook",
+    "point": "Logo montage lands the brand name"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "'MITSUBISHI MOTORS' badge then rear tailgate logo with Dubai plate",
+    "video_prompt_en": "'MITSUBISHI MOTORS' badge then rear tailgate logo with Dubai plate",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "3.40-4.36",
+   "label_probs": {
+    "film_footage": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Letterboxed 4:3 archival video with tape-like grain and soft focus; period 1990s Lancer Evolution / Pajero rally liveries; real spectators and dust physics - archival motorsport footage, not AI"
+   ],
+   "description": "Archival 1990s rally footage: red/white Lancer Evolution rally car cornering, video grain and letterbox",
+   "narrative": {
+    "role": "context",
+    "point": "Archival motorsport clip as proof of heritage"
+   },
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "what": "Archival Mitsubishi rally footage (WRC / Dakar), rights belong to the original owner",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "A Brand with over a"
+   ]
+  },
+  {
+   "id": "shot_009",
+   "time": "4.36-5.16",
+   "label_probs": {
+    "film_footage": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Letterboxed 4:3 archival video with tape-like grain and soft focus; period 1990s Lancer Evolution / Pajero rally liveries; real spectators and dust physics - archival motorsport footage, not AI"
+   ],
+   "description": "Archival rally: Lancer Evo jumps on a forest stage past spectators",
+   "narrative": {
+    "role": "context",
+    "point": "Heritage montage, action peak"
+   },
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "what": "Archival Mitsubishi rally footage (WRC / Dakar), rights belong to the original owner",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "A Brand with over a century"
+   ]
+  },
+  {
+   "id": "shot_010",
+   "time": "5.16-6.00",
+   "label_probs": {
+    "film_footage": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Letterboxed 4:3 archival video with tape-like grain and soft focus; period 1990s Lancer Evolution / Pajero rally liveries; real spectators and dust physics - archival motorsport footage, not AI"
+   ],
+   "description": "Archival Dakar-style footage: rally cars racing across desert sand trailing dust",
+   "narrative": {
+    "role": "context",
+    "point": "Heritage montage: a century of history"
+   },
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "what": "Archival Mitsubishi rally footage (WRC / Dakar), rights belong to the original owner",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "century of history"
+   ]
+  },
+  {
+   "id": "shot_011",
+   "time": "6.00-7.00",
+   "label_probs": {
+    "film_footage": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Letterboxed 4:3 archival video with tape-like grain and soft focus; period 1990s Lancer Evolution / Pajero rally liveries; real spectators and dust physics - archival motorsport footage, not AI"
+   ],
+   "description": "Archival Dakar footage: column of Pajero rally SUVs on sand",
+   "narrative": {
+    "role": "context",
+    "point": "Heritage montage: iconic cars"
+   },
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "what": "Archival Mitsubishi rally footage (WRC / Dakar), rights belong to the original owner",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "of the most iconic"
+   ]
+  },
+  {
+   "id": "shot_012",
+   "time": "7.00-7.92",
+   "label_probs": {
+    "film_footage": 0.85,
+    "live_action": 0.1,
+    "ai_video": 0.05
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Letterboxed 4:3 archival video with tape-like grain and soft focus; period 1990s Lancer Evolution / Pajero rally liveries; real spectators and dust physics - archival motorsport footage, not AI"
+   ],
+   "description": "Archival: red rally car slides past camera in heavy motion blur, whips out",
+   "narrative": {
+    "role": "context",
+    "point": "Heritage montage exit via motion blur"
+   },
+   "embedded_assets": [
+    {
+     "kind": "real_footage",
+     "what": "Archival Mitsubishi rally footage (WRC / Dakar), rights belong to the original owner",
+     "is_real_material": true
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "cars."
+   ]
+  },
+  {
+   "id": "shot_013",
+   "time": "7.92-9.48",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "New blue SUV (Destinator) rear light bar close-up, gimbal slide; text 'There's a lot of new cars lately,'",
+   "narrative": {
+    "role": "turn",
+    "point": "Pivot from past to present: market is crowded"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "New blue SUV (Destinator) rear light bar close-up, gimbal slide; text 'There's a lot of new cars lately,'",
+    "video_prompt_en": "New blue SUV (Destinator) rear light bar close-up, gimbal slide; text 'There's a lot of new cars lately,'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "There's a lot of new cars lately,"
+   ]
+  },
+  {
+   "id": "shot_014",
+   "time": "9.48-12.80",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Front grille, then host walks toward camera in a parking lot with two SUVs behind; giant 'Mitsubishi' text behind him (depth-masked)",
+   "narrative": {
+    "role": "turn",
+    "point": "'But if you want the OG' - brand still delivers"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Front grille, then host walks toward camera in a parking lot with two SUVs behind; giant 'Mitsubishi' text behind him (depth-masked)",
+    "video_prompt_en": "Front grille, then host walks toward camera in a parking lot with two SUVs behind; giant 'Mitsubishi' text behind him (depth-masked)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "but if you want to stick to the OG",
+    "Mitsubishi",
+    "isn't holding back"
+   ]
+  },
+  {
+   "id": "shot_015",
+   "time": "12.80-14.36",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host medium close-up talking to camera, then 'THE DESTINATOR' title slams in, cut to the SUV",
+   "narrative": {
+    "role": "info",
+    "point": "Introduce the first product by name"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host medium close-up talking to camera, then 'THE DESTINATOR' title slams in, cut to the SUV",
+    "video_prompt_en": "Host medium close-up talking to camera, then 'THE DESTINATOR' title slams in, cut to the SUV",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "Their latest",
+    "THE DESTINATOR"
+   ]
+  },
+  {
+   "id": "shot_016",
+   "time": "14.36-14.72",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Destinator wide with title, whip out",
+   "narrative": {
+    "role": "info",
+    "point": "Product reveal wide shot"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Destinator wide with title, whip out",
+    "video_prompt_en": "Destinator wide with title, whip out",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "THE DESTINATOR"
+   ]
+  },
+  {
+   "id": "shot_017",
+   "time": "14.72-15.72",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Destinator rear-three-quarter taillight, gimbal arc",
+   "narrative": {
+    "role": "info",
+    "point": "Hero detail: light signature"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Destinator rear-three-quarter taillight, gimbal arc",
+    "video_prompt_en": "Destinator rear-three-quarter taillight, gimbal arc",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_018",
+   "time": "15.72-15.84",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Fast whip blur transition",
+   "narrative": {
+    "role": "mood",
+    "point": "Whip transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Fast whip blur transition",
+    "video_prompt_en": "Fast whip blur transition",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_019",
+   "time": "15.84-16.28",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Hand on gear shifter inside cabin, fast push",
+   "narrative": {
+    "role": "info",
+    "point": "Driving feel insert"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Hand on gear shifter inside cabin, fast push",
+    "video_prompt_en": "Hand on gear shifter inside cabin, fast push",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_020",
+   "time": "16.28-16.76",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Destinator driving on a highway (tracking car shot), 'TURBO CHARGED 7 SEATER' title",
+   "narrative": {
+    "role": "info",
+    "point": "Key spec as a big title"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Destinator driving on a highway (tracking car shot), 'TURBO CHARGED 7 SEATER' title",
+    "video_prompt_en": "Destinator driving on a highway (tracking car shot), 'TURBO CHARGED 7 SEATER' title",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "TURBO CHARGED",
+    "7 SEATER"
+   ]
+  },
+  {
+   "id": "shot_021",
+   "time": "16.76-17.12",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Destinator rear driving away, same title",
+   "narrative": {
+    "role": "info",
+    "point": "Key spec continued"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Destinator rear driving away, same title",
+    "video_prompt_en": "Destinator rear driving away, same title",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "7 SEATER"
+   ]
+  },
+  {
+   "id": "shot_022",
+   "time": "17.12-18.08",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host walks past the Destinator's side, 'That starts at a GREAT PRICE' type-on, ends on white flash",
+   "narrative": {
+    "role": "info",
+    "point": "Price claim with host in frame"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host walks past the Destinator's side, 'That starts at a GREAT PRICE' type-on, ends on white flash",
+    "video_prompt_en": "Host walks past the Destinator's side, 'That starts at a GREAT PRICE' type-on, ends on white flash",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "That starts at a",
+    "GREAT PRICE"
+   ]
+  },
+  {
+   "id": "shot_023",
+   "time": "18.08-18.24",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "White flash into front grille",
+   "narrative": {
+    "role": "mood",
+    "point": "Flash transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "White flash into front grille",
+    "video_prompt_en": "White flash into front grille",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_024",
+   "time": "18.24-19.04",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Destinator front end, 'It's got a BOLD front' text",
+   "narrative": {
+    "role": "info",
+    "point": "Design feature: bold front"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Destinator front end, 'It's got a BOLD front' text",
+    "video_prompt_en": "Destinator front end, 'It's got a BOLD front' text",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "It's got a",
+    "BOLD",
+    "front"
+   ]
+  },
+  {
+   "id": "shot_025",
+   "time": "19.04-20.16",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Headlight light-bar close-up, slow slide",
+   "narrative": {
+    "role": "info",
+    "point": "Design feature: light signature"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Headlight light-bar close-up, slow slide",
+    "video_prompt_en": "Headlight light-bar close-up, slow slide",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "and a cool light signature"
+   ]
+  },
+  {
+   "id": "shot_026",
+   "time": "20.16-20.40",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Dark whip blur transition",
+   "narrative": {
+    "role": "mood",
+    "point": "Whip transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Dark whip blur transition",
+    "video_prompt_en": "Dark whip blur transition",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_027",
+   "time": "20.40-21.28",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "18-inch wheel close-up, slow arc; '18 inch' text",
+   "narrative": {
+    "role": "info",
+    "point": "Spec: 18-inch wheels"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "18-inch wheel close-up, slow arc; '18 inch' text",
+    "video_prompt_en": "18-inch wheel close-up, slow arc; '18 inch' text",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "and these 18 inch"
+   ]
+  },
+  {
+   "id": "shot_028",
+   "time": "21.28-22.28",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Two-tone wheel spinning close-up; 'two-tone wheels'",
+   "narrative": {
+    "role": "info",
+    "point": "Spec: two-tone wheels"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Two-tone wheel spinning close-up; 'two-tone wheels'",
+    "video_prompt_en": "Two-tone wheel spinning close-up; 'two-tone wheels'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "two-tone wheels"
+   ]
+  },
+  {
+   "id": "shot_029",
+   "time": "22.28-23.24",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host in driver's seat, 'Inside, it's got every bit of modern tech'",
+   "narrative": {
+    "role": "info",
+    "point": "Move inside: tech promise"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host in driver's seat, 'Inside, it's got every bit of modern tech'",
+    "video_prompt_en": "Host in driver's seat, 'Inside, it's got every bit of modern tech'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "Inside,",
+    "it's got every bit of"
+   ]
+  },
+  {
+   "id": "shot_030",
+   "time": "23.24-23.80",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host hands on the steering wheel, 'modern tech' text",
+   "narrative": {
+    "role": "info",
+    "point": "Tech feature"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host hands on the steering wheel, 'modern tech' text",
+    "video_prompt_en": "Host hands on the steering wheel, 'modern tech' text",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "modern tech"
+   ]
+  },
+  {
+   "id": "shot_031",
+   "time": "23.80-24.48",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Infotainment screen with wireless CarPlay icons, 'you can expect'",
+   "narrative": {
+    "role": "proof",
+    "point": "Show the tech on screen"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Infotainment screen with wireless CarPlay icons, 'you can expect'",
+    "video_prompt_en": "Infotainment screen with wireless CarPlay icons, 'you can expect'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "you can expect"
+   ]
+  },
+  {
+   "id": "shot_032",
+   "time": "24.48-24.88",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Finger taps 'Ambient Lighting' on red-themed screen",
+   "narrative": {
+    "role": "proof",
+    "point": "Demonstrate a feature"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Finger taps 'Ambient Lighting' on red-themed screen",
+    "video_prompt_en": "Finger taps 'Ambient Lighting' on red-themed screen",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_033",
+   "time": "24.88-25.36",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Ambient-lighting colour palette on screen, finger selects colour",
+   "narrative": {
+    "role": "proof",
+    "point": "Demonstrate ambient lighting"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Ambient-lighting colour palette on screen, finger selects colour",
+    "video_prompt_en": "Ambient-lighting colour palette on screen, finger selects colour",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "cool ambient lighting"
+   ]
+  },
+  {
+   "id": "shot_034",
+   "time": "25.36-25.76",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Ambient lighting menu continued",
+   "narrative": {
+    "role": "proof",
+    "point": "Demonstrate ambient lighting"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Ambient lighting menu continued",
+    "video_prompt_en": "Ambient lighting menu continued",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_035",
+   "time": "25.76-26.32",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Sunroof control button close-up",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: sunroof"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Sunroof control button close-up",
+    "video_prompt_en": "Sunroof control button close-up",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "a sunroof"
+   ]
+  },
+  {
+   "id": "shot_036",
+   "time": "26.32-27.12",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host looks up through the open sunroof, 'sunroof' text",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: sunroof"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host looks up through the open sunroof, 'sunroof' text",
+    "video_prompt_en": "Host looks up through the open sunroof, 'sunroof' text",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "sunroof"
+   ]
+  },
+  {
+   "id": "shot_037",
+   "time": "27.12-27.92",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Finger on centre screen, 'And even a live turbo gauge'",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: live turbo gauge"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Finger on centre screen, 'And even a live turbo gauge'",
+    "video_prompt_en": "Finger on centre screen, 'And even a live turbo gauge'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "And even a live"
+   ]
+  },
+  {
+   "id": "shot_038",
+   "time": "27.92-28.64",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Digital cluster turbo gauge, whip out",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: turbo gauge"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Digital cluster turbo gauge, whip out",
+    "video_prompt_en": "Digital cluster turbo gauge, whip out",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "Turbo gauge"
+   ]
+  },
+  {
+   "id": "shot_039",
+   "time": "28.64-29.04",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Third-row seat folding, '& yes'",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: third row"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Third-row seat folding, '& yes'",
+    "video_prompt_en": "Third-row seat folding, '& yes'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "& yes"
+   ]
+  },
+  {
+   "id": "shot_040",
+   "time": "29.04-30.16",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host sitting in the third row, 'You still get a 3rd row'",
+   "narrative": {
+    "role": "proof",
+    "point": "Host proves third-row space"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host sitting in the third row, 'You still get a 3rd row'",
+    "video_prompt_en": "Host sitting in the third row, 'You still get a 3rd row'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "You still get a",
+    "3rd row"
+   ]
+  },
+  {
+   "id": "shot_041",
+   "time": "30.16-31.60",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Outlander parked with host by a landmark tower, whip blur",
+   "narrative": {
+    "role": "turn",
+    "point": "'But if you want more' - pivot to second product"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Outlander parked with host by a landmark tower, whip blur",
+    "video_prompt_en": "Outlander parked with host by a landmark tower, whip blur",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "but if you want more,"
+   ]
+  },
+  {
+   "id": "shot_042",
+   "time": "31.60-32.44",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Two SUVs side by side in a lot, 'THERE'S ANOTHER 7 SEATER'",
+   "narrative": {
+    "role": "turn",
+    "point": "Second product teaser"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Two SUVs side by side in a lot, 'THERE'S ANOTHER 7 SEATER'",
+    "video_prompt_en": "Two SUVs side by side in a lot, 'THERE'S ANOTHER 7 SEATER'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "There's another",
+    "7 SEATER"
+   ]
+  },
+  {
+   "id": "shot_043",
+   "time": "32.44-32.52",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Whip blur transition",
+   "narrative": {
+    "role": "mood",
+    "point": "Whip transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Whip blur transition",
+    "video_prompt_en": "Whip blur transition",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_044",
+   "time": "32.52-33.20",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Outlander driving towards camera on a dirt road",
+   "narrative": {
+    "role": "info",
+    "point": "Second product reveal"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Outlander driving towards camera on a dirt road",
+    "video_prompt_en": "Outlander driving towards camera on a dirt road",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_045",
+   "time": "33.20-34.20",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host stands beside Outlander front, 'This is the Outlander'",
+   "narrative": {
+    "role": "info",
+    "point": "Name the second product"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host stands beside Outlander front, 'This is the Outlander'",
+    "video_prompt_en": "Host stands beside Outlander front, 'This is the Outlander'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "This is the",
+    "Outlander"
+   ]
+  },
+  {
+   "id": "shot_046",
+   "time": "34.20-35.52",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host driving the Outlander, brown leather interior, 'this one's all about luxury' (script font)",
+   "narrative": {
+    "role": "info",
+    "point": "Positioning: luxury"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host driving the Outlander, brown leather interior, 'this one's all about luxury' (script font)",
+    "video_prompt_en": "Host driving the Outlander, brown leather interior, 'this one's all about luxury' (script font)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "this one's all about",
+    "luxury"
+   ]
+  },
+  {
+   "id": "shot_047",
+   "time": "35.52-36.24",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Outlander wide by a lake with host, whip out",
+   "narrative": {
+    "role": "info",
+    "point": "Product beauty shot"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Outlander wide by a lake with host, whip out",
+    "video_prompt_en": "Outlander wide by a lake with host, whip out",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_048",
+   "time": "36.24-36.32",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Whip blur (2 frames)",
+   "narrative": {
+    "role": "mood",
+    "point": "Whip transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Whip blur (2 frames)",
+    "video_prompt_en": "Whip blur (2 frames)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  },
+  {
+   "id": "shot_049",
+   "time": "36.32-37.32",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Quilted brown leather seats close-up, 'Quilted leather seats'",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: quilted leather"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Quilted brown leather seats close-up, 'Quilted leather seats'",
+    "video_prompt_en": "Quilted brown leather seats close-up, 'Quilted leather seats'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "Quilted",
+    "leather seats"
+   ]
+  },
+  {
+   "id": "shot_050",
+   "time": "37.32-38.08",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Hand on screen selecting seat massage, 'with massage'",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: massage seats"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Hand on screen selecting seat massage, 'with massage'",
+    "video_prompt_en": "Hand on screen selecting seat massage, 'with massage'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "with",
+    "massage"
+   ]
+  },
+  {
+   "id": "shot_051",
+   "time": "38.08-38.64",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Driving POV, dashboard, '12 Point' text",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: 12-speaker audio"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Driving POV, dashboard, '12 Point' text",
+    "video_prompt_en": "Driving POV, dashboard, '12 Point' text",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "12 Point"
+   ]
+  },
+  {
+   "id": "shot_052",
+   "time": "38.64-39.80",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Yamaha speaker grille in the door",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: Yamaha speakers"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Yamaha speaker grille in the door",
+    "video_prompt_en": "Yamaha speaker grille in the door",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "Yamaha Speakers"
+   ]
+  },
+  {
+   "id": "shot_053",
+   "time": "39.80-42.36",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Rear-view mirror with host's eyes, turns into a camera display; 'A mirror that turns into a CAMERA'",
+   "narrative": {
+    "role": "info",
+    "point": "Feature: camera mirror"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Rear-view mirror with host's eyes, turns into a camera display; 'A mirror that turns into a CAMERA'",
+    "video_prompt_en": "Rear-view mirror with host's eyes, turns into a camera display; 'A mirror that turns into a CAMERA'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "A mirror that",
+    "turns into a",
+    "CAMERA"
+   ]
+  },
+  {
+   "id": "shot_054",
+   "time": "42.36-42.48",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Blue whip blur transition",
+   "narrative": {
+    "role": "mood",
+    "point": "Whip transition"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Blue whip blur transition",
+    "video_prompt_en": "Blue whip blur transition",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_055",
+   "time": "42.48-43.36",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Drive-mode knob close-up, hand turns it, 'All wheel drive system'",
+   "narrative": {
+    "role": "info",
+    "point": "Favourite feature: AWD"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Drive-mode knob close-up, hand turns it, 'All wheel drive system'",
+    "video_prompt_en": "Drive-mode knob close-up, hand turns it, 'All wheel drive system'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "But what I really like is this",
+    "All wheel drive system"
+   ]
+  },
+  {
+   "id": "shot_056",
+   "time": "43.36-43.64",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Cluster drive-mode screen (ECO)",
+   "narrative": {
+    "role": "info",
+    "point": "AWD modes"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Cluster drive-mode screen (ECO)",
+    "video_prompt_en": "Cluster drive-mode screen (ECO)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_057",
+   "time": "43.64-44.48",
+   "label_probs": {
+    "live_action": 0.99,
+    "ai_video": 0.01
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text",
+    "Same real steering wheel / instrument cluster seen in later interior shots (29-30, 56-57); the 3-frame clip is too short for AI artefacts, the tool's low-confidence AI score comes from compression"
+   ],
+   "description": "Cluster cycles drive modes NORMAL > TARMAC > GRAVEL on the real display (filmed screen, not a static image)",
+   "narrative": {
+    "role": "proof",
+    "point": "Show the AWD modes"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Cluster cycles drive modes NORMAL > TARMAC > GRAVEL on the real display (filmed screen, not a static image)",
+    "video_prompt_en": "Cluster cycles drive modes NORMAL > TARMAC > GRAVEL on the real display (filmed screen, not a static image)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_058",
+   "time": "44.48-45.36",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Outlander drives through gravel kicking up dust",
+   "narrative": {
+    "role": "proof",
+    "point": "Rally DNA demonstrated"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Outlander drives through gravel kicking up dust",
+    "video_prompt_en": "Outlander drives through gravel kicking up dust",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "It's got a bit of that rally DNA"
+   ]
+  },
+  {
+   "id": "shot_059",
+   "time": "45.36-45.80",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Low wheel close-up, Outlander driving on road",
+   "narrative": {
+    "role": "proof",
+    "point": "Rally DNA, wheel detail"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Low wheel close-up, Outlander driving on road",
+    "video_prompt_en": "Low wheel close-up, Outlander driving on road",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_060",
+   "time": "45.80-46.84",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Wheel close-up on dirt, 'definitely feel it'",
+   "narrative": {
+    "role": "proof",
+    "point": "Feel it off-road"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Wheel close-up on dirt, 'definitely feel it'",
+    "video_prompt_en": "Wheel close-up on dirt, 'definitely feel it'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "And out here you",
+    "definitely feel it"
+   ]
+  },
+  {
+   "id": "shot_061",
+   "time": "46.84-47.44",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Outlander driving on dirt, wide",
+   "narrative": {
+    "role": "proof",
+    "point": "Off-road wide"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Outlander driving on dirt, wide",
+    "video_prompt_en": "Outlander driving on dirt, wide",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_062",
+   "time": "47.44-48.04",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host walks past Outlander rear wheel (low angle on legs)",
+   "narrative": {
+    "role": "payoff",
+    "point": "Transition to wrap-up"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host walks past Outlander rear wheel (low angle on legs)",
+    "video_prompt_en": "Host walks past Outlander rear wheel (low angle on legs)",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_063",
+   "time": "48.04-48.64",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host opens the boot of the Outlander, giant 'SPACE' text behind",
+   "narrative": {
+    "role": "payoff",
+    "point": "Recap: space"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host opens the boot of the Outlander, giant 'SPACE' text behind",
+    "video_prompt_en": "Host opens the boot of the Outlander, giant 'SPACE' text behind",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "If you want",
+    "SPACE"
+   ]
+  },
+  {
+   "id": "shot_064",
+   "time": "48.64-49.68",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host stands by Outlander at lakeside, 'reliability'",
+   "narrative": {
+    "role": "payoff",
+    "point": "Recap: reliability"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host stands by Outlander at lakeside, 'reliability'",
+    "video_prompt_en": "Host stands by Outlander at lakeside, 'reliability'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "reliability"
+   ]
+  },
+  {
+   "id": "shot_065",
+   "time": "49.68-51.04",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Both SUVs side by side front grilles, 'and a brand with this much history'",
+   "narrative": {
+    "role": "payoff",
+    "point": "Recap: heritage"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Both SUVs side by side front grilles, 'and a brand with this much history'",
+    "video_prompt_en": "Both SUVs side by side front grilles, 'and a brand with this much history'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "and a brand with this much",
+    "History"
+   ]
+  },
+  {
+   "id": "shot_066",
+   "time": "51.04-52.60",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host between both SUVs, 'well, Mitsubishi is back'",
+   "narrative": {
+    "role": "payoff",
+    "point": "Conclusion: the brand is back"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host between both SUVs, 'well, Mitsubishi is back'",
+    "video_prompt_en": "Host between both SUVs, 'well, Mitsubishi is back'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "well,",
+    "Mitsubishi",
+    "is back"
+   ]
+  },
+  {
+   "id": "shot_067",
+   "time": "52.60-55.12",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Host sits on grass in a park, both SUVs behind; 'hopefully the next generation can grow up around one too'",
+   "narrative": {
+    "role": "payoff",
+    "point": "Close the loop with the opening nostalgia line"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Host sits on grass in a park, both SUVs behind; 'hopefully the next generation can grow up around one too'",
+    "video_prompt_en": "Host sits on grass in a park, both SUVs behind; 'hopefully the next generation can grow up around one too'",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "and hopefully",
+    "the next generation",
+    "can grow up around one too"
+   ]
+  },
+  {
+   "id": "shot_068",
+   "time": "55.12-57.32",
+   "label_probs": {
+    "live_action": 0.92,
+    "ai_video": 0.05,
+    "cg_3d": 0.03
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real vehicle with consistent badges, plates and reflections across cuts; natural gimbal motion and motion blur; same host, same cars and locations recur with no morphing; legible on-screen UI text"
+   ],
+   "description": "Locked-off wide of both SUVs at dusk, host walks between them",
+   "narrative": {
+    "role": "mood",
+    "point": "Calm closing wide shot"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "Locked-off wide of both SUVs at dusk, host walks between them",
+    "video_prompt_en": "Locked-off wide of both SUVs at dusk, host walks between them",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "Run-and-gun car review: 4-5 outdoor locations (parking lot, highway, lakeside dirt, park) plus interiors; one gimbal camera, several car-to-car tracking shots",
+   "gear_guess": "Mirrorless camera (Sony-style) on a gimbal, fast prime / zoom for shallow depth; a second car for tracking shots"
+  },
+  "lighting": {
+   "lighting_overall": "Natural daylight only, overcast/golden hour, no artificial lights; soft and even"
+  },
+  "grade": {
+   "grade_overall": "Warm, slightly desaturated filmic grade with lifted blacks; archival clips left grainy"
+  },
+  "editing": {
+   "editing": "~70 cuts/min, average shot under 1s; hard cuts plus whip-blur and white-flash transitions; every spoken phrase is reinforced by kinetic text placed in the scene (some behind the subject)"
+  },
+  "format": {
+   "format": "Talking host car review / brand ad with voice-over and heavy kinetic typography"
+  }
+ },
+ "story": {
+  "summary": "A 57-second car review that sells two Mitsubishi 7-seaters (Destinator and Outlander) by framing them as the return of a nostalgic, rally-bred brand.",
+  "hook": "0-3s: the host on camera says 'If you're a fan of Japanese cars, you probably grew up around a Mitsubishi' while bold kinetic words pop around him, then a 4-cut logo montage (grille, badge, wheel, steering wheel) hits in under one second; at 3.4s archival rally footage arrives.",
+  "highlights": [
+   "0-3s identity + nostalgia hook: the opening line addresses a specific audience and their childhood, so the right viewers self-select.",
+   "3.4-7.9s archival rally montage: borrowed heritage footage proves 'a century of history' faster than any claim.",
+   "Throughout: every spoken phrase is echoed by kinetic text placed inside the scene (often behind the host or car), keeping retention with sound off.",
+   "52-55s callback: the closing line 'hopefully the next generation can grow up around one too' mirrors the hook and closes the loop."
+  ]
+ },
+ "cast": {
+  "style": "Warm filmic daylight car-review look with bold white sans-serif kinetic type",
+  "characters": [
+   {
+    "id": "A",
+    "name": "Host",
+    "kind": "person",
+    "look": "Young man, dark curly hair, light beard, plain white T-shirt, black trousers, tattooed right forearm, smartwatch",
+    "role": "Presenter / reviewer, on camera and voice-over",
+    "voice": "Male, casual, mid-pitch, conversational",
+    "shots": [
+     1,
+     14,
+     15,
+     22,
+     29,
+     30,
+     36,
+     40,
+     41,
+     45,
+     46,
+     47,
+     53,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Mitsubishi Destinator",
+    "kind": "product",
+    "look": "Dark blue compact 7-seat SUV with slim LED light bar, two-tone 18-inch wheels",
+    "role": "Product 1",
+    "voice": "",
+    "shots": [
+     2,
+     13,
+     16,
+     17,
+     20,
+     21,
+     22,
+     24,
+     25,
+     27,
+     28,
+     42
+    ]
+   },
+   {
+    "id": "C",
+    "name": "Mitsubishi Outlander",
+    "kind": "product",
+    "look": "Dark navy/black 7-seat SUV, chrome grille, brown quilted leather interior",
+    "role": "Product 2",
+    "voice": "",
+    "shots": [
+     44,
+     45,
+     46,
+     47,
+     49,
+     58,
+     59,
+     60,
+     61,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "Open parking lot / tarmac",
+    "when": "Day, overcast",
+    "look": "Flat grey lot, trees",
+    "shots": [
+     1,
+     14,
+     15,
+     42,
+     68
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "Highway / roads",
+    "when": "Day",
+    "look": "Tracking car shots",
+    "shots": [
+     20,
+     21,
+     59
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "Lakeside dirt area",
+    "when": "Golden hour",
+    "look": "Warm, dusty, trees",
+    "shots": [
+     44,
+     47,
+     58,
+     61,
+     64
+    ]
+   },
+   {
+    "id": "S4",
+    "where": "Car interiors",
+    "when": "Day",
+    "look": "Natural window light",
+    "shots": [
+     19,
+     29,
+     30,
+     31,
+     32,
+     33,
+     36,
+     40,
+     46,
+     49,
+     50,
+     51,
+     53,
+     55
+    ]
+   },
+   {
+    "id": "S5",
+    "where": "Park lawn",
+    "when": "Late afternoon",
+    "look": "Green grass, trees",
+    "shots": [
+     67
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "Mitsubishi logo",
+    "note": "Featured in the opening montage",
+    "shots": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Archival rally footage",
+    "note": "Licensed / brand archive",
+    "shots": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [
+   {
+    "id": "sticker_01",
+    "is_overlay": true,
+    "what": "Not a GIF: the animated script-font word 'luxury' (kinetic text)"
+   }
+  ],
+  "text": [],
+  "missed": []
+ }
+}

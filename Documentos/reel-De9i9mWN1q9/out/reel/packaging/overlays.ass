@@ -1,0 +1,116 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: label_1,Sans,103,&H00EAF1F7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_2,Sans,53,&H00E3ECF7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_3,Sans,178,&H009A9CB3,&H0000FFFF,&H00D5D9D9,&H00000000,0,0,0,0,100,100,0,-4,1,2,0,5,0,0,0,1
+Style: label_4,Sans,72,&H00EBEAE7,&H0000FFFF,&H00918676,&H00000000,0,0,0,0,100,100,0,6,1,1,0,5,0,0,0,1
+Style: label_5,Sans,268,&H008F99A6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_6,Sans,71,&H00E6F0FB,&H0000FFFF,&H00909CA9,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_7,Sans,53,&H00E3EFFA,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_8,Sans,101,&H00C8D8E2,&H0000FFFF,&H00A7B6C0,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_9,Sans,104,&H00C8D9DE,&H0000FFFF,&H001E2B28,&H001E2B28,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_10,Sans,157,&H00D6DAD1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_11,Sans,205,&H00B4AE75,&H0000FFFF,&H00CED2C9,&H00000000,0,0,0,0,100,100,0,-1,1,2,0,5,0,0,0,1
+Style: label_12,Sans,248,&H00B1AB6F,&H0000FFFF,&H00CBD9E3,&H00CBD9E3,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+Style: label_13,Sans,185,&H00A7922B,&H0000FFFF,&H00AAAFAA,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_14,Sans,70,&H00E6F2F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_15,Sans,156,&H00B7C2C7,&H0000FFFF,&H00E6F1F7,&H00000000,0,0,0,0,100,100,0,1,1,2,0,5,0,0,0,1
+Style: label_16,Sans,88,&H00979893,&H0000FFFF,&H0079674D,&H00000000,0,0,0,0,100,100,0,-4,1,1,0,5,0,0,0,1
+Style: label_17,Sans,60,&H00EEEBED,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_18,Sans,116,&H00F3F2F5,&H0000FFFF,&H00605B5C,&H00605B5C,0,0,0,0,100,100,0,-3,3,8,0,5,0,0,0,1
+Style: label_19,Sans,124,&H00F3F2F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_20,Sans,132,&H00DACCB1,&H0000FFFF,&H009DA39D,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_21,Sans,104,&H00ECF1F4,&H0000FFFF,&H00989E9C,&H00000000,0,0,0,0,100,100,0,-1,1,3,0,5,0,0,0,1
+Style: label_22,Sans,153,&H00EEF1F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_23,Sans,91,&H00584C47,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,2,1,0,0,5,0,0,0,1
+Style: label_24,Sans,41,&H00EEF0F1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_25,Sans,73,&H00EBEEF3,&H0000FFFF,&H00BFC0C6,&H00000000,0,0,0,0,100,100,0,-10,1,1,0,5,0,0,0,1
+Style: label_26,Sans,213,&H00A6A8AF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-2,1,0,0,5,0,0,0,1
+Style: label_27,Sans,204,&H00E6F1F7,&H0000FFFF,&H00426E76,&H00000000,0,0,0,0,100,100,0,1,1,1,0,5,0,0,0,1
+Style: label_28,Sans,67,&H00DDEDF6,&H0000FFFF,&H007B949A,&H00000000,0,0,0,0,100,100,0,-3,1,1,0,5,0,0,0,1
+Style: label_29,Sans,60,&H007589A3,&H0000FFFF,&H006079A1,&H00000000,0,0,0,0,100,100,0,-3,1,1,0,5,0,0,0,1
+Style: label_30,Sans,186,&H00E9EEFA,&H0000FFFF,&H00292E42,&H00000000,0,0,0,0,100,100,0,1,1,2,0,5,0,0,0,1
+Style: label_31,Sans,123,&H009CBDE4,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,1,1,0,0,5,0,0,0,1
+Style: label_32,Sans,73,&H00ACCEEF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-6,1,0,0,5,0,0,0,1
+Style: label_33,Sans,161,&H00EDF2F7,&H0000FFFF,&H000F0B09,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,0,0,0,1
+Style: label_34,Sans,26,&H00B5B0A2,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_35,Sans,24,&H00282418,&H0000FFFF,&H00BDB9A8,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: huazi_36,Sans,307,&H0056848D,&H0000FFFF,&H00E8EBF9,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: label_37,Sans,66,&H00CBE2F0,&H0000FFFF,&H00DEEAF6,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_38,Sans,45,&H00C3C0B5,&H0000FFFF,&H007A776D,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_39,Sans,64,&H00796F6C,&H0000FFFF,&H00413632,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_40,Sans,64,&H00C0BEB7,&H0000FFFF,&H00726E67,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_41,Sans,56,&H00AEAFA8,&H0000FFFF,&H004F4C43,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_42,Sans,45,&H008B9D98,&H0000FFFF,&H00636E6A,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: label_43,Sans,68,&H007F8B87,&H0000FFFF,&H00474C47,&H00000000,0,0,0,0,100,100,0,-1,1,1,0,5,0,0,0,1
+Style: label_44,Sans,50,&H00E6EDF9,&H0000FFFF,&H0097A5B7,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_45,Sans,102,&H00C6D3E8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_46,Sans,58,&H00E7F1FC,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_47,Sans,50,&H00DFECF9,&H0000FFFF,&H00B4C7E1,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: label_48,Sans,209,&H00EBF2F8,&H0000FFFF,&H00BCC2CA,&H00BCC2CA,0,0,0,0,100,100,0,-1,3,8,0,5,0,0,0,1
+Style: label_49,Sans,169,&H00EBF2F8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,4,1,0,0,5,0,0,0,1
+Style: label_50,Sans,56,&H00E9EFF6,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_51,Sans,48,&H00E1F0F7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-1,1,0,0,5,0,0,0,1
+Style: label_52,Sans,82,&H00DEE9F1,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_53,Sans,42,&H00E0EBF7,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-6,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.00,0:00:02.20,label_1,,0,0,0,,{\pos(398,516)}grew
+Dialogue: 1,0:00:05.00,0:00:05.60,label_2,,0,0,0,,{\pos(1184,508)}century of
+Dialogue: 1,0:00:08.00,0:00:09.10,label_3,,0,0,0,,{\pos(517,611)\fad(200,200)}There's
+Dialogue: 1,0:00:08.50,0:00:09.10,label_4,,0,0,0,,{\pos(317,652)\fad(200,200)}new
+Dialogue: 1,0:00:11.50,0:00:12.60,label_5,,0,0,0,,{\pos(701,196)\fad(200,200)}Mitsubishi
+Dialogue: 1,0:00:12.00,0:00:12.80,label_6,,0,0,0,,{\pos(1066,376)}holding back.
+Dialogue: 1,0:00:12.00,0:00:12.80,label_7,,0,0,0,,{\pos(691,384)}isn't
+Dialogue: 1,0:00:12.80,0:00:13.10,label_8,,0,0,0,,{\pos(1182,632)}latest
+Dialogue: 1,0:00:12.80,0:00:13.50,label_9,,0,0,0,,{\pos(282,660)}Their
+Dialogue: 1,0:00:12.80,0:00:13.60,label_10,,0,0,0,,{\pos(212,303)}THE
+Dialogue: 1,0:00:13.10,0:00:13.70,label_11,,0,0,0,,{\pos(453,264)} DES
+Dialogue: 1,0:00:13.30,0:00:13.70,label_12,,0,0,0,,{\pos(1128,257)}ATOR
+Dialogue: 1,0:00:13.90,0:00:14.20,label_13,,0,0,0,,{\pos(508,276)\fad(200,200)}mE DESTIAN
+Dialogue: 1,0:00:16.30,0:00:16.80,label_14,,0,0,0,,{\pos(510,267)}TURBO CHARGED
+Dialogue: 1,0:00:16.30,0:00:16.80,label_15,,0,0,0,,{\pos(571,362)}7SEAT
+Dialogue: 1,0:00:17.00,0:00:17.60,label_16,,0,0,0,,{\pos(771,607)}That starts at a
+Dialogue: 1,0:00:20.50,0:00:21.30,label_17,,0,0,0,,{\pos(402,460)}and these
+Dialogue: 1,0:00:21.40,0:00:22.30,label_18,,0,0,0,,{\pos(1115,487)}two-tone
+Dialogue: 1,0:00:21.40,0:00:22.30,label_19,,0,0,0,,{\pos(1179,587)}wheels
+Dialogue: 1,0:00:27.20,0:00:27.70,label_20,,0,0,0,,{\pos(954,273)}alive
+Dialogue: 1,0:00:27.40,0:00:27.90,label_21,,0,0,0,,{\pos(587,294)}And even a
+Dialogue: 1,0:00:27.90,0:00:28.20,label_22,,0,0,0,,{\pos(299,406)}Turbo
+Dialogue: 1,0:00:28.00,0:00:28.20,label_23,,0,0,0,,{\pos(335,499)}gauge
+Dialogue: 1,0:00:29.40,0:00:29.70,label_24,,0,0,0,,{\pos(1014,547)}You still get a
+Dialogue: 1,0:00:31.50,0:00:32.10,label_25,,0,0,0,,{\pos(611,278)}THERE IS ANOTHER
+Dialogue: 1,0:00:31.90,0:00:32.40,label_26,,0,0,0,,{\pos(909,424)}SEATER
+Dialogue: 1,0:00:33.30,0:00:33.60,label_27,,0,0,0,,{\pos(936,366)\fad(200,200)}Dutlander
+Dialogue: 1,0:00:33.40,0:00:33.60,label_28,,0,0,0,,{\pos(775,255)}This is the
+Dialogue: 1,0:00:34.50,0:00:35.10,label_29,,0,0,0,,{\pos(793,669)\fad(200,200)}one's all about
+Dialogue: 1,0:00:34.50,0:00:35.10,label_30,,0,0,0,,{\pos(573,841)\fad(200,200)}thislxury
+Dialogue: 1,0:00:36.40,0:00:36.60,label_31,,0,0,0,,{\pos(985,606)}Quitted
+Dialogue: 1,0:00:36.40,0:00:36.60,label_32,,0,0,0,,{\pos(879,710)}leathen
+Dialogue: 1,0:00:37.30,0:00:37.60,label_33,,0,0,0,,{\pos(971,391)}massage
+Dialogue: 1,0:00:37.30,0:00:38.10,label_34,,0,0,0,,{\pos(518,386)} Lumbar massage Settin
+Dialogue: 1,0:00:37.40,0:00:37.70,label_35,,0,0,0,,{\pos(782,675)}Intensity\NMassage
+Dialogue: 1,0:00:40.50,0:00:42.10,huazi_36,,0,0,0,,{\pos(934,740)\fad(200,200)}CAMERA
+Dialogue: 1,0:00:40.50,0:00:42.30,label_37,,0,0,0,,{\pos(367,634)\fad(200,200)}Turns into a
+Dialogue: 1,0:00:43.50,0:00:44.10,label_38,,0,0,0,,{\pos(604,176)\fad(200,200)}NORMAL
+Dialogue: 1,0:00:43.50,0:00:44.10,label_39,,0,0,0,,{\pos(1335,218)}40
+Dialogue: 1,0:00:43.50,0:00:44.10,label_40,,0,0,0,,{\pos(1263,343)}20
+Dialogue: 1,0:00:43.50,0:00:44.10,label_41,,0,0,0,,{\pos(739,765)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}Dismiss
+Dialogue: 1,0:00:43.50,0:00:44.10,label_42,,0,0,0,,{\pos(597,764)\fad(200,200)}OK
+Dialogue: 1,0:00:43.50,0:00:44.10,label_43,,0,0,0,,{\pos(1222,904)}289km\N010637km
+Dialogue: 1,0:00:45.40,0:00:46.10,label_44,,0,0,0,,{\pos(997,639)\fad(200,200)}and out here
+Dialogue: 1,0:00:46.00,0:00:46.60,label_45,,0,0,0,,{\pos(1032,736)}"definitely
+Dialogue: 1,0:00:46.40,0:00:46.70,label_46,,0,0,0,,{\pos(1107,825)\fad(200,200)}feel it
+Dialogue: 1,0:00:46.50,0:00:46.70,label_47,,0,0,0,,{\pos(1007,661)\fad(200,200)}and out here
+Dialogue: 1,0:00:48.60,0:00:49.70,label_48,,0,0,0,,{\pos(796,286)}reliability
+Dialogue: 1,0:00:51.30,0:00:52.40,label_49,,0,0,0,,{\pos(1036,307)\fad(200,200)}.back.
+Dialogue: 1,0:00:51.90,0:00:52.10,label_50,,0,0,0,,{\pos(807,354)}is
+Dialogue: 1,0:00:53.00,0:00:54.60,label_51,,0,0,0,,{\pos(186,323)\fscx60\fscy60\t(0,180,\fscx110\fscy110)\t(180,260,\fscx100\fscy100)}&hopefully
+Dialogue: 1,0:00:53.50,0:00:54.60,label_52,,0,0,0,,{\pos(460,408)\fad(200,200)}the next generation
+Dialogue: 1,0:00:54.00,0:00:54.60,label_53,,0,0,0,,{\pos(198,461)}can grow up

@@ -1,0 +1,12 @@
+{"filled": true,
+ "shots_estimate": {"answer": 62, "range": [55, 72]},
+ "gaps": {
+  "g02":"cut","g03":"cut .8","g04":"cut","g05":"cut","g06":"cut","g07":"cut","g08":"busy .7","g10":"cut","g11":"busy .7","g12":"busy .7","g13":"cut","g15":"cut",
+  "g17":"cut","g19":"busy .6","g20":"cut","g21":"busy .6","g23":"cut .7","g24":"cut","g25":"busy .7","g27":"busy .7","g29":"cut","g31":"busy .7","g32":"cut .8","g33":"cut",
+  "g35":"unsure","g36":"cut","g37":"cut","g39":"unsure","g40":"cut","g41":"busy .7","g42":"transition effect .6","g43":"cut","g45":"cut","g46":"busy .6","g47":"transition whip .6","g48":"busy .6",
+  "g49":"cut","g51":"cut","g53":"cut","g55":"cut","g56":"cut","g57":"busy .6","g58":"cut","g59":"busy .6","g60":"cut","g61":"cut","g63":"cut","g64":"cut","g66":"cut","g68":"cut","g69":"busy .6",
+  "g70":"cut","g71":"busy .6","g72":"cut","g74":"cut","g76":"busy .6","g77":"cut","g78":"busy .6","g79":"transition whip .6","g80":"cut","g82":"cut","g84":"cut","g86":"cut",
+  "g88":"transition whip .6","g89":"cut","g90":"busy .6","g91":"cut","g93":"cut","g94":"cut","g95":"busy .6","g96":"busy .6","g97":"cut","g100":"busy .6","g102":"cut","g103":"cut .7","g104":"busy .6",
+  "g105":"cut","g106":"cut .6","g107":"cut","g108":"cut","g110":"cut","g111":"cut","g113":"cut","g115":"cut","g116":"cut","g118":"cut","g119":"busy .6","g120":"cut","g121":"busy .6","g122":"busy .6",
+  "g123":"cut","g124":"busy .6","g125":"busy .6","g126":"cut","g130":"cut"}
+}

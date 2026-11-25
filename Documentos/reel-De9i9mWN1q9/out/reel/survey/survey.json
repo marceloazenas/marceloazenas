@@ -1,0 +1,189 @@
+{
+  "version": 4,
+  "source": {
+    "path": "reel.mp4",
+    "duration": 57.32,
+    "size": [
+      1440,
+      1080
+    ],
+    "fps": 25.0
+  },
+  "rounds": [
+    [
+      "overview"
+    ],
+    [
+      "r2_s01",
+      "r2_s02"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 62,
+    "range": [
+      55,
+      72
+    ]
+  },
+  "scene_names": {
+    "r2_s01": [
+      {
+        "t": 2.6,
+        "name": "grille logo with text"
+      },
+      {
+        "t": 2.68,
+        "name": "blue body logo"
+      },
+      {
+        "t": 2.8,
+        "name": "wheel hub logo"
+      },
+      {
+        "t": 15.4,
+        "name": "blue SUV taillight"
+      },
+      {
+        "t": 15.72,
+        "name": "whip blur"
+      },
+      {
+        "t": 15.96,
+        "name": "gear shifter hand"
+      },
+      {
+        "t": 16.28,
+        "name": "SUV on road 7 SEATER"
+      },
+      {
+        "t": 16.6,
+        "name": "SUV front 7 SEATER"
+      },
+      {
+        "t": 16.76,
+        "name": "SUV rear 7 SEATER"
+      },
+      {
+        "t": 17.68,
+        "name": "man walking past SUV GREAT PRICE"
+      },
+      {
+        "t": 18.08,
+        "name": "white flash"
+      },
+      {
+        "t": 19.88,
+        "name": "headlight close-up"
+      },
+      {
+        "t": 20.16,
+        "name": "dark whip blur"
+      }
+    ],
+    "r2_s02": [
+      {
+        "t": 32.08,
+        "name": "two SUVs wide 7 SEATER"
+      },
+      {
+        "t": 32.44,
+        "name": "whip blur close"
+      },
+      {
+        "t": 36.0,
+        "name": "SUV wide trees"
+      },
+      {
+        "t": 36.24,
+        "name": "whip blur"
+      },
+      {
+        "t": 42.44,
+        "name": "blue whip blur"
+      },
+      {
+        "t": 42.48,
+        "name": "drive mode knob"
+      },
+      {
+        "t": 43.72,
+        "name": "dashboard drive-mode screen NORMAL"
+      }
+    ]
+  },
+  "detail": [
+    "kf_01",
+    "kf_02",
+    "kf_03",
+    "kf_04"
+  ],
+  "detail_for": [
+    40,
+    65,
+    67,
+    70,
+    73,
+    76,
+    85,
+    109,
+    129,
+    150,
+    175,
+    198,
+    237,
+    320,
+    359,
+    368,
+    393,
+    396,
+    407,
+    419,
+    428,
+    452,
+    456,
+    476,
+    504,
+    510,
+    532,
+    557,
+    581,
+    595,
+    612,
+    622,
+    634,
+    644,
+    658,
+    678,
+    698,
+    716,
+    726,
+    754,
+    790,
+    811,
+    813,
+    830,
+    855,
+    888,
+    906,
+    908,
+    933,
+    952,
+    966,
+    995,
+    1059,
+    1062,
+    1084,
+    1091,
+    1112,
+    1134,
+    1145,
+    1171,
+    1186,
+    1201,
+    1216,
+    1242,
+    1276,
+    1315,
+    1378
+  ]
+}

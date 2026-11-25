@@ -1,0 +1,4 @@
+{"filled": true,
+ "scenes": {"r2_07":"00 two SUVs wide 7 SEATER, 09 whip blur close","r2_08":"00 SUV wide trees, 06 whip blur","r2_09":"00 blue whip blur, 01 drive mode knob","r2_10":"00 dashboard drive-mode screen NORMAL"},
+ "gaps": {"r2_07.08":"transition whip .7","r2_07.09":"busy .6","r2_08.05":"transition whip .7","r2_09.00":"cut .8","r2_10.03":"busy .8","r2_10.08":"busy .7"}
+}
