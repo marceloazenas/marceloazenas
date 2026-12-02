@@ -1,0 +1,13 @@
+[
+  {"escena": "Gancho", "sinSubs": true, "texto": "Si tienes un auto eléctrico en Bolivia, seguramente estás usando mal *Google Maps*."},
+  {"escena": "Ajuste", "texto": "Hay un ajuste para que Maps sepa que tu auto es *eléctrico*."},
+  {"escena": "Perfil", "texto": "Entra a tu *foto de perfil* y luego a *Configuración*."},
+  {"escena": "Motor", "texto": "Toca *Tus vehículos* y en tipo de motor elige *Eléctrico*."},
+  {"escena": "Enchufe", "texto": "Después marca tu *tipo de enchufe*, así solo te muestra cargadores que te *sirven*."},
+  {"escena": "Ruta", "texto": "Ahora, cuando trazas una ruta, ves la *hojita verde*: el camino que *ahorra más batería*."},
+  {"escena": "Cargadores", "texto": "Y te muestra los *puntos de carga* que hay en el camino."},
+  {"escena": "Pocos", "texto": "En Bolivia todavía hay *pocos cargadores*, así que esto es clave para *viajes largos*."},
+  {"escena": "Viaje", "texto": "Por ejemplo, de *La Paz a Cochabamba*, planificas dónde cargar *antes de salir*."},
+  {"escena": "Waze", "texto": "Dato extra: también lo puedes configurar en *Waze*."},
+  {"escena": "Cta", "sinSubs": true, "texto": "Guarda este video y síguenos en *Marcelo Autos Eléctricos* para más tips."}
+]
