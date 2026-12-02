@@ -1,0 +1,17 @@
+{
+  "name": "remotion-hook",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts HookTitle out/03-hook-title-remotion.mp4",
+    "still": "remotion still src/index.ts HookTitle out/still.png --frame=45"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.380",
+    "@remotion/google-fonts": "4.0.380",
+    "@remotion/transitions": "4.0.380",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.380"
+  }
+}
