@@ -6,7 +6,7 @@ import {
   ArrowUpToLine, Banknote, BatteryCharging, CircleCheck, Clock, Cog, Cpu, Disc3, Droplet, Forklift, Fuel,
   MessageCircle, Shield, Wrench, Zap, Droplets, Gauge, TriangleAlert, Truck,
   ScanSearch, Hammer, Paintbrush, Layers, SprayCan, Sparkles, Car, Hand,
-  Search, Snowflake, ClipboardCheck, ArrowUpFromLine, CalendarCheck,
+  Search, Snowflake, ClipboardCheck, ArrowUpFromLine, CalendarCheck, Crosshair,
 } from 'lucide-react';
 import {loadFont} from '@remotion/google-fonts/BarlowCondensed';
 import palabras from './palabras.json';
@@ -32,7 +32,7 @@ const ICONOS: Record<string, React.FC<{size?: number; color?: string; strokeWidt
   battery: BatteryCharging, cpu: Cpu, fuel: Fuel, check: CircleCheck, forklift: Forklift,
   fluid: Droplets, gauge: Gauge, alert: TriangleAlert, truck: Truck,
   scan: ScanSearch, hammer: Hammer, brush: Paintbrush, layers: Layers, spray: SprayCan, sparkles: Sparkles, car: Car, hand: Hand,
-  search: Search, snow: Snowflake, clipboard: ClipboardCheck, lift: ArrowUpFromLine, calendar: CalendarCheck,
+  search: Search, snow: Snowflake, clipboard: ClipboardCheck, lift: ArrowUpFromLine, calendar: CalendarCheck, align: Crosshair,
 };
 
 /* ---------------- Video ---------------- */

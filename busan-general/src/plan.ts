@@ -2,11 +2,11 @@
 // Tiempos en segundos sobre la voz de Sebastián (public/voz.mp3, toma 1).
 // Coordenadas en píxeles del video final (1080×1920).
 
-export const DURACION = 38.5;
+export const DURACION = 48.5;
 
 /** Fin del gancho (sin subtítulos antes) e inicio del cierre (CTA). */
 export const FIN_GANCHO = 3.3;
-export const INICIO_CIERRE = 31.4;
+export const INICIO_CIERRE = 41.43;
 
 /** Qué clip se ve en cada tramo. `off` = segundo del clip desde el que arranca. */
 export const montaje: {clip: string; desde: number; hasta: number; off: number; zoom?: number}[] = [
@@ -25,9 +25,13 @@ export const montaje: {clip: string; desde: number; hasta: number; off: number; 
   {clip: 'g1079', desde: 24.1, hasta: 25.4, off: 0.5}, // manómetros
   {clip: 'g1102', desde: 25.4, hasta: 26.4, off: 0.5}, // recarga
   {clip: 'g1101', desde: 26.4, hasta: 28.0, off: 0.5}, // equipo especializado
-  {clip: 'g1094', desde: 28.0, hasta: 29.3, off: 3.0}, // mantenimiento general
-  {clip: 'g1104', desde: 29.3, hasta: 30.45, off: 0.2}, // autos, camionetas
-  {clip: 'g1096', desde: 30.45, hasta: INICIO_CIERRE, off: 3.5}, // flotas
+  {clip: 'a2', desde: 28.0, hasta: 30.6, off: 0.0}, // 05 alineado y balanceo (carpeta "Nuevos mantenimientos general")
+  {clip: 'a1', desde: 30.6, hasta: 32.9, off: 0.6}, // equipo de alineación en la rueda
+  {clip: 'a4', desde: 32.9, hasta: 34.9, off: 1.5}, // ajuste en la rueda
+  {clip: 'a3', desde: 34.9, hasta: 38.03, off: 0.0}, // va derecho, sin vibraciones
+  {clip: 'g1094', desde: 38.03, hasta: 39.33, off: 3.0}, // mantenimiento general
+  {clip: 'g1104', desde: 39.33, hasta: 40.48, off: 0.2}, // autos, camionetas
+  {clip: 'g1096', desde: 40.48, hasta: INICIO_CIERRE, off: 3.5}, // flotas
   {clip: 'g1095', desde: INICIO_CIERRE, hasta: DURACION, off: 1.0}, // fondo del cierre
 ];
 
@@ -42,9 +46,9 @@ export type Resalte =
   | {k: 'zoom'; t: number; hasta: number; x: number; y: number; s: number}
   | {k: 'lista'; t: number; hasta: number};
 
-/** Los 4 puntos que aparecen en la lista y la portada. */
+/** Los 5 puntos que aparecen en la lista y la portada. */
 export const PUNTOS: [string, string][] = [
-  ['search', 'Inspección en elevador'], ['disc', 'Frenos'], ['wrench', 'Tren trasero y suspensión'], ['snow', 'Aire acondicionado'],
+  ['search', 'Inspección en elevador'], ['disc', 'Frenos'], ['wrench', 'Tren trasero y suspensión'], ['snow', 'Aire acondicionado'], ['align', 'Alineado y balanceo'],
 ];
 
 export const resaltes: Resalte[] = [
@@ -70,9 +74,15 @@ export const resaltes: Resalte[] = [
   {k: 'chip', t: 25.4, hasta: 26.4, y: 560, label: 'Recarga de gas', icono: 'snow'},
   {k: 'aro', t: 26.52, hasta: 28.0, x: 620, y: 780, r: 190, label: 'Equipo especializado', dy: -1},
 
-  {k: 'chip', t: 29.36, hasta: 29.68, y: 560, label: 'Autos', icono: 'car'},
-  {k: 'chip', t: 29.68, hasta: 30.45, y: 560, label: 'Camionetas', icono: 'truck'},
-  {k: 'chip', t: 30.48, hasta: INICIO_CIERRE, y: 560, label: 'Flotas', icono: 'truck', color: 'cyan'},
+  {k: 'seccion', t: 27.88, hasta: 38.03, n: '05', titulo: 'Alineado y balanceo', icono: 'align'},
+  {k: 'flecha', t: 31.4, hasta: 32.9, x: 880, y: 880, lx: 470, ly: 680, label: 'Equipo de alineación'},
+  {k: 'chip', t: 33.05, hasta: 34.9, y: 560, label: 'Balanceo de llantas', icono: 'align'},
+  {k: 'chip', t: 35.61, hasta: 36.4, y: 560, label: 'Va derecho', icono: 'check'},
+  {k: 'chip', t: 36.41, hasta: 38.03, y: 560, label: 'Sin vibraciones', icono: 'check', color: 'cyan'},
+
+  {k: 'chip', t: 39.39, hasta: 39.71, y: 560, label: 'Autos', icono: 'car'},
+  {k: 'chip', t: 39.71, hasta: 40.48, y: 560, label: 'Camionetas', icono: 'truck'},
+  {k: 'chip', t: 40.51, hasta: INICIO_CIERRE, y: 560, label: 'Flotas', icono: 'truck', color: 'cyan'},
 ];
 
 /** Efecto de sonido de cada tipo de resalte. */
@@ -86,23 +96,23 @@ export const sonidosExtra: {t: number; s: Sfx; v?: number}[] = [
   {t: 1.24, s: 'impact', v: 0.4},
   {t: 2.52, s: 'impact', v: 0.45},
   {t: 3.52, s: 'pop'}, // BUSAN
-  ...[0, 1, 2, 3].map((i) => ({t: 4.7 + i * 0.23, s: 'tick' as Sfx})), // lista
-  {t: 30.6, s: 'riser', v: 0.35},
+  ...[0, 1, 2, 3, 4].map((i) => ({t: 4.7 + i * 0.23, s: 'tick' as Sfx})), // lista
+  {t: 40.63, s: 'riser', v: 0.35},
   {t: INICIO_CIERRE, s: 'impact', v: 0.4},
-  {t: 33.76, s: 'ding'}, // REVISIÓN
-  {t: 35.2, s: 'whoosh'},
+  {t: 43.79, s: 'ding'}, // REVISIÓN
+  {t: 45.23, s: 'whoosh'},
 ];
 
 /** Palabras que salen resaltadas en los subtítulos. */
 export const clave = [
   'busan', 'lugar', 'inspeccion', 'elevador', 'debajo', 'lista', 'control', 'frenos', 'tambores', 'zapatas', 'discos',
   'seguro', 'tren', 'trasero', 'suspension', 'diferencial', 'ballestas', 'fugas', 'juego', 'aire', 'acondicionado',
-  'presiones', 'recargamos', 'gas', 'especializado', 'autos', 'camionetas', 'flotas',
+  'presiones', 'recargamos', 'gas', 'especializado', 'alineado', 'balanceo', 'rueda', 'alineacion', 'balanceamos', 'llantas', 'derecho', 'vibraciones', 'autos', 'camionetas', 'flotas',
 ];
 
 export const WHATSAPP = '76029651';
 
 /** Textos del gancho y del cierre. */
 export const GANCHO = {l1: '¿Cuándo fue', l2: 'la última vez?', l3: 'Revisión completa', t2: 1.24, t3: 2.52, icono: 'clipboard'};
-export const CIERRE = {pregunta1: '¿Hace cuánto no', pregunta2: 'revisás el tuyo?', palabra: 'REVISIÓN', remate: 'y te agendamos', icono: 'calendar', tFlota: 33.76, tWa: 34.6, tLogo: 35.2};
+export const CIERRE = {pregunta1: '¿Hace cuánto no', pregunta2: 'revisás el tuyo?', palabra: 'REVISIÓN', remate: 'y te agendamos', icono: 'calendar', tFlota: 43.79, tWa: 44.63, tLogo: 45.23};
 export const PORTADA = {etiqueta: 'Mantenimiento general', l1: 'Revisión', l2: 'completa'};
