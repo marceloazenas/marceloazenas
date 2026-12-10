@@ -279,7 +279,7 @@ const Cierre: React.FC = () => {
         </div>
         <div style={{transform: `scale(${flota})`, opacity: Math.min(1, flota * 1.5), textAlign: 'center'}}>
           <div style={{fontSize: 52, fontWeight: 800, color: C.plata, display: 'flex', alignItems: 'center', gap: 14, justifyContent: 'center'}}><MessageCircle size={52} color={C.plata} />Comentá</div>
-          <div style={{marginTop: 10, fontSize: 170, fontWeight: 900, color: C.noche, background: C.cyan, padding: '0 50px', borderRadius: 28, boxShadow: `0 0 ${60 * glow}px ${C.cyan}`, letterSpacing: 6}}>FLOTA</div>
+          <div style={{marginTop: 10, fontSize: 104, lineHeight: 1.02, fontWeight: 900, color: C.noche, background: C.cyan, padding: '14px 44px', borderRadius: 28, boxShadow: `0 0 ${60 * glow}px ${C.cyan}`, letterSpacing: 2}}>VEHÍCULOS<br />CORPORATIVOS</div>
           <div style={{marginTop: 18, fontSize: 46, fontWeight: 700, color: C.blanco}}>y te armamos un plan de mantenimiento</div>
         </div>
         <div style={{transform: `scale(${wa})`, opacity: Math.min(1, wa * 1.5), display: 'flex', alignItems: 'center', gap: 16, background: C.magenta, padding: '16px 36px', borderRadius: 999, boxShadow: `0 0 40px ${C.magenta}99`}}>

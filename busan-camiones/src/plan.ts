@@ -2,7 +2,7 @@
 // Tiempos en segundos sobre la voz de Sebastián (public/voz.mp3, toma 2).
 // Coordenadas en píxeles del video final (1080×1920).
 
-export const DURACION = 46.0;
+export const DURACION = 47.6;
 
 /** Fin del gancho (sin subtítulos antes) e inicio del cierre (CTA). */
 export const FIN_GANCHO = 3.45;
@@ -88,8 +88,8 @@ export const sonidosExtra: {t: number; s: Sfx; v?: number}[] = [
   ...[0, 1, 2, 3, 4].map((i) => ({t: 5.45 + i * 0.23, s: 'tick' as Sfx})), // lista
   {t: 38.9, s: 'riser', v: 0.35},
   {t: INICIO_CIERRE, s: 'impact', v: 0.4},
-  {t: 41.68, s: 'ding'}, // FLOTA
-  {t: 43.3, s: 'whoosh'},
+  {t: 41.9, s: 'ding'}, // VEHÍCULOS CORPORATIVOS
+  {t: 44.2, s: 'whoosh'},
 ];
 
 /** Palabras que salen resaltadas en los subtítulos. */
@@ -103,5 +103,5 @@ export const WHATSAPP = '76029651';
 
 /** Textos del gancho y del cierre. */
 export const GANCHO = {l1: '¿Tu camión', l2: 'se para?', l3: 'Tu negocio también', t2: 0.88, t3: 2.8};
-export const CIERRE = {pregunta1: '¿Tu empresa tiene', pregunta2: 'camiones?', tFlota: 41.68, tWa: 42.9, tLogo: 43.3};
+export const CIERRE = {pregunta1: '¿Tu empresa tiene', pregunta2: 'camiones?', tFlota: 41.9, tWa: 43.6, tLogo: 44.2};
 export const PORTADA = {etiqueta: 'Camiones', l1: 'Mantenimiento', l2: 'preventivo', l3: 'punto por punto'};
