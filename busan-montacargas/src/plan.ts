@@ -2,7 +2,7 @@
 // Tiempos en segundos sobre la voz de Sebastián (public/voz.mp3).
 // Coordenadas en píxeles del video final (1080×1920).
 
-export const DURACION = 46.5;
+export const DURACION = 51.6;
 
 /** Qué clip se ve en cada tramo. `off` = segundo del clip desde el que arranca. */
 export const montaje: {clip: string; desde: number; hasta: number; off: number; zoom?: number}[] = [
@@ -20,14 +20,18 @@ export const montaje: {clip: string; desde: number; hasta: number; off: number; 
   {clip: 'm02', desde: 18.75, hasta: 24.12, off: 0.5}, // 03 frenos
   {clip: 'm18', desde: 24.12, hasta: 25.7, off: 0.2}, // 04 mástil
   {clip: 'm20', desde: 25.7, hasta: 29.76, off: 2.4}, // cadenas, poleas, cilindros
-  {clip: 'm15', desde: 29.76, hasta: 33.3, off: 0.2}, // 05 eléctrico
-  {clip: 'm22', desde: 33.3, hasta: 34.65, off: 0.2}, // batería de tracción
-  {clip: 'm19', desde: 34.65, hasta: 35.4, off: 0.2}, // cableado
-  {clip: 'm12', desde: 35.4, hasta: 36.4, off: 0.2}, // controlador
-  {clip: 'm21', desde: 36.4, hasta: 37.1, off: 0.5}, // combustión
-  {clip: 'm17', desde: 37.1, hasta: 38.3, off: 0.5}, // eléctrico
-  {clip: 'm23', desde: 38.3, hasta: 40.0, off: 0.5}, // listo
-  {clip: 'm18', desde: 40.0, hasta: DURACION, off: 1.5}, // fondo del cierre
+  // 05 eléctrico: tomas y fotos nuevas (carpetas "Nuevas montacargas" y "Fotos montacargas")
+  {clip: 'p1', desde: 29.62, hasta: 32.42, off: 0.0}, // montacargas eléctrico completo
+  {clip: 'e04', desde: 32.42, hasta: 34.82, off: 0.3}, // batería de tracción
+  {clip: 'p4', desde: 34.82, hasta: 36.1, off: 0.2}, // multímetro: celda por celda
+  {clip: 'e03', desde: 36.1, hasta: 37.4, off: 0.3}, // conexiones
+  {clip: 'e01', desde: 37.4, hasta: 38.4, off: 0.8}, // cableado
+  {clip: 'e02', desde: 38.4, hasta: 39.6, off: 0.3}, // controlador
+  {clip: 'e05', desde: 39.6, hasta: 40.7, off: 0.6}, // reparación de placa
+  {clip: 'm21', desde: 40.7, hasta: 41.42, off: 0.5}, // combustión
+  {clip: 'p2', desde: 41.42, hasta: 42.6, off: 0.2}, // eléctrico
+  {clip: 'p5', desde: 42.6, hasta: 44.4, off: 0.2}, // tablero con batería cargada: listo
+  {clip: 'm18', desde: 44.4, hasta: DURACION, off: 1.5}, // fondo del cierre
 ];
 
 export type Sfx = 'whoosh' | 'pop' | 'ding' | 'impact' | 'tick' | 'riser';
@@ -65,15 +69,18 @@ export const resaltes: Resalte[] = [
   {k: 'aro', t: 26.4, hasta: 29.76, x: 282, y: 125, r: 105, x2: 372, y2: 335, t2: 29.6, label: 'Poleas', lx: 230, ly: 560},
   {k: 'flecha', t: 26.8, hasta: 29.76, x: 543, y: 1180, lx: 330, ly: 960, label: 'Cilindros hidráulicos'},
 
-  {k: 'seccion', t: 29.76, hasta: 36.4, n: '05', titulo: 'Eléctrico', icono: 'zap'},
-  {k: 'chip', t: 32.4, hasta: 33.3, y: 760, label: 'Montacargas eléctricos', icono: 'battery'},
-  {k: 'caja', t: 33.44, hasta: 34.65, x: 420, y: 790, w: 580, h: 440, label: 'Batería de tracción'},
-  {k: 'aro', t: 34.72, hasta: 35.4, x: 370, y: 650, r: 200, label: 'Cableado', dy: 1},
-  {k: 'chip', t: 35.44, hasta: 36.4, y: 700, label: 'Controlador', icono: 'cpu'},
+  {k: 'seccion', t: 29.66, hasta: 40.7, n: '05', titulo: 'Eléctrico', icono: 'zap'},
+  {k: 'chip', t: 32.62, hasta: 33.6, y: 1060, label: 'Montacargas eléctricos', icono: 'battery'},
+  {k: 'caja', t: 33.7, hasta: 34.82, x: 110, y: 530, w: 940, h: 560, label: 'Batería de tracción'},
+  {k: 'aro', t: 34.86, hasta: 36.1, x: 615, y: 1095, r: 190, label: 'Celda por celda', dy: -1},
+  {k: 'flecha', t: 36.6, hasta: 37.4, x: 660, y: 740, lx: 330, ly: 520, label: 'Conexiones'},
+  {k: 'chip', t: 37.58, hasta: 38.4, y: 1060, label: 'Cableado', icono: 'zap'},
+  {k: 'aro', t: 39.14, hasta: 39.6, x: 690, y: 760, r: 200, label: 'Controlador', dy: 1},
+  {k: 'chip', t: 39.62, hasta: 40.7, y: 560, label: 'Reparación a nivel de placa', icono: 'cpu'},
 
-  {k: 'chip', t: 36.48, hasta: 37.1, y: 560, label: 'A combustión', icono: 'fuel'},
-  {k: 'chip', t: 37.12, hasta: 38.3, y: 560, label: 'Eléctrico', icono: 'zap'},
-  {k: 'chip', t: 38.32, hasta: 40.0, y: 560, label: 'Listo para trabajar', icono: 'check', color: 'cyan'},
+  {k: 'chip', t: 40.82, hasta: 41.42, y: 560, label: 'A combustión', icono: 'fuel'},
+  {k: 'chip', t: 41.44, hasta: 42.6, y: 560, label: 'Eléctrico', icono: 'zap'},
+  {k: 'aro', t: 42.62, hasta: 44.4, x: 640, y: 905, r: 230, label: 'Batería cargada · Listo para trabajar', dy: -1},
 ];
 
 /** Efecto de sonido de cada tipo de resalte. */
@@ -88,17 +95,17 @@ export const sonidosExtra: {t: number; s: Sfx; v?: number}[] = [
   {t: 1.64, s: 'impact', v: 0.5}, // PLATA PERDIDA
   {t: 4.2, s: 'pop'}, // BUSAN
   ...[0, 1, 2, 3, 4].map((i) => ({t: 5.25 + i * 0.22, s: 'tick' as Sfx})), // lista
-  {t: 39.0, s: 'riser', v: 0.35},
-  {t: 40.0, s: 'impact', v: 0.4},
-  {t: 42.04, s: 'ding'}, // FLOTA
-  {t: 44.4, s: 'whoosh'},
+  {t: 43.4, s: 'riser', v: 0.35},
+  {t: 44.4, s: 'impact', v: 0.4},
+  {t: 46.66, s: 'ding'}, // MONTACARGAS
+  {t: 48.9, s: 'whoosh'},
 ];
 
 /** Palabras que salen resaltadas en los subtítulos. */
 export const clave = [
   'busan', 'sistema', 'motor', 'cilindros', 'culata', 'empaquetaduras', 'aceite', 'horas', 'horometro',
   'frenos', 'tambores', 'zapatas', 'seguridad', 'mastil', 'cadenas', 'poleas', 'hidraulicos', 'electricidad',
-  'electronica', 'bateria', 'traccion', 'cableado', 'controlador', 'combustion', 'electrico', 'listo',
+  'electronica', 'bateria', 'traccion', 'celda', 'conexiones', 'cableado', 'controlador', 'placa', 'combustion', 'electrico', 'listo',
 ];
 
 export const WHATSAPP = '76029651';

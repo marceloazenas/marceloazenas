@@ -1,1 +1,662 @@
-[{"text": "Un", "start": 0.08, "end": 0.12}, {"text": "montacargas", "start": 0.16, "end": 0.72}, {"text": "parado", "start": 0.8, "end": 1.36}, {"text": "es", "start": 1.48, "end": 1.6}, {"text": "plata", "start": 1.64, "end": 2}, {"text": "perdida", "start": 2.12, "end": 2.56}, {"text": "para", "start": 2.64, "end": 2.72}, {"text": "tu", "start": 2.76, "end": 2.8}, {"text": "empresa.", "start": 3.04, "end": 3.68}, {"text": "Por", "start": 3.817, "end": 3.84}, {"text": "eso", "start": 3.92, "end": 4}, {"text": "en", "start": 4.04, "end": 4.08}, {"text": "BUSAN", "start": 4.2, "end": 4.4}, {"text": "lo", "start": 4.48, "end": 4.56}, {"text": "revisamos", "start": 4.6, "end": 5.12}, {"text": "sistema", "start": 5.16, "end": 5.68}, {"text": "por", "start": 5.76, "end": 5.84}, {"text": "sistema.", "start": 5.88, "end": 6.72}, {"text": "Uno:", "start": 6.84, "end": 7.28}, {"text": "el", "start": 7.32, "end": 7.36}, {"text": "motor.", "start": 7.44, "end": 8.16}, {"text": "Revisamos", "start": 8.24, "end": 8.64}, {"text": "cilindros,", "start": 8.76, "end": 9.36}, {"text": "culata", "start": 9.44, "end": 9.76}, {"text": "y", "start": 9.8, "end": 9.84}, {"text": "empaquetaduras,", "start": 9.92, "end": 10.8}, {"text": "y", "start": 10.84, "end": 10.88}, {"text": "reparamos", "start": 10.96, "end": 11.44}, {"text": "lo", "start": 11.52, "end": 11.56}, {"text": "que", "start": 11.6, "end": 11.68}, {"text": "está", "start": 11.76, "end": 11.92}, {"text": "desgastado.", "start": 12, "end": 12.96}, {"text": "Dos:", "start": 13.12, "end": 13.52}, {"text": "el", "start": 13.56, "end": 13.6}, {"text": "aceite.", "start": 13.68, "end": 14.4}, {"text": "Se", "start": 14.44, "end": 14.48}, {"text": "cambia", "start": 14.56, "end": 14.88}, {"text": "por", "start": 14.96, "end": 15.04}, {"text": "horas", "start": 15.12, "end": 15.28}, {"text": "de", "start": 15.36, "end": 15.44}, {"text": "trabajo,", "start": 15.48, "end": 16}, {"text": "y", "start": 16.04, "end": 16.08}, {"text": "esto", "start": 16.2, "end": 16.32}, {"text": "que", "start": 16.4, "end": 16.48}, {"text": "ves", "start": 16.64, "end": 16.8}, {"text": "es", "start": 16.84, "end": 16.88}, {"text": "el", "start": 16.96, "end": 17.04}, {"text": "horómetro,", "start": 17.12, "end": 17.68}, {"text": "que", "start": 17.72, "end": 17.76}, {"text": "las", "start": 17.84, "end": 17.92}, {"text": "cuenta.", "start": 18, "end": 18.64}, {"text": "Tres:", "start": 18.747, "end": 19.2}, {"text": "los", "start": 19.28, "end": 19.36}, {"text": "frenos.", "start": 19.44, "end": 20.16}, {"text": "Revisamos", "start": 20.2, "end": 20.64}, {"text": "tambores", "start": 20.76, "end": 21.12}, {"text": "y", "start": 21.147, "end": 21.173}, {"text": "zapatas,", "start": 21.2, "end": 21.84}, {"text": "porque", "start": 21.92, "end": 22.04}, {"text": "frenar", "start": 22.08, "end": 22.4}, {"text": "con", "start": 22.48, "end": 22.64}, {"text": "carga", "start": 22.773, "end": 23.04}, {"text": "es", "start": 23.12, "end": 23.2}, {"text": "seguridad.", "start": 23.28, "end": 24.08}, {"text": "Cuatro:", "start": 24.12, "end": 24.64}, {"text": "el", "start": 24.72, "end": 24.8}, {"text": "mástil.", "start": 24.88, "end": 25.6}, {"text": "Cadenas,", "start": 25.733, "end": 26.24}, {"text": "poleas", "start": 26.4, "end": 26.64}, {"text": "y", "start": 26.72, "end": 26.76}, {"text": "cilindros", "start": 26.8, "end": 27.2}, {"text": "hidráulicos,", "start": 27.28, "end": 27.92}, {"text": "que", "start": 27.96, "end": 28}, {"text": "son", "start": 28.08, "end": 28.16}, {"text": "los", "start": 28.24, "end": 28.32}, {"text": "que", "start": 28.36, "end": 28.4}, {"text": "levantan", "start": 28.48, "end": 28.88}, {"text": "la", "start": 28.96, "end": 29.04}, {"text": "carga.", "start": 29.147, "end": 29.68}, {"text": "Cinco:", "start": 29.76, "end": 30.32}, {"text": "electricidad", "start": 30.52, "end": 31.04}, {"text": "y", "start": 31.08, "end": 31.12}, {"text": "electrónica.", "start": 31.2, "end": 32.16}, {"text": "En", "start": 32.2, "end": 32.24}, {"text": "los", "start": 32.28, "end": 32.32}, {"text": "eléctricos", "start": 32.4, "end": 32.84}, {"text": "revisamos", "start": 32.88, "end": 33.28}, {"text": "la", "start": 33.32, "end": 33.36}, {"text": "batería", "start": 33.44, "end": 33.76}, {"text": "de", "start": 33.8, "end": 33.84}, {"text": "tracción,", "start": 33.92, "end": 34.48}, {"text": "el", "start": 34.56, "end": 34.64}, {"text": "cableado", "start": 34.72, "end": 35.2}, {"text": "y", "start": 35.24, "end": 35.28}, {"text": "el", "start": 35.36, "end": 35.4}, {"text": "controlador.", "start": 35.44, "end": 36.32}, {"text": "A", "start": 36.387, "end": 36.4}, {"text": "combustión", "start": 36.48, "end": 36.96}, {"text": "o", "start": 37, "end": 37.04}, {"text": "eléctrico,", "start": 37.12, "end": 37.68}, {"text": "lo", "start": 37.72, "end": 37.76}, {"text": "dejamos", "start": 37.84, "end": 38.24}, {"text": "listo", "start": 38.32, "end": 38.6}, {"text": "para", "start": 38.64, "end": 38.8}, {"text": "volver", "start": 38.88, "end": 39.12}, {"text": "a", "start": 39.147, "end": 39.173}, {"text": "trabajar.", "start": 39.2, "end": 40}, {"text": "¿Tu", "start": 40.027, "end": 40.08}, {"text": "empresa", "start": 40.24, "end": 40.4}, {"text": "tiene", "start": 40.48, "end": 40.64}, {"text": "montacargas?", "start": 40.72, "end": 41.6}, {"text": "Comentá", "start": 41.68, "end": 42}, {"text": "FLOTA", "start": 42.04, "end": 42.48}, {"text": "y", "start": 42.52, "end": 42.56}, {"text": "te", "start": 42.6, "end": 42.64}, {"text": "armamos", "start": 42.72, "end": 43.04}, {"text": "un", "start": 43.12, "end": 43.2}, {"text": "plan", "start": 43.28, "end": 43.36}, {"text": "de", "start": 43.44, "end": 43.52}, {"text": "mantenimiento.", "start": 43.6, "end": 44.4}]
+[
+ {
+  "text": "Un",
+  "start": 0.08,
+  "end": 0.12
+ },
+ {
+  "text": "montacargas",
+  "start": 0.16,
+  "end": 0.72
+ },
+ {
+  "text": "parado",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "text": "es",
+  "start": 1.48,
+  "end": 1.6
+ },
+ {
+  "text": "plata",
+  "start": 1.64,
+  "end": 2
+ },
+ {
+  "text": "perdida",
+  "start": 2.12,
+  "end": 2.56
+ },
+ {
+  "text": "para",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "text": "tu",
+  "start": 2.76,
+  "end": 2.8
+ },
+ {
+  "text": "empresa.",
+  "start": 3.04,
+  "end": 3.68
+ },
+ {
+  "text": "Por",
+  "start": 3.817,
+  "end": 3.84
+ },
+ {
+  "text": "eso",
+  "start": 3.92,
+  "end": 4
+ },
+ {
+  "text": "en",
+  "start": 4.04,
+  "end": 4.08
+ },
+ {
+  "text": "BUSAN",
+  "start": 4.2,
+  "end": 4.4
+ },
+ {
+  "text": "lo",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "text": "revisamos",
+  "start": 4.6,
+  "end": 5.12
+ },
+ {
+  "text": "sistema",
+  "start": 5.16,
+  "end": 5.68
+ },
+ {
+  "text": "por",
+  "start": 5.76,
+  "end": 5.84
+ },
+ {
+  "text": "sistema.",
+  "start": 5.88,
+  "end": 6.72
+ },
+ {
+  "text": "Uno:",
+  "start": 6.84,
+  "end": 7.28
+ },
+ {
+  "text": "el",
+  "start": 7.32,
+  "end": 7.36
+ },
+ {
+  "text": "motor.",
+  "start": 7.44,
+  "end": 8.16
+ },
+ {
+  "text": "Revisamos",
+  "start": 8.24,
+  "end": 8.64
+ },
+ {
+  "text": "cilindros,",
+  "start": 8.76,
+  "end": 9.36
+ },
+ {
+  "text": "culata",
+  "start": 9.44,
+  "end": 9.76
+ },
+ {
+  "text": "y",
+  "start": 9.8,
+  "end": 9.84
+ },
+ {
+  "text": "empaquetaduras,",
+  "start": 9.92,
+  "end": 10.8
+ },
+ {
+  "text": "y",
+  "start": 10.84,
+  "end": 10.88
+ },
+ {
+  "text": "reparamos",
+  "start": 10.96,
+  "end": 11.44
+ },
+ {
+  "text": "lo",
+  "start": 11.52,
+  "end": 11.56
+ },
+ {
+  "text": "que",
+  "start": 11.6,
+  "end": 11.68
+ },
+ {
+  "text": "está",
+  "start": 11.76,
+  "end": 11.92
+ },
+ {
+  "text": "desgastado.",
+  "start": 12,
+  "end": 12.96
+ },
+ {
+  "text": "Dos:",
+  "start": 13.12,
+  "end": 13.52
+ },
+ {
+  "text": "el",
+  "start": 13.56,
+  "end": 13.6
+ },
+ {
+  "text": "aceite.",
+  "start": 13.68,
+  "end": 14.4
+ },
+ {
+  "text": "Se",
+  "start": 14.44,
+  "end": 14.48
+ },
+ {
+  "text": "cambia",
+  "start": 14.56,
+  "end": 14.88
+ },
+ {
+  "text": "por",
+  "start": 14.96,
+  "end": 15.04
+ },
+ {
+  "text": "horas",
+  "start": 15.12,
+  "end": 15.28
+ },
+ {
+  "text": "de",
+  "start": 15.36,
+  "end": 15.44
+ },
+ {
+  "text": "trabajo,",
+  "start": 15.48,
+  "end": 16
+ },
+ {
+  "text": "y",
+  "start": 16.04,
+  "end": 16.08
+ },
+ {
+  "text": "esto",
+  "start": 16.2,
+  "end": 16.32
+ },
+ {
+  "text": "que",
+  "start": 16.4,
+  "end": 16.48
+ },
+ {
+  "text": "ves",
+  "start": 16.64,
+  "end": 16.8
+ },
+ {
+  "text": "es",
+  "start": 16.84,
+  "end": 16.88
+ },
+ {
+  "text": "el",
+  "start": 16.96,
+  "end": 17.04
+ },
+ {
+  "text": "horómetro,",
+  "start": 17.12,
+  "end": 17.68
+ },
+ {
+  "text": "que",
+  "start": 17.72,
+  "end": 17.76
+ },
+ {
+  "text": "las",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "text": "cuenta.",
+  "start": 18,
+  "end": 18.64
+ },
+ {
+  "text": "Tres:",
+  "start": 18.747,
+  "end": 19.2
+ },
+ {
+  "text": "los",
+  "start": 19.28,
+  "end": 19.36
+ },
+ {
+  "text": "frenos.",
+  "start": 19.44,
+  "end": 20.16
+ },
+ {
+  "text": "Revisamos",
+  "start": 20.2,
+  "end": 20.64
+ },
+ {
+  "text": "tambores",
+  "start": 20.76,
+  "end": 21.12
+ },
+ {
+  "text": "y",
+  "start": 21.147,
+  "end": 21.173
+ },
+ {
+  "text": "zapatas,",
+  "start": 21.2,
+  "end": 21.84
+ },
+ {
+  "text": "porque",
+  "start": 21.92,
+  "end": 22.04
+ },
+ {
+  "text": "frenar",
+  "start": 22.08,
+  "end": 22.4
+ },
+ {
+  "text": "con",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "text": "carga",
+  "start": 22.773,
+  "end": 23.04
+ },
+ {
+  "text": "es",
+  "start": 23.12,
+  "end": 23.2
+ },
+ {
+  "text": "seguridad.",
+  "start": 23.28,
+  "end": 24.08
+ },
+ {
+  "text": "Cuatro:",
+  "start": 24.12,
+  "end": 24.64
+ },
+ {
+  "text": "el",
+  "start": 24.72,
+  "end": 24.8
+ },
+ {
+  "text": "mástil.",
+  "start": 24.88,
+  "end": 25.6
+ },
+ {
+  "text": "Cadenas,",
+  "start": 25.733,
+  "end": 26.24
+ },
+ {
+  "text": "poleas",
+  "start": 26.4,
+  "end": 26.64
+ },
+ {
+  "text": "y",
+  "start": 26.72,
+  "end": 26.76
+ },
+ {
+  "text": "cilindros",
+  "start": 26.8,
+  "end": 27.2
+ },
+ {
+  "text": "hidráulicos,",
+  "start": 27.28,
+  "end": 27.92
+ },
+ {
+  "text": "que",
+  "start": 27.96,
+  "end": 28
+ },
+ {
+  "text": "son",
+  "start": 28.08,
+  "end": 28.16
+ },
+ {
+  "text": "los",
+  "start": 28.24,
+  "end": 28.32
+ },
+ {
+  "text": "que",
+  "start": 28.36,
+  "end": 28.4
+ },
+ {
+  "text": "levantan",
+  "start": 28.48,
+  "end": 28.88
+ },
+ {
+  "text": "la",
+  "start": 28.96,
+  "end": 29.04
+ },
+ {
+  "text": "carga.",
+  "start": 29.147,
+  "end": 29.68
+ },
+ {
+  "text": "Cinco:",
+  "start": 29.62,
+  "end": 30.34
+ },
+ {
+  "text": "electricidad",
+  "start": 30.58,
+  "end": 31.14
+ },
+ {
+  "text": "y",
+  "start": 31.22,
+  "end": 31.26
+ },
+ {
+  "text": "electrónica.",
+  "start": 31.3,
+  "end": 32.22
+ },
+ {
+  "text": "En",
+  "start": 32.42,
+  "end": 32.5
+ },
+ {
+  "text": "los",
+  "start": 32.54,
+  "end": 32.58
+ },
+ {
+  "text": "eléctricos",
+  "start": 32.66,
+  "end": 33.14
+ },
+ {
+  "text": "medimos",
+  "start": 33.22,
+  "end": 33.54
+ },
+ {
+  "text": "la",
+  "start": 33.58,
+  "end": 33.62
+ },
+ {
+  "text": "batería",
+  "start": 33.7,
+  "end": 34.02
+ },
+ {
+  "text": "de",
+  "start": 34.1,
+  "end": 34.14
+ },
+ {
+  "text": "tracción",
+  "start": 34.18,
+  "end": 34.66
+ },
+ {
+  "text": "celda",
+  "start": 34.82,
+  "end": 35.14
+ },
+ {
+  "text": "por",
+  "start": 35.22,
+  "end": 35.3
+ },
+ {
+  "text": "celda,",
+  "start": 35.38,
+  "end": 36.02
+ },
+ {
+  "text": "revisamos",
+  "start": 36.1,
+  "end": 36.5
+ },
+ {
+  "text": "las",
+  "start": 36.58,
+  "end": 36.66
+ },
+ {
+  "text": "conexiones",
+  "start": 36.74,
+  "end": 37.38
+ },
+ {
+  "text": "y",
+  "start": 37.407,
+  "end": 37.433
+ },
+ {
+  "text": "el",
+  "start": 37.46,
+  "end": 37.54
+ },
+ {
+  "text": "cableado,",
+  "start": 37.58,
+  "end": 38.26
+ },
+ {
+  "text": "y",
+  "start": 38.3,
+  "end": 38.34
+ },
+ {
+  "text": "reparamos",
+  "start": 38.42,
+  "end": 38.82
+ },
+ {
+  "text": "el",
+  "start": 38.9,
+  "end": 38.98
+ },
+ {
+  "text": "controlador",
+  "start": 39.14,
+  "end": 39.54
+ },
+ {
+  "text": "a",
+  "start": 39.58,
+  "end": 39.62
+ },
+ {
+  "text": "nivel",
+  "start": 39.74,
+  "end": 39.86
+ },
+ {
+  "text": "de",
+  "start": 39.94,
+  "end": 39.98
+ },
+ {
+  "text": "placa.",
+  "start": 40.02,
+  "end": 40.66
+ },
+ {
+  "text": "A",
+  "start": 40.7,
+  "end": 40.74
+ },
+ {
+  "text": "combustión",
+  "start": 40.82,
+  "end": 41.3
+ },
+ {
+  "text": "o",
+  "start": 41.34,
+  "end": 41.38
+ },
+ {
+  "text": "eléctrico,",
+  "start": 41.42,
+  "end": 42.1
+ },
+ {
+  "text": "lo",
+  "start": 42.14,
+  "end": 42.18
+ },
+ {
+  "text": "dejamos",
+  "start": 42.22,
+  "end": 42.58
+ },
+ {
+  "text": "listo",
+  "start": 42.66,
+  "end": 42.98
+ },
+ {
+  "text": "para",
+  "start": 43.06,
+  "end": 43.22
+ },
+ {
+  "text": "volver",
+  "start": 43.3,
+  "end": 43.46
+ },
+ {
+  "text": "a",
+  "start": 43.54,
+  "end": 43.58
+ },
+ {
+  "text": "trabajar.",
+  "start": 43.62,
+  "end": 44.3
+ },
+ {
+  "text": "¿Tu",
+  "start": 44.5,
+  "end": 44.58
+ },
+ {
+  "text": "empresa",
+  "start": 44.74,
+  "end": 44.9
+ },
+ {
+  "text": "tiene",
+  "start": 44.94,
+  "end": 45.06
+ },
+ {
+  "text": "montacargas?",
+  "start": 45.14,
+  "end": 45.94
+ },
+ {
+  "text": "Comentá",
+  "start": 46.1,
+  "end": 46.5
+ },
+ {
+  "text": "MONTACARGAS",
+  "start": 46.66,
+  "end": 47.54
+ },
+ {
+  "text": "y",
+  "start": 47.58,
+  "end": 47.62
+ },
+ {
+  "text": "te",
+  "start": 47.66,
+  "end": 47.7
+ },
+ {
+  "text": "armamos",
+  "start": 47.78,
+  "end": 48.1
+ },
+ {
+  "text": "un",
+  "start": 48.18,
+  "end": 48.26
+ },
+ {
+  "text": "plan",
+  "start": 48.34,
+  "end": 48.42
+ },
+ {
+  "text": "de",
+  "start": 48.5,
+  "end": 48.54
+ },
+ {
+  "text": "mantenimiento.",
+  "start": 48.58,
+  "end": 49.54
+ }
+]

@@ -263,10 +263,10 @@ const Gancho: React.FC = () => {
 
 const Cierre: React.FC = () => {
   const f = useCurrentFrame();
-  const a = F(40.0);
+  const a = F(44.4);
   if (f < a) return null;
   const dim = ease(f, a, a + 10);
-  const q = pop(f, a + 2), flota = pop(f, F(42.04), 8), wa = pop(f, F(43.3)), logo = pop(f, F(44.4), 11);
+  const q = pop(f, a + 2), flota = pop(f, F(46.66), 8), wa = pop(f, F(47.9)), logo = pop(f, F(48.9), 11);
   const glow = 0.6 + Math.sin(f / 5) * 0.4;
   return (
     <AbsoluteFill style={{fontFamily}}>
@@ -278,7 +278,7 @@ const Cierre: React.FC = () => {
         </div>
         <div style={{transform: `scale(${flota})`, opacity: Math.min(1, flota * 1.5), textAlign: 'center'}}>
           <div style={{fontSize: 52, fontWeight: 800, color: C.plata, display: 'flex', alignItems: 'center', gap: 14, justifyContent: 'center'}}><MessageCircle size={52} color={C.plata} />Comentá</div>
-          <div style={{marginTop: 10, fontSize: 170, fontWeight: 900, color: C.noche, background: C.cyan, padding: '0 50px', borderRadius: 28, boxShadow: `0 0 ${60 * glow}px ${C.cyan}`, letterSpacing: 6}}>FLOTA</div>
+          <div style={{marginTop: 10, fontSize: 124, fontWeight: 900, color: C.noche, background: C.cyan, padding: '0 40px', borderRadius: 28, boxShadow: `0 0 ${60 * glow}px ${C.cyan}`, letterSpacing: 3}}>MONTACARGAS</div>
           <div style={{marginTop: 18, fontSize: 46, fontWeight: 700, color: C.blanco}}>y te armamos un plan de mantenimiento</div>
         </div>
         <div style={{transform: `scale(${wa})`, opacity: Math.min(1, wa * 1.5), display: 'flex', alignItems: 'center', gap: 16, background: C.magenta, padding: '16px 36px', borderRadius: 999, boxShadow: `0 0 40px ${C.magenta}99`}}>
@@ -305,7 +305,7 @@ const grupos: Tok[][] = (() => {
     const brk = /[,.:;?!]$/.test(t.w) || cur.length >= 3;
     if (brk || i === toks.length - 1) { out.push(cur); cur = []; }
   });
-  return out.filter((g) => g[0].s >= 3.75 && g[0].s < 40.0);
+  return out.filter((g) => g[0].s >= 3.75 && g[0].s < 44.4);
 })();
 
 const Subtitulos: React.FC = () => {
@@ -339,7 +339,7 @@ const Subtitulos: React.FC = () => {
 const Logo: React.FC = () => {
   const f = useCurrentFrame();
   const p = pop(f, 2, 14);
-  const o = interpolate(f, [F(39.8), F(40.2)], [1, 0], clamp); // en el cierre el logo va grande
+  const o = interpolate(f, [F(44.2), F(44.6)], [1, 0], clamp); // en el cierre el logo va grande
   return (
     <div style={{position: 'absolute', top: 205, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: o * Math.min(1, p * 1.5)}}>
       <Img src={staticFile('marca/busan_logo_blanco.png')} style={{height: 118, filter: 'drop-shadow(0 4px 14px rgba(0,0,0,.65))', transform: `scale(${p})`}} />
