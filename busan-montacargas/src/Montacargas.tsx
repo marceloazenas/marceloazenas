@@ -6,16 +6,18 @@ import {
   ArrowUpToLine, Banknote, BatteryCharging, CircleCheck, Clock, Cog, Cpu, Disc3, Droplet, Forklift, Fuel,
   MessageCircle, Shield, Wrench, Zap,
 } from 'lucide-react';
-import {loadFont} from '@remotion/google-fonts/Montserrat';
+import {loadFont} from '@remotion/google-fonts/BarlowCondensed';
 import palabras from './palabras.json';
 import {DURACION, Resalte, WHATSAPP, clave, montaje, resaltes, sonidoDe, sonidosExtra} from './plan';
 
 export {DURACION};
 const FPS = 30;
-const {fontFamily} = loadFont('normal', {weights: ['600', '700', '800', '900'], subsets: ['latin']});
+const {fontFamily} = loadFont('italic', {weights: ['700', '800', '900'], subsets: ['latin']});
+loadFont('normal', {weights: ['700', '800', '900'], subsets: ['latin']});
 
-// Paleta de marca
-const C = {noche: '#071329', plata: '#CBD5E1', azul: '#0284C7', cyan: '#00E5FF', magenta: '#FF2A85', blanco: '#F5F8FC'};
+// Paleta BUSAN (banner "Maestranza Industrial"): azul rey, amarillo y azul marino.
+// `cyan` = acento principal (amarillo BUSAN), `magenta` = acento secundario (azul rey).
+const C = {noche: '#0A1A4F', plata: '#D5DCEB', azul: '#1D3FA8', cyan: '#FFC814', magenta: '#2350D8', blanco: '#FFFFFF'};
 
 const F = (s: number) => Math.round(s * FPS);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -73,7 +75,7 @@ const Video: React.FC = () => (
 const Etiqueta: React.FC<{texto: string; p: number; color?: string; size?: number}> = ({texto, p, color = C.cyan, size = 46}) => (
   <div style={{
     display: 'inline-block', whiteSpace: 'nowrap', fontFamily, fontWeight: 900, fontSize: size, textTransform: 'uppercase', letterSpacing: 1,
-    color: C.blanco, background: 'rgba(7,19,41,.88)', border: `4px solid ${color}`, borderRadius: 16, padding: '8px 22px',
+    color: C.blanco, background: 'rgba(10,26,79,.88)', border: `4px solid ${color}`, borderRadius: 16, padding: '8px 22px',
     boxShadow: `0 0 28px ${color}88, 0 10px 30px rgba(0,0,0,.5)`, transform: `scale(${p})`, opacity: Math.min(1, p * 1.6),
   }}>{texto}</div>
 );
@@ -158,8 +160,8 @@ const Chip: React.FC<{r: Extract<Resalte, {k: 'chip'}>}> = ({r}) => {
   return (
     <div style={{position: 'absolute', top: r.y, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: o}}>
       <div style={{
-        display: 'flex', alignItems: 'center', gap: 18, fontFamily, fontWeight: 900, fontSize: Math.min(50, Math.floor(1240 / r.label.length)), whiteSpace: 'nowrap', textTransform: 'uppercase', color: C.blanco,
-        background: col, padding: '18px 36px', borderRadius: 999, boxShadow: `0 0 40px ${col}aa, 0 12px 30px rgba(0,0,0,.45)`,
+        display: 'flex', alignItems: 'center', gap: 18, fontFamily, fontWeight: 900, fontSize: Math.min(58, Math.floor(1700 / r.label.length)), whiteSpace: 'nowrap', textTransform: 'uppercase', color: C.blanco,
+        background: col, border: `4px solid ${C.cyan}`, padding: '14px 36px', borderRadius: 999, boxShadow: `0 0 24px ${C.cyan}66, 0 12px 30px rgba(0,0,0,.45)`,
         transform: `translateY(${(1 - p) * 40}px) scale(${0.6 + p * 0.4})`, opacity: Math.min(1, p * 1.5), maxWidth: 900,
       }}>
         <Ic size={54} color={C.blanco} strokeWidth={2.6} />{r.label}
@@ -183,7 +185,7 @@ const Seccion: React.FC<{r: Extract<Resalte, {k: 'seccion'}>}> = ({r}) => {
   const tx = interpolate(toCorner, [0, 1], [-50, 0]);
   return (
     <div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}%, -50%) scale(${s * (0.5 + p * 0.5)})`, transformOrigin: 'left center', opacity: o * Math.min(1, p * 1.5)}}>
-      <div style={{display: 'flex', alignItems: 'center', gap: 22, fontFamily, background: 'rgba(7,19,41,.9)', border: `5px solid ${C.cyan}`, borderRadius: 30, padding: '16px 36px 16px 20px', boxShadow: `0 0 50px ${C.cyan}77`}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 22, fontFamily, background: 'rgba(10,26,79,.9)', border: `5px solid ${C.cyan}`, borderRadius: 30, padding: '16px 36px 16px 20px', boxShadow: `0 0 50px ${C.cyan}77`}}>
         <div style={{fontSize: 130, fontWeight: 900, color: C.cyan, lineHeight: 1, textShadow: `0 0 30px ${C.cyan}`}}>{r.n}</div>
         <div style={{width: 5, alignSelf: 'stretch', background: C.cyan + '66', borderRadius: 3}} />
         <Ic size={84} color={C.blanco} strokeWidth={2.2} />
@@ -209,7 +211,7 @@ const Lista: React.FC<{r: Extract<Resalte, {k: 'lista'}>}> = ({r}) => {
             <div style={{width: 86, height: 86, borderRadius: 22, background: C.cyan, display: 'grid', placeItems: 'center', boxShadow: `0 0 30px ${C.cyan}`}}>
               <Ic size={52} color={C.noche} strokeWidth={2.6} />
             </div>
-            <div style={{fontFamily, fontWeight: 900, fontSize: 62, color: C.blanco, textTransform: 'uppercase', background: 'rgba(7,19,41,.82)', padding: '6px 24px', borderRadius: 14}}>
+            <div style={{fontFamily, fontWeight: 900, fontSize: 62, color: C.blanco, textTransform: 'uppercase', background: 'rgba(10,26,79,.82)', padding: '6px 24px', borderRadius: 14}}>
               <span style={{color: C.cyan, marginRight: 16}}>0{i + 1}</span>{t}
             </div>
           </div>
@@ -268,7 +270,7 @@ const Cierre: React.FC = () => {
   const glow = 0.6 + Math.sin(f / 5) * 0.4;
   return (
     <AbsoluteFill style={{fontFamily}}>
-      <AbsoluteFill style={{background: `rgba(7,19,41,${0.78 * dim})`, backdropFilter: `blur(${8 * dim}px)`}} />
+      <AbsoluteFill style={{background: `rgba(10,26,79,${0.78 * dim})`, backdropFilter: `blur(${8 * dim}px)`}} />
       <AbsoluteFill style={{alignItems: 'center', top: 430, gap: 34}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 18, transform: `scale(${q})`, opacity: Math.min(1, q * 1.5)}}>
           <Forklift size={96} color={C.cyan} strokeWidth={2} />
@@ -315,12 +317,12 @@ const Subtitulos: React.FC = () => {
   const a = F(g[0].s - 0.05);
   const p = ease(f, a, a + 4);
   return (
-    <div style={{position: 'absolute', left: 70, right: 150, top: 1290, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '6px 22px', fontFamily, fontWeight: 900, fontSize: 70, textTransform: 'uppercase', transform: `translateY(${(1 - p) * 20}px) scale(${0.94 + p * 0.06})`, opacity: p}}>
+    <div style={{position: 'absolute', left: 70, right: 150, top: 1290, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '6px 0px', fontFamily, fontWeight: 900, fontSize: 84, textTransform: 'uppercase', transform: `translateY(${(1 - p) * 20}px) scale(${0.94 + p * 0.06})`, opacity: p}}>
       {g.map((w, k) => {
         const on = t >= w.s - 0.03;
         return (
           <span key={k} style={{
-            display: 'inline-block', color: w.key ? C.noche : on ? C.blanco : C.plata + 'aa',
+            display: 'inline-block', margin: '0 11px', color: w.key ? C.noche : on ? C.blanco : C.plata + 'aa',
             background: w.key ? (on ? C.cyan : C.cyan + '55') : 'transparent', padding: w.key ? '0 14px' : 0, borderRadius: 12,
             WebkitTextStroke: w.key ? undefined : '3px rgba(0,0,0,.85)', paintOrder: 'stroke fill',
             textShadow: w.key ? 'none' : '0 5px 0 rgba(0,0,0,.6)', boxShadow: w.key && on ? `0 0 26px ${C.cyan}aa` : 'none',
@@ -367,10 +369,10 @@ const Sonidos: React.FC = () => {
 /* ---------------- Composición ---------------- */
 
 export const Montacargas: React.FC = () => (
-  <AbsoluteFill style={{background: C.noche}}>
+  <AbsoluteFill style={{background: C.noche, fontStyle: 'italic'}}>
     <Video />
     {/* Viñeta y degradados para que textos y logo se lean siempre */}
-    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(7,19,41,.55) 0%, transparent 22%, transparent 58%, rgba(7,19,41,.75) 80%, rgba(7,19,41,.35) 100%)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,26,79,.55) 0%, transparent 22%, transparent 58%, rgba(10,26,79,.75) 80%, rgba(10,26,79,.35) 100%)'}} />
     <Gancho />
     <Resaltes />
     <Subtitulos />
@@ -383,9 +385,9 @@ export const Montacargas: React.FC = () => (
 /* ---------------- Portada ---------------- */
 
 export const Portada: React.FC = () => (
-  <AbsoluteFill style={{background: C.noche, fontFamily}}>
+  <AbsoluteFill style={{background: C.noche, fontFamily, fontStyle: 'italic'}}>
     <Img src={staticFile('portada_fondo.png')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(1.08) saturate(1.1)'}} />
-    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(7,19,41,.7) 0%, rgba(7,19,41,.25) 40%, rgba(7,19,41,.85) 100%)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(10,26,79,.7) 0%, rgba(10,26,79,.25) 40%, rgba(10,26,79,.85) 100%)'}} />
     <div style={{position: 'absolute', top: 205, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
       <Img src={staticFile('marca/busan_logo_blanco.png')} style={{height: 130}} />
     </div>

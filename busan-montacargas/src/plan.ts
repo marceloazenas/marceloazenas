@@ -56,7 +56,7 @@ export const resaltes: Resalte[] = [
   {k: 'aro', t: 17.12, hasta: 18.75, x: 411, y: 1080, r: 175, label: 'Horómetro', dy: -1},
 
   {k: 'seccion', t: 18.75, hasta: 24.12, n: '03', titulo: 'Frenos', icono: 'disc'},
-  {k: 'flecha', t: 20.76, hasta: 24.12, x: 190, y: 980, lx: 300, ly: 640, label: 'Tambor'},
+  {k: 'flecha', t: 20.76, hasta: 24.12, x: 190, y: 980, lx: 300, ly: 720, label: 'Tambor'},
   {k: 'aro', t: 21.2, hasta: 24.12, x: 651, y: 960, r: 125, label: 'Zapatas', dy: -1},
   {k: 'chip', t: 22.08, hasta: 24.12, y: 520, label: 'Frenar con carga = seguridad', icono: 'shield', color: 'magenta'},
 
