@@ -461,92 +461,97 @@
  },
  {
   "text": "Mantenimiento",
-  "start": 38.03,
-  "end": 38.43
+  "start": 37.9,
+  "end": 38.54
  },
  {
   "text": "general",
-  "start": 38.51,
-  "end": 38.91
+  "start": 38.62,
+  "end": 38.94
  },
  {
   "text": "para",
-  "start": 38.99,
-  "end": 39.15
+  "start": 39.02,
+  "end": 39.18
  },
  {
   "text": "autos,",
-  "start": 39.39,
-  "end": 39.67
+  "start": 39.26,
+  "end": 39.82
  },
  {
   "text": "camionetas",
-  "start": 39.71,
-  "end": 40.35
+  "start": 39.9,
+  "end": 40.62
  },
  {
   "text": "y",
-  "start": 40.43,
-  "end": 40.47
+  "start": 40.66,
+  "end": 40.7
  },
  {
-  "text": "flotas.",
-  "start": 40.51,
-  "end": 41.39
+  "text": "vehículos",
+  "start": 40.78,
+  "end": 41.26
+ },
+ {
+  "text": "corporativos.",
+  "start": 41.34,
+  "end": 42.38
  },
  {
   "text": "¿Hace",
-  "start": 41.417,
-  "end": 41.63
+  "start": 42.723,
+  "end": 42.936
  },
  {
   "text": "cuánto",
-  "start": 41.71,
-  "end": 41.95
+  "start": 43.016,
+  "end": 43.256
  },
  {
   "text": "no",
-  "start": 42.03,
-  "end": 42.11
+  "start": 43.336,
+  "end": 43.416
  },
  {
   "text": "revisás",
-  "start": 42.15,
-  "end": 42.51
+  "start": 43.456,
+  "end": 43.816
  },
  {
   "text": "el",
-  "start": 42.55,
-  "end": 42.59
+  "start": 43.856,
+  "end": 43.896
  },
  {
   "text": "tuyo?",
-  "start": 42.67,
-  "end": 43.23
+  "start": 43.976,
+  "end": 44.536
  },
  {
   "text": "Comentá",
-  "start": 43.31,
-  "end": 43.63
+  "start": 44.616,
+  "end": 44.936
  },
  {
   "text": "REVISIÓN",
-  "start": 43.79,
-  "end": 44.51
+  "start": 45.096,
+  "end": 45.816
  },
  {
   "text": "y",
-  "start": 44.55,
-  "end": 44.59
+  "start": 45.856,
+  "end": 45.896
  },
  {
   "text": "te",
-  "start": 44.63,
-  "end": 44.67
+  "start": 45.936,
+  "end": 45.976
  },
  {
   "text": "agendamos.",
-  "start": 44.75,
-  "end": 45.55
+  "start": 46.056,
+  "end": 46.856
  }
 ]
