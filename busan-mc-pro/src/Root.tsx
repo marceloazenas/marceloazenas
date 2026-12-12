@@ -1,0 +1,20 @@
+import React from 'react';
+import {Composition, Still} from 'remotion';
+import {Pro, PortadaPro} from './Pro';
+import {v1} from './videos/v1';
+import {v2} from './videos/v2';
+import {v3} from './videos/v3';
+import {v4} from './videos/v4';
+
+const VIDEOS = [v1, v2, v3, v4];
+
+export const Root: React.FC = () => (
+  <>
+    {VIDEOS.map((v) => (
+      <React.Fragment key={v.id}>
+        <Composition id={v.id} component={Pro} defaultProps={{v}} durationInFrames={Math.ceil(v.duracion * 30)} fps={30} width={1080} height={1920} />
+        <Still id={`${v.id}-portada`} component={PortadaPro} defaultProps={{v}} width={1080} height={1920} />
+      </React.Fragment>
+    ))}
+  </>
+);
