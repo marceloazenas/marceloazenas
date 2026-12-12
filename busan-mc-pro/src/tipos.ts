@@ -40,6 +40,8 @@ export type Escena = {
   transicion?: 'franjas' | 'flash' | 'barrido' | 'nada';
   /** Rótulo de sección arriba a la izquierda (p. ej. "01 · DIAGNÓSTICO"). */
   seccion?: string;
+  /** Tarjeta de paso: número gigante con contorno y nombre del paso (entra en t). */
+  paso?: {n: number; texto: string; t: number};
   sinSubtitulos?: boolean;
 };
 
@@ -64,5 +66,7 @@ export type Video = {
   clave: string[];
   sonidos: {t: number; s: Sfx; v?: number}[];
   serie: string; // texto del HUD, p. ej. "ESPECIALIDAD 01 · OVERHAUL"
+  /** Nombres de los pasos: barra segmentada bajo el logo que marca el paso actual. */
+  pasos?: string[];
   portada: {etiqueta: string; l1: string; l2: string; fondo: Medio};
 };

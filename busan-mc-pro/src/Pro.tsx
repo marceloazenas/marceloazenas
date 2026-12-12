@@ -260,9 +260,35 @@ const CapaV: React.FC<{c: Capa; e: Escena}> = ({c, e}) => {
   }
 };
 
+
+/* ---------------- Tarjeta de paso (número gigante) ---------------- */
+
+const PasoV: React.FC<{e: Escena; total?: number}> = ({e, total}) => {
+  const f = useCurrentFrame();
+  const P = e.paso!;
+  const a = F(P.t - e.desde);
+  const p = pop(f, a, 13), q = pop(f, a + 4, 12);
+  const x = interpolate(p, [0, 1], [700, 0]);
+  return (
+    <AbsoluteFill style={{fontFamily, textTransform: 'uppercase'}}>
+      <AbsoluteFill style={{background: 'rgba(10,26,79,.55)', opacity: ease(f, a - 2, a + 6)}} />
+      <div style={{position: 'absolute', top: 520, left: 0, right: 0, textAlign: 'center', fontSize: 46, fontWeight: 900, color: C.blanco, letterSpacing: 14, opacity: q}}>
+        Paso {P.n}{total ? ` de ${total}` : ''}
+      </div>
+      <div style={{position: 'absolute', top: 560, left: 0, right: 0, textAlign: 'center', fontSize: 520, fontWeight: 900, lineHeight: 1, color: 'transparent',
+        WebkitTextStroke: `10px ${C.amarillo}`, transform: `translateX(${x}px)`, opacity: Math.min(1, p * 2), filter: `drop-shadow(0 0 30px ${C.amarillo}88)`}}>
+        {String(P.n).padStart(2, '0')}
+      </div>
+      <div style={{position: 'absolute', top: 1110, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{fontSize: Math.min(110, Math.floor(1700 / P.texto.length)), fontWeight: 900, color: C.noche, background: C.amarillo, padding: '4px 40px', transform: `scaleX(${q}) skewX(-6deg)`, boxShadow: `0 0 40px ${C.amarillo}88`}}>{P.texto}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /* ---------------- Escena ---------------- */
 
-const EscenaV: React.FC<{e: Escena}> = ({e}) => {
+const EscenaV: React.FC<{e: Escena; total?: number}> = ({e, total}) => {
   const dur = F(e.hasta) - F(e.desde);
   return (
     <AbsoluteFill>
@@ -274,6 +300,7 @@ const EscenaV: React.FC<{e: Escena}> = ({e}) => {
       {e.capas?.map((c, i) => <CapaV key={i} c={c} e={e} />)}
       {e.titular && <Titular e={e} />}
       {e.lista && <Lista e={e} />}
+      {e.paso && <PasoV e={e} total={total} />}
       <Transicion tipo={e.transicion ?? 'flash'} />
     </AbsoluteFill>
   );
@@ -295,9 +322,20 @@ const Hud: React.FC<{v: Video}> = ({v}) => {
     <AbsoluteFill style={{opacity: o, fontFamily}}>
       <div style={{position: 'absolute', top: 200, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
         <Img src={staticFile('marca/busan_logo_blanco.png')} style={{height: 108, filter: 'drop-shadow(0 4px 14px rgba(0,0,0,.7))', transform: `scale(${p})`}} />
-        <div style={{width: 340, height: 6, background: 'rgba(255,255,255,.25)', borderRadius: 3, overflow: 'hidden'}}>
+        {!v.pasos && <div style={{width: 340, height: 6, background: 'rgba(255,255,255,.25)', borderRadius: 3, overflow: 'hidden'}}>
           <div style={{width: `${prog * 100}%`, height: '100%', background: C.amarillo}} />
-        </div>
+        </div>}
+        {v.pasos && (() => {
+          const cur = [...v.escenas].reverse().find((e) => e.paso && F(e.paso.t) <= f)?.paso?.n ?? 0;
+          return (
+            <div style={{display: 'flex', gap: 8, marginTop: 4}}>
+              {v.pasos.map((nm, i) => (
+                <div key={i} style={{width: 74, height: 12, borderRadius: 3, background: i + 1 < cur ? C.amarillo : i + 1 === cur ? C.blanco : 'rgba(255,255,255,.25)',
+                  boxShadow: i + 1 === cur ? `0 0 14px ${C.blanco}` : 'none'}} />
+              ))}
+            </div>
+          );
+        })()}
         <div style={{fontSize: 30, fontWeight: 800, color: C.blanco, letterSpacing: 4, textTransform: 'uppercase', textShadow: '0 2px 8px rgba(0,0,0,.8)', opacity: esc?.grafico ? 0.9 : 1}}>{v.serie}</div>
       </div>
       {sec && (
@@ -393,6 +431,7 @@ const Sonidos: React.FC<{v: Video}> = ({v}) => {
   const auto = v.escenas.flatMap((e) => [
     ...(e.transicion === 'franjas' ? [{t: e.desde, s: 'whoosh' as const, v: 0.4}] : []),
     ...(e.titular ? (e.titular.ts ?? [e.desde]).map((t) => ({t, s: 'impact' as const, v: 0.28})) : []),
+    ...(e.paso ? [{t: e.paso.t, s: 'impact' as const, v: 0.4}, {t: e.paso.t - 0.15, s: 'whoosh' as const, v: 0.3}] : []),
     ...(e.lista ? e.lista.ts.map((t) => ({t: t + 5 / FPS, s: 'tick' as const, v: 0.45})) : []),
     ...(e.capas ?? []).map((c) => ({t: c.t, s: (c.k === 'sello' ? 'impact' : c.k === 'chip' ? 'ding' : c.k === 'escaneo' ? 'riser' : 'pop') as 'pop', v: 0.32})),
   ]);
@@ -415,7 +454,7 @@ export const Pro: React.FC<{v: Video}> = ({v}) => (
   <AbsoluteFill style={{background: C.noche, fontStyle: 'italic'}}>
     {v.escenas.map((e, i) => (
       <Sequence key={i} from={F(e.desde)} durationInFrames={Math.max(1, F(e.hasta) - F(e.desde))} name={`${i} ${e.seccion ?? ''}`}>
-        <EscenaV e={e} />
+        <EscenaV e={e} total={v.pasos?.length} />
       </Sequence>
     ))}
     <Subtitulos v={v} />
