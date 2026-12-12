@@ -1,4 +1,4 @@
-// Video 5 · ARMADO: el overhaul paso a paso del Yale que llegó sin ruedas.
+// Video 5 · ARMADO: el overhaul paso a paso del Yale que llegó sin ruedas (7 pasos, con sistema eléctrico).
 import type {Video} from '../tipos';
 import pal from '../voz/v5.json';
 import {reloj} from '../util';
@@ -6,13 +6,13 @@ const w = reloj(pal);
 
 export const v5: Video = {
   id: 'Armado',
-  duracion: 43.4,
+  duracion: 54.4,
   voz: 'voz5',
   palabras: pal,
   serie: 'Montacargas · 05 Armado',
-  pasos: ['Maestranza', 'Hidráulica', 'Acabados', 'Motor', 'Mástil', 'Montaje'],
+  pasos: ['Maestranza', 'Hidráulica', 'Acabados', 'Motor', 'Mástil', 'Montaje', 'Eléctrico'],
   clave: ['ruedas', 'desarmado', 'armado', 'paso', 'maestranza', 'cortamos', 'soldamos', 'reforzamos', 'hidraulica', 'reacondicionamos', 'cilindros', 'acabados', 'prepara', 'fondea', 'pinta',
-    'motor', 'radiador', 'conexiones', 'mastil', 'grua', 'portico', 'toneladas', 'cadenas', 'techo', 'protector', 'pintura', 'protege', 'entrega', 'overhaul', 'profesional'],
+    'motor', 'radiador', 'conexiones', 'mastil', 'grua', 'portico', 'toneladas', 'cadenas', 'techo', 'protector', 'pintura', 'protege', 'entrega', 'overhaul', 'profesional', 'electrico', 'electricos', 'controlador', 'baterias', 'luces', 'seguridad', 'normativas', 'industriales'],
   escenas: [
     {desde: 0, hasta: 2.55, medio: {clip: '8172', off: 0, zoom: [1.15, 1.05]}, sinSubtitulos: true, transicion: 'nada',
       titular: {lineas: 'Así / *llegó*', ts: [0.1, 0.5], y: 560, tam: 190}},
@@ -63,16 +63,31 @@ export const v5: Video = {
       capas: [{k: 'nota', t: w('techo'), x: 560, y: 760, lx: 520, ly: 1120, texto: 'Techo protector'}]},
     {desde: 31.15, hasta: 31.95, medio: {clip: '1221', off: 0, zoom: [1.0, 1.08]},
       capas: [{k: 'aro', t: w('ruedas', 2), x: 540, y: 860, r: 220, texto: 'Ruedas'}]},
-    {desde: 31.95, hasta: 34.6, medio: {clip: '1223', off: 0.5},
-      capas: [{k: 'escaneo', t: 32.1, hasta: 33.5}, {k: 'chip', t: w('protege'), y: 1110, texto: 'Pintura protegida', icono: 'shield', amarillo: true}]},
+    {desde: 31.95, hasta: 33.4, medio: {clip: '8182', off: 0}, transicion: 'franjas', seccion: 'Paso 7 · Eléctrico', sinSubtitulos: true,
+      paso: {n: 7, texto: 'Sistema eléctrico', t: w('siete')}},
+    {desde: 33.4, hasta: 35.3, medio: {clip: '7937', off: 0, zoom: [1.02, 1.12]},
+      capas: [{k: 'chip', t: w('electricos'), y: 1110, texto: 'Montacargas eléctricos', icono: 'battery', amarillo: true}]},
+    {desde: 35.3, hasta: 37.25, medio: {clip: '8180', off: 1.5},
+      capas: [{k: 'chip', t: w('revisamos'), y: 990, texto: 'Revisión', icono: 'search'}, {k: 'chip', t: w('reparamos'), y: 1110, texto: 'Reparación', icono: 'wrench', amarillo: true}]},
+    {desde: 37.25, hasta: 38.4, medio: {clip: '8180', off: 5, zoom: [1.1, 1.2]},
+      capas: [{k: 'marco', t: w('controlador'), x: 120, y: 760, w: 840, h: 520, texto: 'Controlador'}]},
+    {desde: 38.4, hasta: 39.35, medio: {clip: '8179', off: 0.5},
+      capas: [{k: 'nota', t: w('baterias'), x: 560, y: 900, lx: 520, ly: 1130, texto: 'Baterías'}]},
+    {desde: 39.35, hasta: 40.6, medio: {clip: '7916', off: 0},
+      capas: [{k: 'nota', t: w('luces'), x: 420, y: 1060, lx: 480, ly: 760, texto: 'Luces de seguridad'}]},
+    {desde: 40.6, hasta: 42.95, medio: {clip: '7926', off: 4},
+      capas: [{k: 'sello', t: w('seguridad') + 0.6, texto: 'Seguridad', y: 760}, {k: 'chip', t: w('normativas'), y: 1110, texto: 'Normativas industriales', icono: 'shield', amarillo: true}]},
 
-    {desde: 34.6, hasta: 36.5, medio: {clip: '1214', off: 6}, sinSubtitulos: true, transicion: 'flash',
+    {desde: 42.95, hasta: 45.6, medio: {clip: '1223', off: 0.5}, seccion: 'Entrega',
+      capas: [{k: 'escaneo', t: 43.1, hasta: 44.5}, {k: 'chip', t: w('protege'), y: 1110, texto: 'Pintura protegida', icono: 'shield', amarillo: true}]},
+
+    {desde: 45.6, hasta: 47.5, medio: {clip: '1214', off: 6}, sinSubtitulos: true, transicion: 'flash',
       titular: {lineas: 'Overhaul / *profesional*', ts: [w('overhaul'), w('profesional')], y: 600}},
-    {desde: 36.5, hasta: 38.08, medio: {clip: '1245', off: 0.5}, sinSubtitulos: true,
+    {desde: 47.5, hasta: 49.08, medio: {clip: '1245', off: 0.5}, sinSubtitulos: true,
       titular: {lineas: '¿Tenés uno / *así*?', ts: [w('tenes'), w('asi', 2)], y: 600}},
   ],
-  cierre: {t: 38.08, pregunta: ['¿Querés recuperar', 'tu montacargas?'], tPalabra: w('armado', 2), palabra: 'Armado', remate: 'y te contactamos',
-    tWa: 39.7, tLogo: 40.5, fondo: {clip: '1225', off: 0}},
-  sonidos: [{t: 38.72, s: 'ding'}, {t: 39.7, s: 'pop'}, {t: 40.5, s: 'whoosh'}],
+  cierre: {t: 49.08, pregunta: ['¿Querés recuperar', 'tu montacargas?'], tPalabra: w('armado', 2), palabra: 'Armado', remate: 'y te contactamos',
+    tWa: 50.7, tLogo: 51.5, fondo: {clip: '1225', off: 0}},
+  sonidos: [{t: w('armado', 2), s: 'ding'}, {t: 50.7, s: 'pop'}, {t: 51.5, s: 'whoosh'}],
   portada: {etiqueta: 'Overhaul paso a paso', l1: 'Así lo', l2: 'armamos', fondo: {clip: '1227', off: 1}},
 };
