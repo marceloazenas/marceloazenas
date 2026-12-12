@@ -41,7 +41,7 @@ export type Escena = {
   /** Rótulo de sección arriba a la izquierda (p. ej. "01 · DIAGNÓSTICO"). */
   seccion?: string;
   /** Tarjeta de paso: número gigante con contorno y nombre del paso (entra en t). */
-  paso?: {n: number; texto: string; t: number};
+  paso?: {n: number; texto: string; t: number; etiqueta?: string; alerta?: boolean};
   sinSubtitulos?: boolean;
 };
 

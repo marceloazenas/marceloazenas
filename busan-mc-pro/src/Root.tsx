@@ -6,8 +6,9 @@ import {v2} from './videos/v2';
 import {v3} from './videos/v3';
 import {v4} from './videos/v4';
 import {v5} from './videos/v5';
+import {v6} from './videos/v6';
 
-const VIDEOS = [v1, v2, v3, v4, v5];
+const VIDEOS = [v1, v2, v3, v4, v5, v6];
 
 export const Root: React.FC = () => (
   <>

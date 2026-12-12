@@ -273,14 +273,14 @@ const PasoV: React.FC<{e: Escena; total?: number}> = ({e, total}) => {
     <AbsoluteFill style={{fontFamily, textTransform: 'uppercase'}}>
       <AbsoluteFill style={{background: 'rgba(10,26,79,.55)', opacity: ease(f, a - 2, a + 6)}} />
       <div style={{position: 'absolute', top: 520, left: 0, right: 0, textAlign: 'center', fontSize: 46, fontWeight: 900, color: C.blanco, letterSpacing: 14, opacity: q}}>
-        Paso {P.n}{total ? ` de ${total}` : ''}
+        {P.etiqueta ?? 'Paso'} {P.n}{total && !P.etiqueta ? ` de ${total}` : ''}
       </div>
       <div style={{position: 'absolute', top: 560, left: 0, right: 0, textAlign: 'center', fontSize: 520, fontWeight: 900, lineHeight: 1, color: 'transparent',
         WebkitTextStroke: `10px ${C.amarillo}`, transform: `translateX(${x}px)`, opacity: Math.min(1, p * 2), filter: `drop-shadow(0 0 30px ${C.amarillo}88)`}}>
         {String(P.n).padStart(2, '0')}
       </div>
       <div style={{position: 'absolute', top: 1110, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
-        <div style={{fontSize: Math.min(110, Math.floor(1700 / P.texto.length)), fontWeight: 900, color: C.noche, background: C.amarillo, padding: '4px 40px', transform: `scaleX(${q}) skewX(-6deg)`, boxShadow: `0 0 40px ${C.amarillo}88`}}>{P.texto}</div>
+        <div style={{fontSize: Math.min(110, Math.floor(1700 / P.texto.length)), fontWeight: 900, color: P.alerta ? C.amarillo : C.noche, background: P.alerta ? C.noche : C.amarillo, border: P.alerta ? `6px solid ${C.amarillo}` : 'none', padding: '4px 40px', transform: `scaleX(${q}) skewX(-6deg)`, boxShadow: `0 0 40px ${C.amarillo}88`}}>{P.texto}</div>
       </div>
     </AbsoluteFill>
   );
@@ -365,6 +365,7 @@ const Subtitulos: React.FC<{v: Video}> = ({v}) => {
   }, [v]);
   const i = grupos.findIndex((g, k) => t >= g[0].s - 0.05 && t < (grupos[k + 1]?.[0].s ?? 999) - 0.05 && t <= g[g.length - 1].e + 0.45);
   if (i < 0) return null;
+  if (v.escenas.find((x) => t >= x.desde && t < x.hasta)?.sinSubtitulos) return null;
   const g = grupos[i];
   return (
     <div style={{position: 'absolute', left: 60, right: 150, top: 1300, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', fontFamily, fontWeight: 900, fontSize: 88, textTransform: 'uppercase', lineHeight: 1.1}}>
