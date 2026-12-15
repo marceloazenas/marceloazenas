@@ -7,6 +7,7 @@ import {v3} from './videos/v3';
 import {v4} from './videos/v4';
 import {v5} from './videos/v5';
 import {v6} from './videos/v6';
+import {Calentar, PortadaCalentar, DUR_A1} from './aprende/Calentar';
 
 const VIDEOS = [v1, v2, v3, v4, v5, v6];
 
@@ -18,5 +19,7 @@ export const Root: React.FC = () => (
         <Still id={`${v.id}-portada`} component={PortadaPro} defaultProps={{v}} width={1080} height={1920} />
       </React.Fragment>
     ))}
+    <Composition id="Aprende1" component={Calentar} durationInFrames={Math.ceil(DUR_A1 * 30)} fps={30} width={1080} height={1920} />
+    <Still id="Aprende1-portada" component={PortadaCalentar} width={1080} height={1920} />
   </>
 );
