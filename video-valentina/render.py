@@ -20,10 +20,12 @@ FUENTES = BASE / "fonts"
 W, H, FPS = 1080, 1920, 30
 TRANS = 0.8  # segundos del cambio de pagina
 
-PAPELES = [(250, 240, 222), (206, 234, 218), (253, 220, 198), (204, 226, 242),
-           (253, 238, 178), (249, 214, 224), (226, 216, 242)]
-RECORTES = [(240, 104, 88), (40, 165, 158), (245, 178, 52), (88, 156, 222),
-            (234, 106, 150), (118, 188, 96), (150, 110, 200)]
+# Paleta vintage: papel kraft y papeles envejecidos, recortes en tonos profundos
+PAPELES = [(214, 182, 140), (236, 224, 198), (196, 162, 120), (226, 210, 178),
+           (188, 190, 162), (210, 182, 166), (178, 188, 194)]
+RECORTES = [(170, 82, 58), (190, 146, 60), (104, 114, 68), (46, 64, 92),
+            (122, 44, 52), (44, 96, 98), (88, 116, 140)]
+CREMA_PAPEL = (241, 232, 212)
 TINTA = (62, 50, 44)
 
 ESCENAS = json.loads((BASE / "escenas.json").read_text(encoding="utf-8"))
@@ -162,6 +164,17 @@ def mascara_estrella(t):
     return m
 
 
+def mascara_hoja(t):
+    """Hoja de papel: lente entre dos arcos, con nervadura recortada."""
+    m = Image.new("L", (t, t), 0)
+    d = ImageDraw.Draw(m)
+    pts = [(t / 2 + t * 0.32 * math.sin(math.pi * i / 40) * (1 if j == 0 else -1), t * 0.05 + t * 0.9 * i / 40)
+           for j in (0, 1) for i in (range(41) if j == 0 else reversed(range(41)))]
+    d.polygon(pts, fill=255)
+    d.line([(t / 2, t * 0.12), (t / 2, t * 0.92)], fill=0, width=max(2, t // 30))
+    return m.rotate(35, resample=Image.BICUBIC)
+
+
 def mascara_nube(w, h):
     m = Image.new("L", (w, h), 0)
     d = ImageDraw.Draw(m)
@@ -206,9 +219,9 @@ def racimo_globos(rng, n=5, t=100):
 
 def cinta(color, rng, w=190, h=54):
     """Cinta washi semitransparente con rayas o puntos y extremos dentados."""
-    tira = Image.new("RGBA", (w, h), color + (205,))
+    tira = Image.new("RGBA", (w, h), color + (185,))
     d = ImageDraw.Draw(tira)
-    claro = tuple(min(255, c + 60) for c in color) + (215,)
+    claro = tuple(min(255, c + 45) for c in color) + (200,)
     if rng.random() < .5:
         for x in range(-h, w, 22):
             d.polygon([(x, h), (x + 10, h), (x + 10 + h, 0), (x + h, 0)], fill=claro)
@@ -228,12 +241,13 @@ def cinta(color, rng, w=190, h=54):
     return tira
 
 
-def ficha_letra(ch, tam, color, rng, f):
-    """Letra recortada sobre un cuadrito de papel de color."""
+def ficha_letra(ch, tam, color, rng, f, invertida=False):
+    """Letra recortada de revista: papel de color con letra crema, o papel crema con letra de color."""
     m = borde_rasgado(tam, int(tam * 1.12), rng, amp=4)
-    p = recorte(m, color, rng)
+    fondo, tinta = (CREMA_PAPEL, color) if invertida else (color, (246, 238, 220))
+    p = recorte(m, fondo, rng)
     d = ImageDraw.Draw(p)
-    d.text((tam / 2, tam * 0.58), ch.upper(), font=f, fill=(255, 253, 247), anchor="mm")
+    d.text((tam / 2, tam * 0.58), ch.upper(), font=f, fill=tinta, anchor="mm")
     return con_sombra(p, 3, 6, 5, 90)
 
 
@@ -242,13 +256,16 @@ def fichas_palabras(texto, rng, max_ancho=W - 110, tam_max=128):
     palabras = texto.split()
     larga = max(len(p) for p in palabras)
     tam = int(min(tam_max, max_ancho / (larga * 1.05)))
-    f = fuente("LilitaOne.ttf", int(tam * 0.78))
+    tipos = [fuente("Cormorant.ttf", int(tam * 0.92), "Bold"), fuente("Montserrat.ttf", int(tam * 0.66), "Bold"),
+             fuente("Cormorant-Italic.ttf", int(tam * 0.9), "Bold")]
     lineas = []
     k = rng.integers(0, len(RECORTES))
     for p in palabras:
         fila = []
         for ch in p:
-            fila.append((ficha_letra(ch, tam, RECORTES[k % len(RECORTES)], rng, f), rng.uniform(-9, 9), rng.uniform(-8, 8)))
+            f = tipos[rng.integers(0, len(tipos))]
+            fila.append((ficha_letra(ch, tam, RECORTES[k % len(RECORTES)], rng, f, invertida=rng.random() < 0.35),
+                         rng.uniform(-6, 6), rng.uniform(-6, 6)))
             k += 1
         lineas.append(fila)
     return lineas, tam
@@ -295,13 +312,13 @@ def decoraciones(rng, idx, n=7):
     zonas = [(70, 330), (W - 70, 300), (80, H - 420), (W - 90, H - 380), (W - 80, 760), (70, 1150), (W - 60, 1320)]
     rng.shuffle(zonas)
     for z in zonas[:n]:
-        tipo = rng.choice(["corazon", "estrella", "estrella", "corazon", "nube"])
+        tipo = rng.choice(["estrella", "hoja", "hoja", "estrella", "punto"])
         col = RECORTES[rng.integers(0, len(RECORTES))]
-        if tipo == "nube":
-            m = mascara_nube(150, 90)
-            col = (255, 255, 255)
-        elif tipo == "corazon":
-            m = mascara_corazon(int(rng.uniform(60, 95)))
+        if tipo == "hoja":
+            m = mascara_hoja(int(rng.uniform(70, 110)))
+        elif tipo == "punto":
+            m = Image.new("L", (46, 46), 0)
+            ImageDraw.Draw(m).ellipse((0, 0, 45, 45), fill=255)
         else:
             m = mascara_estrella(int(rng.uniform(55, 85)))
         spr = con_sombra(recorte(m, col, rng), 3, 6, 5, 80)
@@ -317,7 +334,7 @@ def polaroid(foto, texto, rng, angulo):
     foto = foto.resize((fw, fh), Image.LANCZOS)
     bl, bb = 30, 150
     pw, ph = fw + 2 * bl, fh + bl + bb
-    p = papel(pw, ph, (253, 251, 245), rng, grano=5).convert("RGBA")
+    p = papel(pw, ph, (246, 240, 226), rng, grano=6).convert("RGBA")
     p.paste(foto, (bl, bl))
     d = ImageDraw.Draw(p)
     # texto escrito a mano en el margen inferior, ajustado al ancho
@@ -388,7 +405,7 @@ class Escena:
         if z > 1.001:
             cw, ch = W / z, H / z
             pag = pag.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
-        return pag.convert("RGB")
+        return pelicula(pag.convert("RGB"))
 
     def _texto_mano(self, pag, texto, y, t, t0, tam=84):
         a = suave((t - t0) / 0.8)
@@ -397,18 +414,33 @@ class Escena:
         f = fuente("Caveat.ttf", tam, "Bold")
         capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(capa)
-        lineas, linea = [], ""
-        for p in texto.split():
-            prueba = (linea + " " + p).strip()
-            if d.textlength(prueba, font=f) > W - 160 and linea:
-                lineas.append(linea)
-                linea = p
-            else:
-                linea = prueba
-        lineas.append(linea)
+        lineas = []
+        for parrafo in texto.split("\n"):  # "\n" en escenas.json fuerza un salto de linea
+            linea = ""
+            for p in parrafo.split():
+                prueba = (linea + " " + p).strip()
+                if d.textlength(prueba, font=f) > W - 160 and linea:
+                    lineas.append(linea)
+                    linea = p
+                else:
+                    linea = prueba
+            lineas.append(linea)
         for i, l in enumerate(lineas):
             d.text((W / 2, y + i * tam * 1.1 + 15 * (1 - a)), l, font=f, fill=TINTA + (int(255 * a),), anchor="mm")
         pag.alpha_composite(capa)
+
+
+_VINETA = None
+
+
+def pelicula(img):
+    """Tono calido y vineta suave, como una foto antigua."""
+    global _VINETA
+    if _VINETA is None:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
+        _VINETA = Image.fromarray((np.clip((r - 0.55) / 0.6, 0, 1) ** 1.6 * 150).astype("uint8"))
+    return Image.composite(Image.new("RGB", (W, H), (48, 30, 18)), img, _VINETA)
 
 
 def preparar_musica(total):
