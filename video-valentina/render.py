@@ -346,9 +346,12 @@ class Escena:
         self.fondo = fondo_pagina(rng, idx)
         self.decos = decoraciones(rng, idx, 5 if esc["tipo"] == "foto" else 6)
         if esc["tipo"] == "foto":
-            img = ImageOps.exif_transpose(Image.open(FOTOS / esc["img"])).convert("RGB")
             self.ang = (2.5 + rng.uniform(0, 2)) * (1 if idx % 2 else -1)
-            self.pol = polaroid(img, esc["texto"], rng, self.ang)
+            # "imgs": varias fotos seguidas en el mismo marco (rafaga), cada una ~0.9 s
+            self.pols = []
+            for nombre in esc.get("imgs", [esc.get("img")]):
+                img = ImageOps.exif_transpose(Image.open(FOTOS / nombre)).convert("RGB")
+                self.pols.append(polaroid(img, esc["texto"], np.random.default_rng(5000 + idx), self.ang))
             self.anio, self.tam_anio = fichas_palabras(esc["anio"], rng, tam_max=120)
             self.globos = racimo_globos(rng, 3, 62) if idx % 4 == 0 else None
         else:
@@ -367,7 +370,8 @@ class Escena:
             dibujar_fichas(pag, self.anio, self.tam_anio, 300, t, 0.15)
             p = (t - 0.25) / 0.75
             if p > 0:
-                pegar(pag, self.pol, W / 2, 1010 - 90 * (1 - rebote(p)), escala=1.12 - 0.12 * rebote(p),
+                k = min(len(self.pols) - 1, max(0, int((t - 1.0) / 0.9)))
+                pegar(pag, self.pols[k], W / 2, 1010 - 90 * (1 - rebote(p)), escala=1.12 - 0.12 * rebote(p),
                       alfa=suave(p * 2.5))
         elif e["tipo"] == "titulo":
             pegar(pag, self.globos, W / 2, 470 - 25 * t + 12 * math.sin(t * 1.2), escala=1.0,
