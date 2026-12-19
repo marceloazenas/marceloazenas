@@ -1,119 +1,42 @@
-"""Video cronologico de Valentina. Genera un MP4 1920x1080 a 30 fps.
+"""Video cronologico vertical (1080x1920) con estilo album de recortes de papel.
 
 Uso: python3 render.py [salida.mp4]
 Las fotos van en fotos/ y los textos en escenas.json (ambos privados, fuera de git).
+La musica se genera con musica.py, o se usa musica.mp3 / musica.wav si existe en esta carpeta.
 """
 import json
+import math
+import random
 import subprocess
 import sys
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 BASE = Path(__file__).parent
 FOTOS = BASE / "fotos"
 FUENTES = BASE / "fonts"
-W, H, FPS = 1920, 1080, 30
-CROSS = 1.0  # segundos de fundido entre escenas
-CREMA = (246, 238, 226)
-DORADO = (214, 183, 132)
+W, H, FPS = 1080, 1920, 30
+TRANS = 0.8  # segundos del cambio de pagina
+
+PAPELES = [(250, 240, 222), (206, 234, 218), (253, 220, 198), (204, 226, 242),
+           (253, 238, 178), (249, 214, 224), (226, 216, 242)]
+RECORTES = [(240, 104, 88), (40, 165, 158), (245, 178, 52), (88, 156, 222),
+            (234, 106, 150), (118, 188, 96), (150, 110, 200)]
+TINTA = (62, 50, 44)
 
 ESCENAS = json.loads((BASE / "escenas.json").read_text(encoding="utf-8"))
 
+
+# ---------- utilidades ----------
 
 def fuente(nombre, tam, estilo=None):
     f = ImageFont.truetype(str(FUENTES / nombre), tam)
     if estilo:
         nombres = f.get_variation_names()
-        elegido = next(n for n in nombres if n.decode().split()[0] == estilo)
-        f.set_variation_by_name(elegido)
+        f.set_variation_by_name(next(n for n in nombres if n.decode().split()[0] == estilo))
     return f
-
-
-def texto_centrado(d, y, txt, f, color, espaciado=0):
-    if espaciado:
-        anchos = [d.textlength(c, font=f) for c in txt]
-        total = sum(anchos) + espaciado * (len(txt) - 1)
-        x = (W - total) / 2
-        for c, a in zip(txt, anchos):
-            d.text((x, y), c, font=f, fill=color, anchor="ls")
-            x += a + espaciado
-    else:
-        d.text((W / 2, y), txt, font=f, fill=color, anchor="ms")
-
-
-def fondo_oscuro():
-    """Fondo calido con vineta suave."""
-    img = Image.new("RGB", (W, H), (28, 22, 18))
-    luz = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(luz).ellipse((W * 0.15, H * 0.05, W * 0.85, H * 0.95), fill=255)
-    luz = luz.filter(ImageFilter.GaussianBlur(220))
-    calido = Image.new("RGB", (W, H), (70, 52, 40))
-    return Image.composite(calido, img, luz)
-
-
-FONDO = None
-
-
-def capa_titulo(esc):
-    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(capa)
-    if esc["tipo"] == "titulo":
-        texto_centrado(d, H / 2 + 40, esc["grande"], fuente("Cormorant-Italic.ttf", 190, "Medium"), CREMA)
-        if esc["chico"]:
-            d.line((W / 2 - 60, H / 2 + 95, W / 2 + 60, H / 2 + 95), fill=DORADO, width=2)
-            texto_centrado(d, H / 2 + 160, esc["chico"].upper(), fuente("Montserrat.ttf", 30, "Light"), DORADO, 6)
-    else:
-        texto_centrado(d, H / 2 - 50, esc["num"].upper(), fuente("Montserrat.ttf", 30, "Light"), DORADO, 10)
-        texto_centrado(d, H / 2 + 70, esc["nombre"], fuente("Cormorant-Italic.ttf", 120, "Medium"), CREMA)
-    return capa
-
-
-def preparar_foto(esc):
-    """Devuelve (fondo con la foto enmarcada en 1.12x, capa de texto)."""
-    S = 1.12
-    BW, BH = int(W * S), int(H * S)
-    foto = ImageOps.exif_transpose(Image.open(FOTOS / esc["img"])).convert("RGB")
-
-    # Fondo: la misma foto desenfocada y oscurecida.
-    fondo = ImageOps.fit(foto, (BW // 8, BH // 8)).filter(ImageFilter.GaussianBlur(6))
-    fondo = fondo.resize((BW, BH), Image.BICUBIC)
-    fondo = Image.blend(fondo, Image.new("RGB", (BW, BH), (20, 15, 12)), 0.55)
-
-    # Foto con borde tipo impresion y sombra.
-    max_w, max_h = int(1500 * S), int(800 * S)
-    esc_f = min(max_w / foto.width, max_h / foto.height)
-    fw, fh = int(foto.width * esc_f), int(foto.height * esc_f)
-    foto = foto.resize((fw, fh), Image.LANCZOS)
-    borde = int(18 * S)
-    marco = Image.new("RGB", (fw + 2 * borde, fh + 2 * borde), (250, 246, 238))
-    marco.paste(foto, (borde, borde))
-    mx = (BW - marco.width) // 2
-    my = int(55 * S) + (int(800 * S) + 2 * borde - marco.height) // 2
-    sombra = Image.new("L", (BW, BH), 0)
-    ImageDraw.Draw(sombra).rectangle((mx + 10, my + 22, mx + marco.width + 10, my + marco.height + 22), fill=170)
-    sombra = sombra.filter(ImageFilter.GaussianBlur(28))
-    fondo.paste((0, 0, 0), (0, 0), sombra)
-    fondo.paste(marco, (mx, my))
-
-    # Texto fijo (no hace zoom).
-    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    grad = Image.new("L", (1, 256))
-    for i in range(256):
-        grad.putpixel((0, i), int(200 * (i / 255) ** 1.6))
-    capa.paste((10, 7, 5), (0, H - 256), grad.resize((W, 256)))
-    d = ImageDraw.Draw(capa)
-    fa = fuente("Cormorant.ttf", 64, "SemiBold")
-    ft = fuente("Cormorant-Italic.ttf", 50, "Medium")
-    anio, txt = esc["anio"], esc["texto"]
-    sep = "  —  "
-    wa, ws, wt = d.textlength(anio, font=fa), d.textlength(sep, font=ft), d.textlength(txt, font=ft)
-    x = (W - (wa + ws + wt)) / 2
-    y = H - 52
-    d.text((x, y), anio, font=fa, fill=DORADO, anchor="ls")
-    d.text((x + wa, y), sep, font=ft, fill=DORADO, anchor="ls")
-    d.text((x + wa + ws, y), txt, font=ft, fill=CREMA, anchor="ls")
-    return fondo, capa
 
 
 def suave(t):
@@ -121,59 +44,396 @@ def suave(t):
     return t * t * (3 - 2 * t)
 
 
+def rebote(t):
+    """Ease-out con un pequeno rebote al final (0..1)."""
+    t = max(0.0, min(1.0, t))
+    c1, c3 = 1.70158, 2.70158
+    return 1 + c3 * (t - 1) ** 3 + c1 * (t - 1) ** 2
+
+
+def papel(w, h, color, rng, grano=10):
+    """Textura de papel: color base con manchas suaves y grano fino."""
+    baja = rng.standard_normal((max(2, h // 90), max(2, w // 90)))
+    baja = np.array(Image.fromarray(((baja + 3) * 40).clip(0, 255).astype("uint8")).resize((w, h), Image.BICUBIC),
+                    dtype=np.float32) / 40 - 3
+    fino = rng.standard_normal((h, w)).astype(np.float32)
+    img = np.array(color, dtype=np.float32)[None, None, :] + (baja * 4 + fino * grano * 0.35)[:, :, None]
+    # fibras
+    return Image.fromarray(img.clip(0, 255).astype("uint8"), "RGB")
+
+
+def borde_rasgado(w, h, rng, amp=6, lados="tblr"):
+    """Mascara L de un rectangulo con bordes irregulares, como papel cortado a mano."""
+    m = Image.new("L", (w, h), 0)
+    pts = []
+    paso = 9
+
+    def ruido(n):
+        return np.cumsum(rng.uniform(-1, 1, n)) * 0.6 + rng.uniform(-1, 1, n)
+
+    nx, ny = w // paso + 2, h // paso + 2
+    top = ruido(nx) * (amp if "t" in lados else 0)
+    der = ruido(ny) * (amp if "r" in lados else 0)
+    bot = ruido(nx) * (amp if "b" in lados else 0)
+    izq = ruido(ny) * (amp if "l" in lados else 0)
+    for i in range(nx):
+        pts.append((min(w, i * paso), amp + top[i]))
+    for i in range(ny):
+        pts.append((w - amp + der[i], min(h, i * paso)))
+    for i in reversed(range(nx)):
+        pts.append((min(w, i * paso), h - amp + bot[i]))
+    for i in reversed(range(ny)):
+        pts.append((amp + izq[i], min(h, i * paso)))
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    return m
+
+
+def con_sombra(sprite, dx=6, dy=10, blur=9, opac=95):
+    """Devuelve el sprite RGBA con su sombra de papel debajo (lienzo ampliado)."""
+    pad = blur * 3 + max(abs(dx), abs(dy))
+    w, h = sprite.size
+    out = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
+    a = sprite.getchannel("A").point(lambda v: v * opac // 255)
+    sombra = Image.new("RGBA", out.size, (40, 25, 15, 0))
+    s_alpha = Image.new("L", out.size, 0)
+    s_alpha.paste(a, (pad + dx, pad + dy))
+    sombra.putalpha(s_alpha.filter(ImageFilter.GaussianBlur(blur)))
+    out = Image.alpha_composite(out, sombra)
+    capa = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    capa.paste(sprite, (pad, pad))
+    return Image.alpha_composite(out, capa)
+
+
+def recorte(mask, color, rng):
+    """Figura de papel recortado de un color, con grano."""
+    tex = papel(mask.width, mask.height, color, rng, grano=8).convert("RGBA")
+    tex.putalpha(mask)
+    return tex
+
+
+def pegar(dest, sprite, cx, cy, escala=1.0, alfa=1.0, angulo=0.0):
+    if escala <= 0.01 or alfa <= 0.01:
+        return
+    s = sprite
+    if angulo:
+        s = s.rotate(angulo, resample=Image.BICUBIC, expand=True)
+    if abs(escala - 1) > 0.002:
+        s = s.resize((max(1, int(s.width * escala)), max(1, int(s.height * escala))), Image.BILINEAR)
+    if alfa < 1:
+        s = s.copy()
+        s.putalpha(s.getchannel("A").point(lambda v: int(v * alfa)))
+    dest.alpha_composite(s, (int(cx - s.width / 2), int(cy - s.height / 2))) if _dentro(dest, s, cx, cy) else \
+        _pegar_recortado(dest, s, int(cx - s.width / 2), int(cy - s.height / 2))
+
+
+def _dentro(dest, s, cx, cy):
+    x, y = int(cx - s.width / 2), int(cy - s.height / 2)
+    return x >= 0 and y >= 0 and x + s.width <= dest.width and y + s.height <= dest.height
+
+
+def _pegar_recortado(dest, s, x, y):
+    capa = Image.new("RGBA", dest.size, (0, 0, 0, 0))
+    capa.paste(s, (x, y))
+    dest.alpha_composite(capa)
+
+
+# ---------- figuras de papel ----------
+
+def mascara_corazon(t):
+    m = Image.new("L", (t, t), 0)
+    pts = []
+    for i in range(120):
+        a = 2 * math.pi * i / 120
+        x = 16 * math.sin(a) ** 3
+        y = 13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a)
+        pts.append((t / 2 + x * t / 36, t / 2.1 - y * t / 36))
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    return m
+
+
+def mascara_estrella(t):
+    m = Image.new("L", (t, t), 0)
+    pts = []
+    for i in range(10):
+        r = t / 2 if i % 2 == 0 else t / 4.6
+        a = -math.pi / 2 + i * math.pi / 5
+        pts.append((t / 2 + r * math.cos(a), t / 2 + r * math.sin(a)))
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    return m
+
+
+def mascara_nube(w, h):
+    m = Image.new("L", (w, h), 0)
+    d = ImageDraw.Draw(m)
+    d.ellipse((0, h * .35, w * .45, h), fill=255)
+    d.ellipse((w * .2, 0, w * .7, h * .85), fill=255)
+    d.ellipse((w * .5, h * .25, w, h), fill=255)
+    d.rectangle((w * .2, h * .6, w * .8, h), fill=255)
+    return m
+
+
+def globo(color, rng, t=110):
+    """Globo de papel con su nudo; el hilo se dibuja aparte."""
+    w, h = t, int(t * 1.22)
+    m = Image.new("L", (w, h + 16), 0)
+    d = ImageDraw.Draw(m)
+    d.ellipse((0, 0, w, h), fill=255)
+    d.polygon([(w / 2 - 9, h + 14), (w / 2 + 9, h + 14), (w / 2, h - 6)], fill=255)
+    g = recorte(m, color, rng)
+    brillo = Image.new("RGBA", g.size, (0, 0, 0, 0))
+    ImageDraw.Draw(brillo).ellipse((w * .2, h * .14, w * .38, h * .36), fill=(255, 255, 255, 110))
+    return Image.alpha_composite(g, brillo)
+
+
+def racimo_globos(rng, n=5, t=100):
+    """Ramo de globos atados con hilos que convergen en un punto."""
+    lienzo = Image.new("RGBA", (int(t * 5.0), int(t * 5.4)), (0, 0, 0, 0))
+    base = (lienzo.width // 2, lienzo.height - 10)
+    d = ImageDraw.Draw(lienzo)
+    pos = []
+    for i in range(n):
+        a = -math.pi / 2 + (i - (n - 1) / 2) * 0.30
+        r = t * (2.6 + 0.35 * (i % 2))
+        pos.append((base[0] + r * math.cos(a) * 1.05, base[1] + r * math.sin(a)))
+    for x, y in pos:
+        d.line([base, (x, y + t * 0.6)], fill=(110, 90, 80, 200), width=2)
+    colores = rng.permutation(len(RECORTES))
+    for i, (x, y) in enumerate(pos):
+        g = con_sombra(globo(RECORTES[colores[i % len(colores)]], rng, int(t * rng.uniform(.9, 1.08))), 4, 7, 6, 80)
+        _pegar_recortado(lienzo, g, int(x - g.width / 2), int(y - g.height / 2))
+    return lienzo
+
+
+def cinta(color, rng, w=190, h=54):
+    """Cinta washi semitransparente con rayas o puntos y extremos dentados."""
+    tira = Image.new("RGBA", (w, h), color + (205,))
+    d = ImageDraw.Draw(tira)
+    claro = tuple(min(255, c + 60) for c in color) + (215,)
+    if rng.random() < .5:
+        for x in range(-h, w, 22):
+            d.polygon([(x, h), (x + 10, h), (x + 10 + h, 0), (x + h, 0)], fill=claro)
+    else:
+        for x in range(10, w, 26):
+            for y in (13, 40):
+                d.ellipse((x - 5 + (y > 20) * 13, y - 5, x + 5 + (y > 20) * 13, y + 5), fill=claro)
+    m = Image.new("L", (w, h), 0)
+    pts = [(0, 0)]
+    for y in range(0, h + 1, 6):
+        pts.append((rng.uniform(0, 7), y))
+    pts += [(w, h)]
+    for y in range(h, -1, -6):
+        pts.append((w - rng.uniform(0, 7), y))
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    tira.putalpha(Image.fromarray(np.minimum(np.array(m), np.array(tira.getchannel("A")))))
+    return tira
+
+
+def ficha_letra(ch, tam, color, rng, f):
+    """Letra recortada sobre un cuadrito de papel de color."""
+    m = borde_rasgado(tam, int(tam * 1.12), rng, amp=4)
+    p = recorte(m, color, rng)
+    d = ImageDraw.Draw(p)
+    d.text((tam / 2, tam * 0.58), ch.upper(), font=f, fill=(255, 253, 247), anchor="mm")
+    return con_sombra(p, 3, 6, 5, 90)
+
+
+def fichas_palabras(texto, rng, max_ancho=W - 110, tam_max=128):
+    """Lineas de fichas de letras, ajustando el tamano a la palabra mas larga."""
+    palabras = texto.split()
+    larga = max(len(p) for p in palabras)
+    tam = int(min(tam_max, max_ancho / (larga * 1.05)))
+    f = fuente("LilitaOne.ttf", int(tam * 0.78))
+    lineas = []
+    k = rng.integers(0, len(RECORTES))
+    for p in palabras:
+        fila = []
+        for ch in p:
+            fila.append((ficha_letra(ch, tam, RECORTES[k % len(RECORTES)], rng, f), rng.uniform(-9, 9), rng.uniform(-8, 8)))
+            k += 1
+        lineas.append(fila)
+    return lineas, tam
+
+
+def dibujar_fichas(dest, lineas, tam, cy, t, t0=0.0, retardo=0.07):
+    alto = tam * 1.2
+    y0 = cy - alto * (len(lineas) - 1) / 2
+    n = 0
+    for li, fila in enumerate(lineas):
+        ancho = len(fila) * tam * 1.05
+        x = W / 2 - ancho / 2 + tam * 0.525
+        for spr, ang, dy in fila:
+            p = (t - t0 - n * retardo) / 0.45
+            if p > 0:
+                pegar(dest, spr, x, y0 + li * alto + dy, escala=rebote(p), angulo=ang)
+            x += tam * 1.05
+            n += 1
+
+
+# ---------- paginas ----------
+
+def fondo_pagina(rng, idx):
+    color = PAPELES[idx % len(PAPELES)]
+    pag = papel(W, H, color, rng).convert("RGBA")
+    # cuadricula suave de cuaderno en algunas paginas
+    if idx % 3 == 1:
+        d = ImageDraw.Draw(pag)
+        for y in range(0, H, 54):
+            d.line([(0, y), (W, y)], fill=tuple(max(0, c - 22) for c in color) + (255,), width=1)
+    # banda de papel rasgado abajo y arriba
+    for (y, h, lados) in ((H - 300, 330, "t"), (-30, 250, "b")):
+        c2 = PAPELES[(idx + 3 + (y < 0)) % len(PAPELES)]
+        c2 = tuple(max(0, v - 18) for v in c2)
+        banda = recorte(borde_rasgado(W + 60, h, rng, amp=14, lados=lados), c2, rng)
+        bs = con_sombra(banda, 0, 5 if y > 0 else -5, 8, 70)
+        _pegar_recortado(pag, bs, -30 - (bs.width - banda.width) // 2, y - (bs.height - banda.height) // 2)
+    return pag
+
+
+def decoraciones(rng, idx, n=7):
+    """Corazones, estrellas y nubes de papel dispersos en los margenes."""
+    items = []
+    zonas = [(70, 330), (W - 70, 300), (80, H - 420), (W - 90, H - 380), (W - 80, 760), (70, 1150), (W - 60, 1320)]
+    rng.shuffle(zonas)
+    for z in zonas[:n]:
+        tipo = rng.choice(["corazon", "estrella", "estrella", "corazon", "nube"])
+        col = RECORTES[rng.integers(0, len(RECORTES))]
+        if tipo == "nube":
+            m = mascara_nube(150, 90)
+            col = (255, 255, 255)
+        elif tipo == "corazon":
+            m = mascara_corazon(int(rng.uniform(60, 95)))
+        else:
+            m = mascara_estrella(int(rng.uniform(55, 85)))
+        spr = con_sombra(recorte(m, col, rng), 3, 6, 5, 80)
+        items.append((spr, z[0] + rng.uniform(-20, 20), z[1] + rng.uniform(-30, 30), rng.uniform(-20, 20),
+                      rng.uniform(0, 6.28)))
+    return items
+
+
+def polaroid(foto, texto, rng, angulo):
+    max_w, max_h = 840, 900
+    e = min(max_w / foto.width, max_h / foto.height)
+    fw, fh = int(foto.width * e), int(foto.height * e)
+    foto = foto.resize((fw, fh), Image.LANCZOS)
+    bl, bb = 30, 150
+    pw, ph = fw + 2 * bl, fh + bl + bb
+    p = papel(pw, ph, (253, 251, 245), rng, grano=5).convert("RGBA")
+    p.paste(foto, (bl, bl))
+    d = ImageDraw.Draw(p)
+    # texto escrito a mano en el margen inferior, ajustado al ancho
+    tam = 78
+    while True:
+        f = fuente("Caveat.ttf", tam, "Bold")
+        if d.textlength(texto, font=f) <= pw - 70 or tam <= 44:
+            break
+        tam -= 3
+    d.text((pw / 2, fh + bl + bb / 2 + 4), texto, font=f, fill=TINTA, anchor="mm")
+    # cintas en dos esquinas
+    lienzo = Image.new("RGBA", (pw + 160, ph + 160), (0, 0, 0, 0))
+    lienzo.alpha_composite(con_sombra(p, 8, 14, 12, 105), (80 - 48, 80 - 48))
+    for (cx, cy, a) in ((80 + 40, 80 + 10, 38), (80 + pw - 40, 80 + 10, -38)):
+        c = cinta(RECORTES[rng.integers(0, len(RECORTES))], rng)
+        c = c.rotate(a + rng.uniform(-6, 6), resample=Image.BICUBIC, expand=True)
+        _pegar_recortado(lienzo, c, int(cx - c.width / 2), int(cy - c.height / 2))
+    return lienzo.rotate(angulo, resample=Image.BICUBIC, expand=True)
+
+
 class Escena:
     def __init__(self, esc, idx):
-        self.esc, self.dur = esc, esc["dur"]
+        self.esc, self.dur, self.idx = esc, esc["dur"], idx
+        rng = np.random.default_rng(1000 + idx)
+        self.rng = rng
+        self.fondo = fondo_pagina(rng, idx)
+        self.decos = decoraciones(rng, idx, 5 if esc["tipo"] == "foto" else 6)
         if esc["tipo"] == "foto":
-            self.base, self.capa = preparar_foto(esc)
-            # Alternar zoom de entrada / salida y deriva lateral.
-            self.zoom_in = idx % 2 == 0
-            self.deriva = 1 if idx % 4 < 2 else -1
+            img = ImageOps.exif_transpose(Image.open(FOTOS / esc["img"])).convert("RGB")
+            self.ang = (2.5 + rng.uniform(0, 2)) * (1 if idx % 2 else -1)
+            self.pol = polaroid(img, esc["texto"], rng, self.ang)
+            self.anio, self.tam_anio = fichas_palabras(esc["anio"], rng, tam_max=120)
+            self.globos = racimo_globos(rng, 3, 62) if idx % 4 == 0 else None
         else:
-            self.base, self.capa = None, capa_titulo(esc)
+            textos = {"titulo": esc.get("grande", ""), "capitulo": esc.get("nombre", "")}
+            self.letras, self.tam = fichas_palabras(textos[esc["tipo"]], rng)
+            self.globos = racimo_globos(rng, 6, 105)
 
     def frame(self, t):
-        p = t / self.dur
-        if self.base is None:
-            img = FONDO.copy()
-            alfa = suave(t / 1.2) * suave((self.dur - t) / 1.0)
-            # leve ascenso del texto
-            dy = int(14 * (1 - suave(t / 1.6)))
-            capa = self.capa.transform(self.capa.size, Image.AFFINE, (1, 0, 0, 0, 1, -dy))
+        pag = self.fondo.copy()
+        for spr, x, y, ang, fase in self.decos:
+            pegar(pag, spr, x, y + 6 * math.sin(t * 1.3 + fase), angulo=ang + 3 * math.sin(t * 0.8 + fase))
+        e = self.esc
+        if e["tipo"] == "foto":
+            if self.globos is not None:
+                pegar(pag, self.globos, W - 150, 360 + 10 * math.sin(t * 1.1), escala=0.85)
+            dibujar_fichas(pag, self.anio, self.tam_anio, 300, t, 0.15)
+            p = (t - 0.25) / 0.75
+            if p > 0:
+                pegar(pag, self.pol, W / 2, 1010 - 90 * (1 - rebote(p)), escala=1.12 - 0.12 * rebote(p),
+                      alfa=suave(p * 2.5))
+        elif e["tipo"] == "titulo":
+            pegar(pag, self.globos, W / 2, 470 - 25 * t + 12 * math.sin(t * 1.2), escala=1.0,
+                  alfa=suave(t / 0.8))
+            dibujar_fichas(pag, self.letras, self.tam, 1050, t, 0.3, 0.09)
+            if e.get("chico"):
+                self._texto_mano(pag, e["chico"], 1300, t, 1.3)
         else:
-            BW, BH = self.base.size
-            z = 1.03 + 0.09 * (p if self.zoom_in else 1 - p)
-            cw, ch = BW / z, BH / z
-            cx = BW / 2 + self.deriva * (p - 0.5) * 40
-            cx = max(cw / 2, min(BW - cw / 2, cx))
-            cy = BH / 2
-            box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
-            img = self.base.resize((W, H), Image.BICUBIC, box=box)
-            alfa = suave((t - 0.5) / 0.9)
-            capa = self.capa
-        if alfa > 0:
-            c = capa.copy()
-            c.putalpha(c.getchannel("A").point(lambda a: int(a * alfa)))
-            img.paste(c, (0, 0), c)
-        return img
+            pegar(pag, self.globos, W / 2, 500 + 10 * math.sin(t * 1.2), escala=0.8, alfa=suave(t / 0.8))
+            self._texto_mano(pag, e["num"], 880, t, 0.1, tam=96)
+            dibujar_fichas(pag, self.letras, self.tam, 1150, t, 0.45, 0.07)
+        # leve acercamiento de toda la pagina
+        z = 1 + 0.025 * (t / self.dur)
+        if z > 1.001:
+            cw, ch = W / z, H / z
+            pag = pag.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+        return pag.convert("RGB")
+
+    def _texto_mano(self, pag, texto, y, t, t0, tam=84):
+        a = suave((t - t0) / 0.8)
+        if a <= 0:
+            return
+        f = fuente("Caveat.ttf", tam, "Bold")
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        lineas, linea = [], ""
+        for p in texto.split():
+            prueba = (linea + " " + p).strip()
+            if d.textlength(prueba, font=f) > W - 160 and linea:
+                lineas.append(linea)
+                linea = p
+            else:
+                linea = prueba
+        lineas.append(linea)
+        for i, l in enumerate(lineas):
+            d.text((W / 2, y + i * tam * 1.1 + 15 * (1 - a)), l, font=f, fill=TINTA + (int(255 * a),), anchor="mm")
+        pag.alpha_composite(capa)
+
+
+def preparar_musica(total):
+    for nombre in ("musica.mp3", "musica.m4a", "musica.wav"):
+        if (BASE / nombre).exists():
+            return BASE / nombre, True
+    wav = BASE / "musica-vals.wav"
+    subprocess.run([sys.executable, str(BASE / "musica.py"), f"{total:.2f}", str(wav)], check=True)
+    return wav, False
 
 
 def main():
-    global FONDO
-    salida = sys.argv[1] if len(sys.argv) > 1 else str(BASE / "valentina-cap1-borrador.mp4")
-    FONDO = fondo_oscuro()
+    salida = sys.argv[1] if len(sys.argv) > 1 else str(BASE / "valentina-album.mp4")
     escenas = [Escena(e, i) for i, e in enumerate(ESCENAS)]
     inicios, t = [], 0.0
     for e in escenas:
         inicios.append(t)
-        t += e.dur - CROSS
-    total = t + CROSS
+        t += e.dur - TRANS
+    total = t + TRANS
     nframes = int(total * FPS)
+    musica, propia = preparar_musica(total)
 
+    entrada_audio = ["-i", str(musica)]
+    filtro = ["-af", f"afade=t=out:st={total - 4:.2f}:d=4"] if propia else []
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-         "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-         "-pix_fmt", "yuv420p", "-movflags", "+faststart", salida],
+         "-r", str(FPS), "-i", "-", *entrada_audio, "-map", "0:v", "-map", "1:a", *filtro,
+         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", salida],
         stdin=subprocess.PIPE,
     )
     negro = Image.new("RGB", (W, H), (0, 0, 0))
@@ -186,11 +446,18 @@ def main():
             if img is None:
                 img = fr
             else:
-                img = Image.blend(img, fr, suave((t - inicios[i]) / CROSS))
+                # pagina nueva entra deslizandose desde la derecha, con sombra sobre la anterior
+                p = suave((t - inicios[i]) / TRANS)
+                x = int(W * (1 - p))
+                sombra = Image.new("L", (W, H), 0)
+                g = np.clip(1 - (np.arange(W) - (x - 60)) / 60.0, 0, 1)
+                g = np.where(np.arange(W) < x - 60, 0, (1 - g) * 120 * (1 - p))
+                sombra = Image.fromarray(np.tile(g.astype("uint8"), (H, 1)))
+                img = Image.composite(Image.new("RGB", (W, H), (30, 20, 10)), img, sombra)
+                img.paste(fr.crop((0, 0, W - x, H)), (x, 0))
         if img is None:
             img = negro
-        # fundido a negro al inicio y final
-        f = min(1.0, t / 1.0, (total - t) / 1.5)
+        f = min(1.0, t / 0.6, (total - t) / 1.2)
         if f < 1:
             img = Image.blend(negro, img, max(0.0, f))
         ff.stdin.write(img.tobytes())
