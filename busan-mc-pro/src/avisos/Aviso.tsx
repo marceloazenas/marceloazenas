@@ -1,58 +1,58 @@
-// Avisos de días sin atención (fin de año). Formato feed 4:5 y vertical 9:16.
+// Comunicados institucionales de días sin atención. Formato feed 4:5 y vertical 9:16.
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
-import {MessageCircle, CalendarX2} from 'lucide-react';
-import {fontFamily, C, Escenario} from '../aprende/comun';
+import {MessageCircle} from 'lucide-react';
+import {loadFont} from '@remotion/google-fonts/Montserrat';
 
-export type AvisoP = {diaSemana: string; dia: string; mes: string; saludo: string; emoji: string; vuelta: string; alto: number};
+const {fontFamily} = loadFont('normal', {weights: ['400', '500', '600', '700', '800'], subsets: ['latin']});
+const C = {noche: '#0A1A4F', rey: '#1D3FA8', amarillo: '#FFC814', plata: '#C9D3EA', blanco: '#FFFFFF'};
 
-const Chispas: React.FC<{alto: number}> = ({alto}) => (
-  <svg width={1080} height={alto} style={{position: 'absolute'}}>
-    {Array.from({length: 26}).map((_, i) => {
-      const x = (i * 397) % 1080, y = (i * 211) % alto, r = 3 + (i % 4) * 2;
-      return <circle key={i} cx={x} cy={y} r={r} fill={i % 3 ? C.amarillo : C.blanco} opacity={0.25 + (i % 5) * 0.1} />;
-    })}
-  </svg>
-);
+export type AvisoP = {fecha: string; vuelta: string; saludo: string; alto: number};
 
-export const Aviso: React.FC<AvisoP> = ({diaSemana, dia, mes, saludo, emoji, vuelta, alto}) => {
-  const v = alto > 1500; // vertical
+export const Aviso: React.FC<AvisoP> = ({fecha, vuelta, saludo, alto}) => {
+  const v = alto > 1500;
+  const foto = v ? 720 : 470;
   return (
     <AbsoluteFill style={{background: C.noche, fontFamily}}>
-      <Escenario t={1} />
-      <Chispas alto={alto} />
-      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', gap: v ? 54 : 34, paddingTop: v ? 60 : 0}}>
-        <Img src={staticFile('marca/busan_logo_blanco.png')} style={{height: v ? 130 : 105, filter: 'drop-shadow(0 4px 14px rgba(0,0,0,.6))'}} />
-        <div style={{fontWeight: 900, fontSize: v ? 64 : 56, letterSpacing: 4, color: C.noche, background: C.amarillo, padding: '2px 32px', borderRadius: 14, textTransform: 'uppercase'}}>Aviso importante</div>
-        {/* Hoja de calendario */}
-        <div style={{width: v ? 520 : 440, borderRadius: 40, overflow: 'hidden', background: C.blanco, boxShadow: `0 30px 80px rgba(0,0,0,.55), 0 0 60px ${C.rey}88`, transform: 'rotate(-3deg)', position: 'relative'}}>
-          <div style={{background: C.rojo, color: C.blanco, textAlign: 'center', fontWeight: 900, fontSize: v ? 70 : 60, padding: '10px 0', letterSpacing: 6, textTransform: 'uppercase'}}>{mes}</div>
-          <div style={{textAlign: 'center', fontWeight: 900, fontSize: v ? 300 : 250, lineHeight: 1, color: C.noche, padding: '14px 0 0'}}>{dia}</div>
-          <div style={{textAlign: 'center', fontWeight: 800, fontSize: v ? 62 : 54, color: C.rey, paddingBottom: 22, textTransform: 'uppercase', letterSpacing: 3}}>{diaSemana}</div>
-          <div style={{position: 'absolute', right: 22, top: v ? 110 : 96, width: v ? 120 : 100, height: v ? 120 : 100, borderRadius: 999, background: C.rojo, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 6px 20px rgba(0,0,0,.35)'}}>
-            <CalendarX2 size={v ? 70 : 58} color={C.blanco} strokeWidth={2.4} />
-          </div>
+      {/* Foto del taller */}
+      <div style={{position: 'absolute', top: 0, left: 0, width: 1080, height: foto, overflow: 'hidden'}}>
+        <Img src={staticFile('fotos/fachada.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 60%', filter: 'saturate(0.85)'}} />
+        <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.noche}cc 0%, ${C.noche}66 40%, ${C.noche}aa 75%, ${C.noche} 100%)`}} />
+        <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: v ? 60 : 30}}>
+          <Img src={staticFile('marca/busan_logo_tagline_blanco.png')} style={{height: v ? 250 : 200, filter: 'drop-shadow(0 6px 20px rgba(0,0,0,.5))'}} />
+        </AbsoluteFill>
+      </div>
+      <div style={{position: 'absolute', top: foto, left: 0, width: 1080, height: 10, background: C.amarillo}} />
+
+      {/* Cuerpo del comunicado */}
+      <div style={{position: 'absolute', top: foto + (v ? 110 : 64), left: 110, right: 110, display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center'}}>
+        <div style={{fontWeight: 700, fontSize: v ? 36 : 30, letterSpacing: v ? 14 : 12, color: C.amarillo}}>COMUNICADO</div>
+        <div style={{marginTop: v ? 40 : 26, fontWeight: 800, fontSize: v ? 76 : 64, lineHeight: 1.1, color: C.blanco}}>{fecha}</div>
+        <div style={{marginTop: v ? 44 : 28, width: 120, height: 6, background: C.amarillo, borderRadius: 3}} />
+        <div style={{marginTop: v ? 44 : 28, fontWeight: 400, fontSize: v ? 40 : 33, lineHeight: 1.5, color: C.plata}}>
+          Informamos a nuestros clientes que en esta fecha <b style={{color: C.blanco, fontWeight: 700}}>no habrá atención</b> en nuestras instalaciones.
+          Reanudamos nuestras actividades el <b style={{color: C.blanco, fontWeight: 700}}>{vuelta}</b> en horario habitual.
         </div>
-        <div style={{textAlign: 'center', fontWeight: 900, fontSize: v ? 128 : 112, lineHeight: 0.98, color: C.blanco, textTransform: 'uppercase', textShadow: '0 8px 0 rgba(0,0,0,.45)'}}>
-          No<br /><span style={{color: C.amarillo}}>atenderemos</span>
+        <div style={{marginTop: v ? 44 : 26, fontWeight: 500, fontStyle: 'italic', fontSize: v ? 38 : 31, lineHeight: 1.4, color: C.blanco}}>
+          Agradecemos su comprensión y le deseamos {saludo}.
         </div>
-        <div style={{textAlign: 'center', fontWeight: 700, fontSize: v ? 52 : 44, color: C.plata, lineHeight: 1.2}}>
-          Volvemos a atenderte el<br /><span style={{color: C.blanco, fontWeight: 900}}>{vuelta}</span>
+      </div>
+
+      {/* Pie */}
+      <div style={{position: 'absolute', bottom: 0, left: 0, width: 1080, height: v ? 210 : 130, background: C.blanco, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 50}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 14}}>
+          <MessageCircle size={v ? 46 : 38} color={C.rey} strokeWidth={2.4} />
+          <div style={{fontWeight: 800, fontSize: v ? 42 : 34, color: C.noche}}>76029651</div>
         </div>
-        <div style={{display: 'flex', gap: 20, alignItems: 'center', flexDirection: v ? 'column' : 'row'}}>
-          <div style={{fontWeight: 900, fontSize: v ? 60 : 48, color: C.noche, background: C.amarillo, padding: '4px 30px', borderRadius: 16}}>{saludo} {emoji}</div>
-          <div style={{display: 'flex', alignItems: 'center', gap: 12, background: C.rey, padding: '8px 28px', borderRadius: 999, border: `3px solid ${C.amarillo}`}}>
-            <MessageCircle size={v ? 46 : 38} color={C.blanco} />
-            <div style={{fontSize: v ? 46 : 38, fontWeight: 900, color: C.blanco}}>WhatsApp 76029651</div>
-          </div>
-        </div>
-      </AbsoluteFill>
+        <div style={{width: 3, height: v ? 60 : 46, background: C.amarillo}} />
+        <div style={{fontWeight: 600, fontSize: v ? 34 : 28, color: C.noche, letterSpacing: 2}}>SANTA CRUZ · BOLIVIA</div>
+      </div>
     </AbsoluteFill>
   );
 };
 
-const D26 = {diaSemana: 'Sábado', dia: '26', mes: 'Diciembre', saludo: '¡Felices fiestas!', emoji: '🎄', vuelta: 'lunes 28 de diciembre'};
-const E02 = {diaSemana: 'Sábado', dia: '2', mes: 'Enero', saludo: '¡Feliz Año Nuevo!', emoji: '🎆', vuelta: 'lunes 4 de enero'};
+const D26 = {fecha: 'Sábado 26 de diciembre', vuelta: 'lunes 28 de diciembre', saludo: 'unas felices fiestas'};
+const E02 = {fecha: 'Sábado 2 de enero', vuelta: 'lunes 4 de enero', saludo: 'un próspero Año Nuevo'};
 export const AVISOS = [
   {id: 'Aviso-26dic-feed', p: {...D26, alto: 1350}}, {id: 'Aviso-26dic-vertical', p: {...D26, alto: 1920}},
   {id: 'Aviso-02ene-feed', p: {...E02, alto: 1350}}, {id: 'Aviso-02ene-vertical', p: {...E02, alto: 1920}},
