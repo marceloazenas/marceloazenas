@@ -9,6 +9,7 @@ import {v5} from './videos/v5';
 import {v6} from './videos/v6';
 import {Calentar, PortadaCalentar, DUR_A1} from './aprende/Calentar';
 import {Frenos, PortadaFrenos, DUR_A2} from './aprende/Frenos';
+import {Aviso, AVISOS} from './avisos/Aviso';
 
 const VIDEOS = [v1, v2, v3, v4, v5, v6];
 
@@ -24,5 +25,6 @@ export const Root: React.FC = () => (
     <Still id="Aprende1-portada" component={PortadaCalentar} width={1080} height={1920} />
     <Composition id="Aprende2" component={Frenos} durationInFrames={Math.ceil(DUR_A2 * 30)} fps={30} width={1080} height={1920} />
     <Still id="Aprende2-portada" component={PortadaFrenos} width={1080} height={1920} />
+    {AVISOS.map((a) => <Still key={a.id} id={a.id} component={Aviso} defaultProps={a.p} width={1080} height={a.p.alto} />)}
   </>
 );
