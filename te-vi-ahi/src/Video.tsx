@@ -99,7 +99,7 @@ const Tormenta: React.FC<{ t: number; f: number }> = ({ t, f }) => {
 };
 
 // =============== 3. Banco: "y estabas solo" -> "ese día no te di la espalda" ===============
-const Banco: React.FC<{ t: number; f: number }> = ({ t, f }) => {
+export const Banco: React.FC<{ t: number; f: number }> = ({ t, f }) => {
   const parpadeo = t > 12.3 && t < 13.3 ? (random(`fl${Math.floor(f / 2)}`) > 0.45 ? 1 : 0.15) : 1;
   const lampara = (t < 12.3 ? 1 : t < 13.3 ? parpadeo : lerp(t, [13.3, 13.5], [1, 0.12])) * 1;
   const calor = lerp(t, [14.3, 16.5], [0, 1]);
@@ -357,3 +357,26 @@ export const Reel: React.FC = () => {
 };
 
 export const DURACION_FRAMES = Math.round(DURACION * FPS);
+
+// =============== Portada ===============
+export const Portada: React.FC = () => {
+  const t = 18.2;
+  const f = Math.round(t * FPS);
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <AbsoluteFill style={{ transform: "translateY(360px) scale(1.42)", transformOrigin: "50% 50%" }}>
+        <Banco t={t} f={f} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,8,20,0.75) 0%, rgba(10,8,20,0.15) 38%, rgba(10,8,20,0) 55%)" }} />
+      <div style={{ position: "absolute", top: 250, width: W, textAlign: "center", color: "#fff" }}>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 46, letterSpacing: 4, color: "#ffe2a0",
+          textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>CUANDO ESTABAS SOLO...</div>
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 230, lineHeight: 1, marginTop: 20,
+          textShadow: "0 6px 40px rgba(0,0,0,0.65)" }}>Te vi ahí.</div>
+        <div style={{ width: 200, height: 3, background: "#ffd98a", margin: "34px auto 22px" }} />
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 54, opacity: 0.9,
+          textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>Misión Esperanza</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
