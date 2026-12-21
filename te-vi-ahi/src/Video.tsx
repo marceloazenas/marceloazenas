@@ -338,14 +338,18 @@ export const Reel: React.FC = () => {
       <div style={{ position: "absolute", top: 190, width: W, textAlign: "center", fontFamily: SERIF, fontStyle: "italic",
         fontWeight: 600, fontSize: 44, color: "#fff", letterSpacing: 1,
         opacity: 0.6 * lerp(t, [0.2, 0.8, 38.4, 39.0], [0, 1, 1, 0], false), textShadow: "0 2px 14px rgba(0,0,0,0.7)" }}>
-        Misión del roto
+        Misión Esperanza
       </div>
       {/* firma final */}
       <div style={{ position: "absolute", top: 1560, width: W, textAlign: "center", color: "#fff",
         opacity: Math.min(lerp(t, [41.2, 42.0], [0, 1]), lerp(t, [44.1, 45], [1, 0], false)) }}>
         <div style={{ width: lerp(t, [41.2, 42.2], [0, 220]), height: 3, background: "#ffd98a", margin: "0 auto 26px" }} />
         <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 92, textShadow: "0 4px 24px rgba(0,0,0,0.6)" }}>
-          Misión del roto
+          Misión Esperanza
+        </div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 44, marginTop: 14, letterSpacing: 1, color: "#ffe2a0",
+          textShadow: "0 3px 16px rgba(0,0,0,0.6)" }}>
+          @lamisiondelroto
         </div>
       </div>
     </AbsoluteFill>
