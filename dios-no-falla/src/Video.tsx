@@ -479,3 +479,24 @@ export const Reel: React.FC = () => {
 };
 
 export const DURACION_FRAMES = Math.round(DURACION * FPS);
+
+// =============== Portada ===============
+export const Portada: React.FC = () => {
+  const t = 35.4;
+  const f = Math.round(t * FPS);
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <S9Silencio t={t} f={f} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(20,10,20,0.82) 0%, rgba(20,10,20,0.55) 30%, rgba(20,10,20,0) 50%)" }} />
+      <div style={{ position: "absolute", top: 240, width: W, textAlign: "center", color: "#fff" }}>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 44, letterSpacing: 6, color: "#ffe2a0",
+          textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>ROMANOS 8:28</div>
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 150, lineHeight: 1.0, marginTop: 24,
+          textShadow: "0 6px 40px rgba(0,0,0,0.7)" }}>El tiempo de Dios<br />no falla.</div>
+        <div style={{ width: 200, height: 3, background: "#ffd98a", margin: "34px auto 22px" }} />
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 54, opacity: 0.92,
+          textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>Misión Esperanza</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
