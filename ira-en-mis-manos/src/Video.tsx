@@ -404,3 +404,24 @@ export const Reel: React.FC = () => {
 };
 
 export const DURACION_FRAMES = Math.round(DURACION * FPS);
+
+// =============== Portada ===============
+export const Portada: React.FC = () => {
+  const t = 8.45;
+  const f = Math.round(t * FPS);
+  return (
+    <AbsoluteFill style={{ background: "#0d0a18" }}>
+      <AbsoluteFill style={{ transform: "translateY(250px) scale(1.32)", transformOrigin: "50% 50%" }}>
+        <S2 t={t} f={f} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,6,16,0.9) 0%, rgba(10,6,16,0.6) 28%, rgba(10,6,16,0) 48%)" }} />
+      <div style={{ position: "absolute", top: 230, width: W, textAlign: "center", color: "#fff" }}>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 44, letterSpacing: 6, color: "#ffe2a0", textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>PARTE 1</div>
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 150, lineHeight: 1.0, marginTop: 20,
+          textShadow: "0 6px 40px rgba(0,0,0,0.7)" }}>Deja la ira<br />en mis manos.</div>
+        <div style={{ width: 200, height: 3, background: "#ffd98a", margin: "34px auto 22px" }} />
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 600, fontSize: 54, opacity: 0.92, textShadow: "0 3px 16px rgba(0,0,0,0.7)" }}>Misión Esperanza</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
