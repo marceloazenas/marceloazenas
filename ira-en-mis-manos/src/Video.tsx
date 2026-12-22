@@ -425,3 +425,5 @@ export const Portada: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+export { SANS, SERIF, mixC, Grande, Fondo, Halo, PP };
