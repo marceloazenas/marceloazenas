@@ -196,19 +196,19 @@ export const Cierre: React.FC<{t: number; fin: number}> = ({t, fin}) => {
 
 export const nrm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
 
-export const Cabecera: React.FC<{t: number; fin: number}> = ({t, fin}) => {
+export const Cabecera: React.FC<{t: number; fin: number; tag?: string}> = ({t, fin, tag = 'APRENDÉ CON BUSAN'}) => {
   const p = sp(t, 0.1, 14);
   const o = lin(t, fin - 0.2, fin, 1, 0);
   return (
     <div style={{position: 'absolute', top: 120, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, opacity: o, transform: `translateY(${(1 - p) * -80}px)`}}>
       <Img src={staticFile('marca/busan_logo_blanco.png')} style={{height: 82, filter: 'drop-shadow(0 4px 14px rgba(0,0,0,.7))'}} />
-      <div style={{fontFamily, fontWeight: 800, fontSize: 30, letterSpacing: 5, color: C.noche, background: C.amarillo, padding: '2px 18px', borderRadius: 8}}>APRENDÉ CON BUSAN</div>
+      <div style={{fontFamily, fontWeight: 800, fontSize: 30, letterSpacing: 5, color: C.noche, background: C.amarillo, padding: '2px 18px', borderRadius: 8}}>{tag}</div>
     </div>
   );
 };
 
 type Pal = {text: string; start: number; end: number}[];
-export const Subtitulos: React.FC<{t: number; pal: Pal; clave: string[]; fin: number}> = ({t, pal, clave, fin}) => {
+export const Subtitulos: React.FC<{t: number; pal: Pal; clave: string[]; fin: number; top?: number}> = ({t, pal, clave, fin, top = 300}) => {
   const grupos = React.useMemo(() => {
     const out: {w: string; s: number; k: boolean}[][] = [];
     let cur: {w: string; s: number; k: boolean}[] = [];
@@ -224,7 +224,7 @@ export const Subtitulos: React.FC<{t: number; pal: Pal; clave: string[]; fin: nu
   const g = grupos[i];
   const ent = sp(t, g[0].s - 0.08, 15);
   return (
-    <div style={{position: 'absolute', left: 70, right: 70, top: 300, height: 220, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignContent: 'center', gap: '6px 18px',
+    <div style={{position: 'absolute', left: 70, right: 70, top, height: 220, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignContent: 'center', gap: '6px 18px',
       fontFamily, fontWeight: 800, fontSize: 70, lineHeight: 1.15, transform: `translateY(${(1 - ent) * 20}px)`, opacity: Math.min(1, ent * 2)}}>
       {g.map((x, k) => {
         const dicha = t >= x.s - 0.03;
