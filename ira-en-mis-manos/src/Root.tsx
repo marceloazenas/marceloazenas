@@ -4,6 +4,7 @@ import { Reel, DURACION_FRAMES, FPS, Portada } from "./Video";
 import { Reel2, DURACION2, Portada2 } from "./Video2";
 import { Reel3, DURACION3, Portada3 } from "./Video3";
 import { Reel4, DURACION4, Portada4 } from "./Video4";
+import { Reel5, DURACION5, Portada5 } from "./Video5";
 
 export const Root: React.FC = () => (
   <>
@@ -15,5 +16,7 @@ export const Root: React.FC = () => (
     <Composition id="Reel3" component={Reel3} durationInFrames={Math.round(DURACION3 * FPS)} fps={FPS} width={1080} height={1920} />
     <Composition id="Portada4" component={Portada4} durationInFrames={1} fps={FPS} width={1080} height={1920} />
     <Composition id="Reel4" component={Reel4} durationInFrames={Math.round(DURACION4 * FPS)} fps={FPS} width={1080} height={1920} />
+    <Composition id="Portada5" component={Portada5} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+    <Composition id="Reel5" component={Reel5} durationInFrames={Math.round(DURACION5 * FPS)} fps={FPS} width={1080} height={1920} />
   </>
 );
