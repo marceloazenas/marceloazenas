@@ -34,9 +34,9 @@ const Precio: React.FC<{s: number}> = ({s}) => (
   </div>
 );
 
-const Lista: React.FC<{tam: number; gap: number}> = ({tam, gap}) => (
+const Lista: React.FC<{tam: number; gap: number; items?: string[][]}> = ({tam, gap, items = BENEF}) => (
   <div style={{display: 'flex', flexDirection: 'column', gap}}>
-    {BENEF.map(([a, b], i) => (
+    {items.map(([a, b], i) => (
       <div key={i} style={{display: 'flex', alignItems: 'center', gap: 16}}>
         <div style={{width: tam * 1.05, height: tam * 1.05, borderRadius: '50%', background: C.amarillo, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>
           <Check size={tam * 0.7} color={C.noche} strokeWidth={4} />
@@ -115,6 +115,67 @@ export const SeguroVertical: React.FC = () => (
     <Foto src="fotos/seguro/s3.jpg" w={420} h={320} pos="55% 50%" style={{position: 'absolute', top: 1060, left: 590, transform: 'rotate(-2deg)'}} />
     <div style={{position: 'absolute', top: 1450, left: 90}}><Lista tam={44} gap={14} /></div>
     <div style={{position: 'absolute', top: 1400, left: 700}}><Precio s={1} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
+
+// ---- Versión BYD SHARK ----
+const BENEF_SHARK = [
+  ['A medida', 'de tu Shark'],
+  ['Con el logo', 'SHARK grabado'],
+  ['Tuercas', 'de seguridad'],
+  ['Instalación', 'incluida'],
+];
+
+const TituloShark: React.FC<{s: number}> = ({s}) => (
+  <div style={{fontFamily: F, textAlign: 'center', lineHeight: 0.95}}>
+    <div style={{fontWeight: 800, fontSize: 70 * s, color: C.blanco}}>PROTEGÉ LA LLANTA DE AUXILIO</div>
+    <div style={{fontWeight: 900, fontSize: 124 * s, color: C.amarillo, textShadow: '0 8px 0 rgba(0,0,0,.3)'}}>DE TU BYD SHARK</div>
+  </div>
+);
+
+const Nota: React.FC<{style?: React.CSSProperties}> = ({style}) => (
+  <div style={{position: 'absolute', fontFamily: M, fontWeight: 500, fontSize: 18, color: C.blanco, background: 'rgba(5,13,46,.7)', padding: '3px 10px', borderRadius: 6, ...style}}>Imagen referencial</div>
+);
+
+export const SharkFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza />
+    <div style={{position: 'absolute', top: 165, left: 0, right: 0}}><TituloShark s={0.9} /></div>
+    <div style={{position: 'absolute', top: 375, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 29, color: C.plata}}>
+      Seguro antirrobo a medida · <b style={{color: C.blanco}}>hecho en nuestra tornería</b>
+    </div>
+    <Foto src="fotos/seguro/shark_auto.jpg" w={960} h={430} pos="60% 52%" style={{position: 'absolute', top: 435, left: 60}} />
+    <div style={{position: 'absolute', top: 895, left: 50, transform: 'rotate(-3deg)'}}>
+      <Foto src="fotos/seguro/s7_shark.jpg" w={430} h={270} pos="48% 50%" />
+      <Nota style={{right: 14, bottom: 12}} />
+    </div>
+    <div style={{position: 'absolute', top: 905, left: 525}}><Lista tam={40} gap={14} items={BENEF_SHARK} /></div>
+    <div style={{position: 'absolute', top: 640, left: 50}}><Precio s={0.76} /></div>
+    <Pie alto={120} />
+  </AbsoluteFill>
+);
+
+export const SharkVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza /></div>
+    <div style={{position: 'absolute', top: 285, left: 0, right: 0}}><TituloShark s={1.02} /></div>
+    <div style={{position: 'absolute', top: 535, left: 80, right: 80, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 34, lineHeight: 1.35, color: C.plata}}>
+      Seguro antirrobo para llanta de auxilio,<br /><b style={{color: C.blanco}}>hecho a medida en nuestra tornería</b>
+    </div>
+    <Foto src="fotos/seguro/shark_auto.jpg" w={960} h={560} pos="60% 52%" style={{position: 'absolute', top: 660, left: 60}} />
+    <div style={{position: 'absolute', top: 1170, left: 60, transform: 'rotate(-3deg)'}}>
+      <Foto src="fotos/seguro/s7_shark.jpg" w={470} h={300} pos="48% 50%" />
+      <Nota style={{right: 14, bottom: 12}} />
+    </div>
+    <div style={{position: 'absolute', top: 1180, left: 555, transform: 'rotate(3deg)'}}>
+      <Foto src="fotos/seguro/s6_byd_shark.jpg" w={465} h={300} pos="50% 42%" />
+      <Nota style={{right: 14, bottom: 12}} />
+    </div>
+    <div style={{position: 'absolute', top: 1530, left: 90}}><Lista tam={42} gap={12} items={BENEF_SHARK} /></div>
+    <div style={{position: 'absolute', top: 1505, left: 715}}><Precio s={0.92} /></div>
     <Pie alto={150} />
   </AbsoluteFill>
 );

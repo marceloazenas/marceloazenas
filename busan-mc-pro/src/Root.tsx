@@ -10,7 +10,7 @@ import {v6} from './videos/v6';
 import {Calentar, PortadaCalentar, DUR_A1} from './aprende/Calentar';
 import {Frenos, PortadaFrenos, DUR_A2} from './aprende/Frenos';
 import {Aviso, AVISOS} from './avisos/Aviso';
-import {SeguroFeed, SeguroVertical} from './avisos/Seguro';
+import {SeguroFeed, SeguroVertical, SharkFeed, SharkVertical} from './avisos/Seguro';
 import {Navidad, PortadaNavidad, DUR_N} from './navidad/Navidad';
 
 const VIDEOS = [v1, v2, v3, v4, v5, v6];
@@ -31,6 +31,8 @@ export const Root: React.FC = () => (
       <Still id="Navidad-portada" component={PortadaNavidad} width={1080} height={1920} />
       <Still id="Seguro-feed" component={SeguroFeed} width={1080} height={1350} />
       <Still id="Seguro-vertical" component={SeguroVertical} width={1080} height={1920} />
+      <Still id="Shark-feed" component={SharkFeed} width={1080} height={1350} />
+      <Still id="Shark-vertical" component={SharkVertical} width={1080} height={1920} />
       {AVISOS.map((a) => <Still key={a.id} id={a.id} component={Aviso} defaultProps={a.p} width={1080} height={a.p.alto} />)}
   </>
 );
