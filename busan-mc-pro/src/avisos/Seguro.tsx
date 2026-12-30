@@ -179,3 +179,62 @@ export const SharkVertical: React.FC = () => (
     <Pie alto={150} />
   </AbsoluteFill>
 );
+
+// ---- Versión "para cualquier marca" con la Shark como foto principal ----
+const BENEF_MARCAS = [
+  ['Para cualquier', 'marca y modelo'],
+  ['Con el logo', 'de tu marca'],
+  ['Tuercas', 'de seguridad'],
+  ['Instalación', 'incluida'],
+];
+
+const Galeria: React.FC<{w: number; h: number; gap: number}> = ({w, h, gap}) => {
+  const fotos: [string, string, boolean][] = [
+    ['fotos/seguro/s1.jpg', '50% 45%', false],
+    ['fotos/seguro/s7_shark.jpg', '48% 50%', true],
+    ['fotos/seguro/s3.jpg', '55% 50%', false],
+    ['fotos/seguro/s5.jpg', '45% 45%', false],
+  ];
+  return (
+    <div style={{display: 'flex', gap}}>
+      {fotos.map(([src, pos, ref], i) => (
+        <div key={i} style={{position: 'relative', transform: `rotate(${[-2, 2, -2, 2][i]}deg)`}}>
+          <Foto src={src} w={w} h={h} pos={pos} style={{borderWidth: 5, borderRadius: 20}} />
+          {ref && <Nota style={{left: 10, bottom: 10, fontSize: 15}} />}
+        </div>
+      ))}
+    </div>
+  );
+};
+
+export const MarcasFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza />
+    <div style={{position: 'absolute', top: 150, left: 0, right: 0}}><Titulo s={0.84} /></div>
+    <div style={{position: 'absolute', top: 350, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 29, color: C.plata}}>
+      Seguro antirrobo a medida <b style={{color: C.amarillo}}>para cualquier marca</b>
+    </div>
+    <Foto src="fotos/seguro/shark_auto.jpg" w={960} h={370} pos="60% 50%" style={{position: 'absolute', top: 408, left: 60}} />
+    <div style={{position: 'absolute', top: 800, left: 58}}><Galeria w={225} h={190} gap={20} /></div>
+    <div style={{position: 'absolute', top: 1022, left: 70}}><Lista tam={37} gap={10} items={BENEF_MARCAS} /></div>
+    <div style={{position: 'absolute', top: 990, left: 790}}><Precio s={0.74} /></div>
+    <Pie alto={110} />
+  </AbsoluteFill>
+);
+
+export const MarcasVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza /></div>
+    <div style={{position: 'absolute', top: 280, left: 0, right: 0}}><Titulo s={1.05} /></div>
+    <div style={{position: 'absolute', top: 535, left: 70, right: 70, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 34, lineHeight: 1.35, color: C.plata}}>
+      Seguro antirrobo a medida <b style={{color: C.amarillo}}>para cualquier marca</b>,<br /><b style={{color: C.blanco}}>hecho en nuestra tornería</b>
+    </div>
+    <Foto src="fotos/seguro/shark_auto.jpg" w={960} h={500} pos="60% 50%" style={{position: 'absolute', top: 650, left: 60}} />
+    <div style={{position: 'absolute', top: 1190, left: 58}}><Galeria w={225} h={250} gap={20} /></div>
+    <div style={{position: 'absolute', top: 1500, left: 80}}><Lista tam={42} gap={12} items={BENEF_MARCAS} /></div>
+    <div style={{position: 'absolute', top: 1480, left: 715}}><Precio s={0.92} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
