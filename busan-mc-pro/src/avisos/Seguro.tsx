@@ -1,0 +1,121 @@
+// Arte publicitario: seguro antirrobo para llanta de auxilio. Feed 4:5 y vertical 9:16.
+import React from 'react';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {MessageCircle, MapPin, Check, ShieldCheck} from 'lucide-react';
+import {loadFont} from '@remotion/google-fonts/BarlowCondensed';
+import {loadFont as loadM} from '@remotion/google-fonts/Montserrat';
+
+const {fontFamily: F} = loadFont('normal', {weights: ['600', '700', '800', '900'], subsets: ['latin']});
+const {fontFamily: M} = loadM('normal', {weights: ['500', '600', '700'], subsets: ['latin']});
+const C = {noche: '#0A1A4F', azul: '#1D3FA8', rey: '#2350D8', amarillo: '#FFC814', plata: '#C9D3EA', blanco: '#FFFFFF', oscuro: '#050D2E'};
+
+const BENEF = [
+  ['A medida', 'de tu camioneta'],
+  ['Con el logo', 'de tu marca'],
+  ['Tuercas', 'de seguridad'],
+  ['Instalación', 'incluida'],
+  ['Con factura', ''],
+];
+
+const Foto: React.FC<{src: string; w: number; h: number; pos?: string; style?: React.CSSProperties}> = ({src, w, h, pos = '50% 50%', style}) => (
+  <div style={{width: w, height: h, borderRadius: 26, overflow: 'hidden', border: `6px solid ${C.blanco}`, boxShadow: '0 24px 50px rgba(0,0,0,.55)', ...style}}>
+    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos}} />
+  </div>
+);
+
+const Precio: React.FC<{s: number}> = ({s}) => (
+  <div style={{width: 300 * s, height: 300 * s, borderRadius: '50%', background: C.amarillo, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
+    transform: 'rotate(-8deg)', boxShadow: `0 0 0 ${10 * s}px rgba(255,200,20,.25), 0 20px 40px rgba(0,0,0,.5)`, fontFamily: F, color: C.noche}}>
+    <div style={{fontWeight: 800, fontSize: 38 * s, letterSpacing: 3 * s, lineHeight: 1}}>SOLO</div>
+    <div style={{display: 'flex', alignItems: 'flex-start', lineHeight: 0.9}}>
+      <span style={{fontWeight: 800, fontSize: 46 * s, marginTop: 14 * s, marginRight: 6 * s}}>Bs</span>
+      <span style={{fontWeight: 900, fontSize: 112 * s}}>1.950</span>
+    </div>
+    <div style={{fontWeight: 700, fontSize: 26 * s, letterSpacing: 1, lineHeight: 1.1, textAlign: 'center'}}>instalado y<br />con factura</div>
+  </div>
+);
+
+const Lista: React.FC<{tam: number; gap: number}> = ({tam, gap}) => (
+  <div style={{display: 'flex', flexDirection: 'column', gap}}>
+    {BENEF.map(([a, b], i) => (
+      <div key={i} style={{display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{width: tam * 1.05, height: tam * 1.05, borderRadius: '50%', background: C.amarillo, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>
+          <Check size={tam * 0.7} color={C.noche} strokeWidth={4} />
+        </div>
+        <div style={{fontFamily: F, fontSize: tam, lineHeight: 1.05, color: C.blanco}}>
+          <span style={{fontWeight: 800}}>{a}</span> <span style={{fontWeight: 600, color: C.plata}}>{b}</span>
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+const Pie: React.FC<{alto: number}> = ({alto}) => (
+  <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: alto, background: C.blanco, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 44, fontFamily: M}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 12}}>
+      <div style={{width: 62, height: 62, borderRadius: '50%', background: '#25D366', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><MessageCircle size={38} color={C.blanco} /></div>
+      <div style={{fontWeight: 700, fontSize: 40, color: C.noche}}>76029651</div>
+    </div>
+    <div style={{width: 3, height: 54, background: C.plata}} />
+    <div style={{display: 'flex', alignItems: 'center', gap: 10}}>
+      <MapPin size={40} color={C.rey} />
+      <div style={{fontWeight: 600, fontSize: 28, color: C.noche, lineHeight: 1.2}}>7mo Anillo, casi Av. Alemana<br /><span style={{color: C.rey}}>Santa Cruz</span></div>
+    </div>
+  </div>
+);
+
+const Titulo: React.FC<{s: number}> = ({s}) => (
+  <div style={{fontFamily: F, textAlign: 'center', lineHeight: 0.95}}>
+    <div style={{fontWeight: 800, fontSize: 78 * s, color: C.blanco}}>¿TU LLANTA DE AUXILIO</div>
+    <div style={{fontWeight: 900, fontSize: 132 * s, color: C.amarillo, textShadow: '0 8px 0 rgba(0,0,0,.3)'}}>ESTÁ SEGURA?</div>
+  </div>
+);
+
+const Fondo: React.FC = () => (
+  <>
+    <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${C.azul} 0%, ${C.noche} 55%, ${C.oscuro} 100%)`}} />
+    <AbsoluteFill style={{opacity: 0.08, backgroundImage: `repeating-linear-gradient(135deg, ${C.blanco} 0 2px, transparent 2px 26px)`}} />
+  </>
+);
+
+const Cabeza: React.FC = () => (
+  <div style={{position: 'absolute', top: 44, left: 60, right: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+    <Img src={staticFile('marca/busan_logo_tagline_blanco.png')} style={{height: 96}} />
+    <div style={{display: 'flex', alignItems: 'center', gap: 10, border: `3px solid ${C.amarillo}`, borderRadius: 999, padding: '8px 22px', fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 2, color: C.amarillo}}>
+      <ShieldCheck size={32} color={C.amarillo} /> FABRICACIÓN PROPIA
+    </div>
+  </div>
+);
+
+export const SeguroFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza />
+    <div style={{position: 'absolute', top: 170, left: 0, right: 0}}><Titulo s={0.92} /></div>
+    <div style={{position: 'absolute', top: 395, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 29, color: C.plata}}>
+      Seguro antirrobo para llanta de auxilio · <b style={{color: C.blanco}}>hecho en nuestra tornería</b>
+    </div>
+    <Foto src="fotos/seguro/s1.jpg" w={430} h={560} pos="50% 45%" style={{position: 'absolute', top: 470, left: 60, transform: 'rotate(-3deg)'}} />
+    <Foto src="fotos/seguro/s3.jpg" w={330} h={250} pos="55% 50%" style={{position: 'absolute', top: 870, left: 300, transform: 'rotate(4deg)'}} />
+    <div style={{position: 'absolute', top: 500, left: 560}}><Lista tam={46} gap={20} /></div>
+    <div style={{position: 'absolute', top: 905, left: 720}}><Precio s={0.95} /></div>
+    <Pie alto={120} />
+  </AbsoluteFill>
+);
+
+export const SeguroVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza /></div>
+    <div style={{position: 'absolute', top: 290, left: 0, right: 0}}><Titulo s={1.1} /></div>
+    <div style={{position: 'absolute', top: 555, left: 80, right: 80, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 36, lineHeight: 1.35, color: C.plata}}>
+      Seguro antirrobo para llanta de auxilio,<br /><b style={{color: C.blanco}}>hecho a medida en nuestra tornería</b>
+    </div>
+    <Foto src="fotos/seguro/s1.jpg" w={520} h={700} pos="50% 45%" style={{position: 'absolute', top: 690, left: 70, transform: 'rotate(-3deg)'}} />
+    <Foto src="fotos/seguro/s5.jpg" w={420} h={320} pos="45% 45%" style={{position: 'absolute', top: 700, left: 600, transform: 'rotate(4deg)'}} />
+    <Foto src="fotos/seguro/s3.jpg" w={420} h={320} pos="55% 50%" style={{position: 'absolute', top: 1060, left: 590, transform: 'rotate(-2deg)'}} />
+    <div style={{position: 'absolute', top: 1450, left: 90}}><Lista tam={44} gap={14} /></div>
+    <div style={{position: 'absolute', top: 1400, left: 700}}><Precio s={1} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
