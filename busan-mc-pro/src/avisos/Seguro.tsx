@@ -14,7 +14,6 @@ const BENEF = [
   ['Con el logo', 'de tu marca'],
   ['Tuercas', 'de seguridad'],
   ['Instalación', 'incluida'],
-  ['Con factura', ''],
 ];
 
 const Foto: React.FC<{src: string; w: number; h: number; pos?: string; style?: React.CSSProperties}> = ({src, w, h, pos = '50% 50%', style}) => (
@@ -31,7 +30,7 @@ const Precio: React.FC<{s: number}> = ({s}) => (
       <span style={{fontWeight: 800, fontSize: 46 * s, marginTop: 14 * s, marginRight: 6 * s}}>Bs</span>
       <span style={{fontWeight: 900, fontSize: 112 * s}}>1.950</span>
     </div>
-    <div style={{fontWeight: 700, fontSize: 26 * s, letterSpacing: 1, lineHeight: 1.1, textAlign: 'center'}}>instalado y<br />con factura</div>
+    <div style={{fontWeight: 700, fontSize: 26 * s, letterSpacing: 1, lineHeight: 1.1, textAlign: 'center'}}>con instalación<br />incluida</div>
   </div>
 );
 
