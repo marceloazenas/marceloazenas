@@ -189,20 +189,28 @@ const BENEF_MARCAS = [
 ];
 
 const Galeria: React.FC<{w: number; h: number; gap: number}> = ({w, h, gap}) => {
-  const fotos: [string, string, boolean][] = [
-    ['fotos/seguro/s1.jpg', '50% 45%', false],
-    ['fotos/seguro/s7_shark.jpg', '48% 50%', true],
-    ['fotos/seguro/s3.jpg', '55% 50%', false],
-    ['fotos/seguro/s5.jpg', '45% 45%', false],
+  const fotos: [string, string, string | null, boolean][] = [
+    ['fotos/seguro/shark_antes.jpg', '50% 50%', 'SIN SEGURO', false],
+    ['fotos/seguro/shark_despues.jpg', '50% 50%', 'CON SEGURO', true],
+    ['fotos/seguro/s1.jpg', '50% 45%', null, false],
+    ['fotos/seguro/s3.jpg', '55% 50%', null, false],
   ];
   return (
     <div style={{display: 'flex', gap}}>
-      {fotos.map(([src, pos, ref], i) => (
+      {fotos.map(([src, pos, tag, ref], i) => (
         <div key={i} style={{position: 'relative', transform: `rotate(${[-2, 2, -2, 2][i]}deg)`}}>
           <Foto src={src} w={w} h={h} pos={pos} style={{borderWidth: 5, borderRadius: 20}} />
+          {tag && (
+            <div style={{position: 'absolute', top: -14, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap',
+              fontFamily: F, fontWeight: 800, fontSize: 24, letterSpacing: 1, padding: '3px 14px', borderRadius: 999,
+              background: i === 0 ? '#D93A3A' : C.amarillo, color: i === 0 ? C.blanco : C.noche, boxShadow: '0 4px 10px rgba(0,0,0,.35)'}}>{tag}</div>
+          )}
           {ref && <Nota style={{left: 10, bottom: 10, fontSize: 15}} />}
         </div>
       ))}
+      <div style={{position: 'absolute', left: w + gap / 2 - 22, top: h / 2 - 22, width: 44, height: 44, borderRadius: 22, background: C.amarillo,
+        color: C.noche, fontFamily: F, fontWeight: 900, fontSize: 32, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        boxShadow: '0 4px 10px rgba(0,0,0,.4)', zIndex: 5}}>➜</div>
     </div>
   );
 };
