@@ -384,3 +384,58 @@ export const ModelosVertical: React.FC = () => (
     <Pie alto={150} />
   </AbsoluteFill>
 );
+
+// ---- Hilux y BYD Shark con su seguro ----
+const Duo: React.FC<{x: number; y: number; auto: string; anchoAuto: number; foto: string; marca: string; modelo: string; d: number; referencial?: boolean}> = ({x, y, auto, anchoAuto, foto, marca, modelo, d, referencial}) => (
+  <div style={{position: 'absolute', left: x, top: y, width: 500, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <div style={{position: 'relative', width: anchoAuto, height: 300, display: 'flex', alignItems: 'flex-end'}}>
+      <div style={{position: 'absolute', left: '8%', right: '8%', bottom: -6, height: 40, borderRadius: '50%', background: 'rgba(0,0,0,.6)', filter: 'blur(10px)'}} />
+      <Img src={staticFile(auto)} style={{position: 'relative', width: '100%'}} />
+    </div>
+    <div style={{position: 'relative', marginTop: -40, width: d, height: d, borderRadius: '50%', overflow: 'hidden', border: `8px solid ${C.amarillo}`, boxShadow: `0 0 0 8px rgba(255,200,20,.2), 0 24px 50px rgba(0,0,0,.6)`, zIndex: 3}}>
+      <Img src={staticFile(foto)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      {referencial && <div style={{position: "absolute", left: 0, right: 0, bottom: d * 0.07, textAlign: 'center'}}><span style={{fontFamily: M, fontWeight: 500, fontSize: 16, color: C.blanco, background: 'rgba(5,13,46,.75)', padding: '2px 10px', borderRadius: 6}}>Imagen referencial</span></div>}
+    </div>
+    <div style={{marginTop: 18, fontFamily: F, textAlign: 'center', lineHeight: 1}}>
+      <div style={{fontWeight: 700, fontSize: 30, letterSpacing: 4, color: C.plata}}>{marca}</div>
+      <div style={{fontWeight: 900, fontSize: 62, color: C.blanco}}>{modelo}</div>
+    </div>
+  </div>
+);
+
+const TituloDuo: React.FC<{s: number}> = ({s}) => (
+  <div style={{fontFamily: F, textAlign: 'center', lineHeight: 0.95}}>
+    <div style={{fontWeight: 800, fontSize: 74 * s, color: C.blanco}}>TU SEGURO ANTIRROBO</div>
+    <div style={{fontWeight: 900, fontSize: 118 * s, color: C.amarillo, textShadow: '0 8px 0 rgba(0,0,0,.3)'}}>CON TU MARCA</div>
+  </div>
+);
+
+export const DuoFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza />
+    <div style={{position: 'absolute', top: 150, left: 0, right: 0}}><TituloDuo s={0.88} /></div>
+    <div style={{position: 'absolute', top: 345, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 29, color: C.plata}}>
+      Hecho a medida para tu llanta de auxilio · <b style={{color: C.blanco}}>en nuestra tornería</b>
+    </div>
+    <Duo x={30} y={370} auto="fotos/seguro2/hilux.png" anchoAuto={470} foto="fotos/seguro2/p_hilux_r.jpg" marca="TOYOTA" modelo="HILUX" d={330} />
+    <Duo x={550} y={370} auto="fotos/seguro2/shark.png" anchoAuto={490} foto="fotos/seguro2/p_shark.jpg" marca="BYD" modelo="SHARK" d={330} referencial />
+    <div style={{position: 'absolute', top: 1095, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}><Lista2 tam={40} /></div>
+    <Pie alto={110} />
+  </AbsoluteFill>
+);
+
+export const DuoVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza /></div>
+    <div style={{position: 'absolute', top: 280, left: 0, right: 0}}><TituloDuo s={1.05} /></div>
+    <div style={{position: 'absolute', top: 525, left: 60, right: 60, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 36, lineHeight: 1.35, color: C.plata}}>
+      Hecho a medida para tu llanta de auxilio,<br /><b style={{color: C.blanco}}>en nuestra tornería</b>
+    </div>
+    <Duo x={30} y={640} auto="fotos/seguro2/hilux.png" anchoAuto={500} foto="fotos/seguro2/p_hilux_r.jpg" marca="TOYOTA" modelo="HILUX" d={450} />
+    <Duo x={550} y={640} auto="fotos/seguro2/shark.png" anchoAuto={510} foto="fotos/seguro2/p_shark.jpg" marca="BYD" modelo="SHARK" d={450} referencial />
+    <div style={{position: 'absolute', top: 1530, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}><Lista2 tam={46} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
