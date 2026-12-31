@@ -11,7 +11,7 @@ import {Calentar, PortadaCalentar, DUR_A1} from './aprende/Calentar';
 import {Frenos, PortadaFrenos, DUR_A2} from './aprende/Frenos';
 import {Cargador, PortadaCargador, DUR_A3} from './aprende/Cargador';
 import {Aviso, AVISOS} from './avisos/Aviso';
-import {AnioNuevoFeed, AnioNuevoHistoria} from './avisos/AnioNuevo';
+import {AnioNuevoFeed, AnioNuevoHistoria, AnioNuevoVideo, DUR_AN} from './avisos/AnioNuevo';
 import {SeguroFeed, SeguroVertical, SharkFeed, SharkVertical, MarcasFeed, MarcasVertical, CargadorFeed, CargadorVertical, ModelosFeed, ModelosVertical, DuoFeed, DuoVertical} from './avisos/Seguro';
 import {Navidad, PortadaNavidad, DUR_N} from './navidad/Navidad';
 
@@ -45,6 +45,7 @@ export const Root: React.FC = () => (
       <Still id="Modelos-vertical" component={ModelosVertical} width={1080} height={1920} />
       <Still id="Duo-feed" component={DuoFeed} width={1080} height={1350} />
       <Still id="Duo-vertical" component={DuoVertical} width={1080} height={1920} />
+      <Composition id="AnioNuevo" component={AnioNuevoVideo} durationInFrames={Math.ceil(DUR_AN * 30)} fps={30} width={1080} height={1920} />
       <Still id="AnioNuevo-feed" component={AnioNuevoFeed} width={1080} height={1350} />
       <Still id="AnioNuevo-historia" component={AnioNuevoHistoria} width={1080} height={1920} />
       {AVISOS.map((a) => <Still key={a.id} id={a.id} component={Aviso} defaultProps={a.p} width={1080} height={a.p.alto} />)}
