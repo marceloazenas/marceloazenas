@@ -9,6 +9,7 @@ import {v5} from './videos/v5';
 import {v6} from './videos/v6';
 import {Calentar, PortadaCalentar, DUR_A1} from './aprende/Calentar';
 import {Frenos, PortadaFrenos, DUR_A2} from './aprende/Frenos';
+import {Cargador, PortadaCargador, DUR_A3} from './aprende/Cargador';
 import {Aviso, AVISOS} from './avisos/Aviso';
 import {SeguroFeed, SeguroVertical, SharkFeed, SharkVertical, MarcasFeed, MarcasVertical} from './avisos/Seguro';
 import {Navidad, PortadaNavidad, DUR_N} from './navidad/Navidad';
@@ -27,6 +28,8 @@ export const Root: React.FC = () => (
     <Still id="Aprende1-portada" component={PortadaCalentar} width={1080} height={1920} />
     <Composition id="Aprende2" component={Frenos} durationInFrames={Math.ceil(DUR_A2 * 30)} fps={30} width={1080} height={1920} />
     <Still id="Aprende2-portada" component={PortadaFrenos} width={1080} height={1920} />
+    <Composition id="Aprende3" component={Cargador} durationInFrames={Math.ceil(DUR_A3 * 30)} fps={30} width={1080} height={1920} />
+    <Still id="Aprende3-portada" component={PortadaCargador} width={1080} height={1920} />
     <Composition id="Navidad" component={Navidad} durationInFrames={Math.ceil(DUR_N * 30)} fps={30} width={1080} height={1920} />
       <Still id="Navidad-portada" component={PortadaNavidad} width={1080} height={1920} />
       <Still id="Seguro-feed" component={SeguroFeed} width={1080} height={1350} />
