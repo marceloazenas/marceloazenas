@@ -22,15 +22,13 @@ const Foto: React.FC<{src: string; w: number; h: number; pos?: string; style?: R
   </div>
 );
 
+// Sello sin precio
 const Precio: React.FC<{s: number}> = ({s}) => (
   <div style={{width: 300 * s, height: 300 * s, borderRadius: '50%', background: C.amarillo, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-    transform: 'rotate(-8deg)', boxShadow: `0 0 0 ${10 * s}px rgba(255,200,20,.25), 0 20px 40px rgba(0,0,0,.5)`, fontFamily: F, color: C.noche}}>
-    <div style={{fontWeight: 800, fontSize: 38 * s, letterSpacing: 3 * s, lineHeight: 1}}>SOLO</div>
-    <div style={{display: 'flex', alignItems: 'flex-start', lineHeight: 0.9}}>
-      <span style={{fontWeight: 800, fontSize: 46 * s, marginTop: 14 * s, marginRight: 6 * s}}>Bs</span>
-      <span style={{fontWeight: 900, fontSize: 112 * s}}>1.950</span>
-    </div>
-    <div style={{fontWeight: 700, fontSize: 26 * s, letterSpacing: 1, lineHeight: 1.1, textAlign: 'center'}}>con instalación<br />incluida</div>
+    transform: 'rotate(-8deg)', boxShadow: `0 0 0 ${10 * s}px rgba(255,200,20,.25), 0 20px 40px rgba(0,0,0,.5)`, fontFamily: F, color: C.noche, textAlign: 'center'}}>
+    <div style={{fontWeight: 800, fontSize: 40 * s, letterSpacing: 3 * s, lineHeight: 1}}>HECHO</div>
+    <div style={{fontWeight: 900, fontSize: 82 * s, lineHeight: 0.95}}>A MEDIDA</div>
+    <div style={{fontWeight: 700, fontSize: 28 * s, letterSpacing: 1, lineHeight: 1.1, marginTop: 6 * s}}>instalación<br />incluida</div>
   </div>
 );
 
@@ -301,6 +299,88 @@ export const CargadorVertical: React.FC = () => (
     <Foto src="fotos/ev/e2.jpg" w={420} h={320} pos="50% 55%" style={{position: 'absolute', top: 1060, left: 590, transform: 'rotate(-2deg)'}} />
     <div style={{position: 'absolute', top: 1440, left: 90}}><Lista tam={42} gap={10} items={BENEF_EV} /></div>
     <div style={{position: 'absolute', top: 1420, left: 700}}><Sello7 s={1} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
+
+// ---- Versión con modelos de camionetas ----
+const BENEF_MOD = [['Cualquier', 'marca y modelo'], ['Logo de tu', 'marca grabado'], ['Tuercas', 'de seguridad'], ['Instalación', 'incluida']];
+
+const Camionetas: React.FC<{w: number}> = ({w}) => {
+  const k = w / 1080;
+  const Cam: React.FC<{src: string; x: number; y: number; ancho: number; z: number}> = ({src, x, y, ancho, z}) => (
+    <div style={{position: 'absolute', left: x * k, top: y * k, width: ancho * k, zIndex: z}}>
+      <div style={{position: 'absolute', left: '8%', right: '8%', bottom: -6 * k, height: 40 * k, borderRadius: '50%', background: 'rgba(0,0,0,.55)', filter: `blur(${10 * k}px)`}} />
+      <Img src={staticFile(src)} style={{position: 'relative', width: '100%'}} />
+    </div>
+  );
+  return (
+    <div style={{position: 'relative', width: w, height: 440 * k}}>
+      <div style={{position: 'absolute', left: 140 * k, right: 140 * k, top: 120 * k, height: 260 * k, borderRadius: '50%', background: `radial-gradient(ellipse, ${C.rey}cc 0%, transparent 70%)`}} />
+      <Cam src="fotos/seguro2/frontier.png" x={10} y={30} ancho={390} z={1} />
+      <Cam src="fotos/seguro2/hilux.png" x={690} y={20} ancho={380} z={1} />
+      <Cam src="fotos/seguro2/l200.png" x={330} y={0} ancho={420} z={1} />
+      <Cam src="fotos/seguro2/shark.png" x={0} y={150} ancho={560} z={2} />
+      <Cam src="fotos/seguro2/ranger.png" x={520} y={130} ancho={560} z={2} />
+    </div>
+  );
+};
+
+const Marcas: React.FC<{tam: number}> = ({tam}) => (
+  <div style={{display: 'flex', justifyContent: 'center', gap: 12, fontFamily: F, fontWeight: 800, fontSize: tam, color: C.blanco}}>
+    {['TOYOTA', 'NISSAN', 'FORD', 'BYD', 'MITSUBISHI', 'Y MÁS'].map((m, i) => (
+      <div key={m} style={{padding: '2px 16px', borderRadius: 999, border: `2px solid ${i === 5 ? C.amarillo : C.plata}`, color: i === 5 ? C.amarillo : C.blanco, letterSpacing: 1}}>{m}</div>
+    ))}
+  </div>
+);
+
+const Productos: React.FC<{lado: number; alto: number; gap: number}> = ({lado, alto, gap}) => (
+  <div style={{display: 'flex', justifyContent: 'center', gap}}>
+    {[['p_set.jpg', '50% 50%'], ['p_ranger.jpg', '50% 50%'], ['p_frontier1.jpg', '50% 50%'], ['p_frontier2.jpg', '40% 40%']].map(([f, pos], i) => (
+      <Foto key={f} src={`fotos/seguro2/${f}`} w={lado} h={alto} pos={pos} style={{transform: `rotate(${[-2, 2, -2, 2][i]}deg)`, borderWidth: 5}} />
+    ))}
+  </div>
+);
+
+const Lista2: React.FC<{tam: number}> = ({tam}) => (
+  <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: `${tam * 0.35}px ${tam}px`}}>
+    {BENEF_MOD.map(([a, b]) => (
+      <div key={a} style={{display: 'flex', alignItems: 'center', gap: 12}}>
+        <div style={{width: tam, height: tam, borderRadius: '50%', background: C.amarillo, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}><Check size={tam * 0.68} color={C.noche} strokeWidth={4} /></div>
+        <div style={{fontFamily: F, fontSize: tam, lineHeight: 1, color: C.blanco, whiteSpace: 'nowrap'}}><b style={{fontWeight: 800}}>{a}</b> <span style={{fontWeight: 600, color: C.plata}}>{b}</span></div>
+      </div>
+    ))}
+  </div>
+);
+
+export const ModelosFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza />
+    <div style={{position: 'absolute', top: 150, left: 0, right: 0}}><Titulo s={0.82} /></div>
+    <div style={{position: 'absolute', top: 345, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 30, color: C.plata}}>
+      Seguro antirrobo <b style={{color: C.amarillo}}>a medida para tu camioneta</b>
+    </div>
+    <div style={{position: 'absolute', top: 395, left: 0}}><Camionetas w={1080} /></div>
+    <div style={{position: 'absolute', top: 838, left: 0, right: 0}}><Marcas tam={26} /></div>
+    <div style={{position: 'absolute', top: 895, left: 0, right: 0}}><Productos lado={228} alto={200} gap={22} /></div>
+    <div style={{position: 'absolute', top: 1120, left: 110}}><Lista2 tam={40} /></div>
+    <Pie alto={110} />
+  </AbsoluteFill>
+);
+
+export const ModelosVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza /></div>
+    <div style={{position: 'absolute', top: 280, left: 0, right: 0}}><Titulo s={1.05} /></div>
+    <div style={{position: 'absolute', top: 540, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 38, color: C.plata}}>
+      Seguro antirrobo <b style={{color: C.amarillo}}>a medida para tu camioneta</b>
+    </div>
+    <div style={{position: 'absolute', top: 620, left: 0}}><Camionetas w={1080} /></div>
+    <div style={{position: 'absolute', top: 1080, left: 0, right: 0}}><Marcas tam={30} /></div>
+    <div style={{position: 'absolute', top: 1160, left: 0, right: 0}}><Productos lado={228} alto={320} gap={22} /></div>
+    <div style={{position: 'absolute', top: 1560, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}><Lista2 tam={46} /></div>
     <Pie alto={150} />
   </AbsoluteFill>
 );
