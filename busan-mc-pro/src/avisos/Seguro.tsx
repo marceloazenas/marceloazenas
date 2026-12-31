@@ -1,7 +1,7 @@
 // Arte publicitario: seguro antirrobo para llanta de auxilio. Feed 4:5 y vertical 9:16.
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
-import {MessageCircle, MapPin, Check, ShieldCheck} from 'lucide-react';
+import {MessageCircle, MapPin, Check, ShieldCheck, Zap} from 'lucide-react';
 import {loadFont} from '@remotion/google-fonts/BarlowCondensed';
 import {loadFont as loadM} from '@remotion/google-fonts/Montserrat';
 
@@ -77,11 +77,11 @@ const Fondo: React.FC = () => (
   </>
 );
 
-const Cabeza: React.FC = () => (
+const Cabeza: React.FC<{pill?: string; Ic?: React.FC<any>}> = ({pill = 'FABRICACIÓN PROPIA', Ic = ShieldCheck}) => (
   <div style={{position: 'absolute', top: 44, left: 60, right: 60, display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
     <Img src={staticFile('marca/busan_logo_tagline_blanco.png')} style={{height: 96}} />
     <div style={{display: 'flex', alignItems: 'center', gap: 10, border: `3px solid ${C.amarillo}`, borderRadius: 999, padding: '8px 22px', fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 2, color: C.amarillo}}>
-      <ShieldCheck size={32} color={C.amarillo} /> FABRICACIÓN PROPIA
+      <Ic size={32} color={C.amarillo} /> {pill}
     </div>
   </div>
 );
@@ -243,6 +243,64 @@ export const MarcasVertical: React.FC = () => (
     <div style={{position: 'absolute', top: 1190, left: 58}}><Galeria w={225} h={250} gap={20} /></div>
     <div style={{position: 'absolute', top: 1500, left: 80}}><Lista tam={42} gap={12} items={BENEF_MARCAS} /></div>
     <div style={{position: 'absolute', top: 1480, left: 715}}><Precio s={0.92} /></div>
+    <Pie alto={150} />
+  </AbsoluteFill>
+);
+
+// ---- Instalación de cargadores para autos eléctricos ----
+const BENEF_EV = [
+  ['Circuito', 'exclusivo'],
+  ['Protecciones', 'eléctricas'],
+  ['Puesta', 'a tierra'],
+  ['Cable', 'a la medida'],
+  ['Norma', 'NB 777'],
+];
+
+const TituloEV: React.FC<{s: number}> = ({s}) => (
+  <div style={{fontFamily: F, textAlign: 'center', lineHeight: 0.95}}>
+    <div style={{fontWeight: 800, fontSize: 76 * s, color: C.blanco}}>CARGÁ TU AUTO ELÉCTRICO</div>
+    <div style={{fontWeight: 900, fontSize: 132 * s, color: C.amarillo, textShadow: '0 8px 0 rgba(0,0,0,.3)'}}>EN CASA, SEGURO</div>
+  </div>
+);
+
+const Sello7: React.FC<{s: number}> = ({s}) => (
+  <div style={{width: 300 * s, height: 300 * s, borderRadius: '50%', background: C.amarillo, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
+    transform: 'rotate(-8deg)', boxShadow: `0 0 0 ${10 * s}px rgba(255,200,20,.25), 0 20px 40px rgba(0,0,0,.5)`, fontFamily: F, color: C.noche}}>
+    <Zap size={54 * s} color={C.noche} fill={C.noche} />
+    <div style={{fontWeight: 900, fontSize: 104 * s, lineHeight: 0.9}}>7 kW</div>
+    <div style={{fontWeight: 700, fontSize: 28 * s, lineHeight: 1.1, textAlign: 'center'}}>carga completa<br />en unas 6 horas</div>
+  </div>
+);
+
+export const CargadorFeed: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <Cabeza pill="INSTALACIÓN PROFESIONAL" Ic={Zap} />
+    <div style={{position: 'absolute', top: 165, left: 0, right: 0}}><TituloEV s={0.9} /></div>
+    <div style={{position: 'absolute', top: 385, left: 0, right: 0, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 29, color: C.plata}}>
+      Instalamos tu cargador de pared <b style={{color: C.blanco}}>con todas las protecciones</b>
+    </div>
+    <Foto src="fotos/ev/e6.jpg" w={470} h={560} pos="55% 45%" style={{position: 'absolute', top: 460, left: 60, transform: 'rotate(-3deg)'}} />
+    <Foto src="fotos/ev/e12.jpg" w={320} h={270} pos="45% 45%" style={{position: 'absolute', top: 880, left: 330, transform: 'rotate(4deg)'}} />
+    <div style={{position: 'absolute', top: 490, left: 600}}><Lista tam={46} gap={16} items={BENEF_EV} /></div>
+    <div style={{position: 'absolute', top: 890, left: 720}}><Sello7 s={0.92} /></div>
+    <Pie alto={120} />
+  </AbsoluteFill>
+);
+
+export const CargadorVertical: React.FC = () => (
+  <AbsoluteFill style={{background: C.noche}}>
+    <Fondo />
+    <div style={{position: 'absolute', top: 100, left: 0, right: 0}}><Cabeza pill="INSTALACIÓN PROFESIONAL" Ic={Zap} /></div>
+    <div style={{position: 'absolute', top: 290, left: 0, right: 0}}><TituloEV s={1.05} /></div>
+    <div style={{position: 'absolute', top: 545, left: 80, right: 80, textAlign: 'center', fontFamily: M, fontWeight: 600, fontSize: 36, lineHeight: 1.35, color: C.plata}}>
+      Instalamos el cargador de tu auto eléctrico<br /><b style={{color: C.blanco}}>con todas las protecciones</b>
+    </div>
+    <Foto src="fotos/ev/e6.jpg" w={520} h={700} pos="55% 45%" style={{position: 'absolute', top: 690, left: 70, transform: 'rotate(-3deg)'}} />
+    <Foto src="fotos/ev/e12.jpg" w={420} h={320} pos="45% 45%" style={{position: 'absolute', top: 700, left: 600, transform: 'rotate(4deg)'}} />
+    <Foto src="fotos/ev/e2.jpg" w={420} h={320} pos="50% 55%" style={{position: 'absolute', top: 1060, left: 590, transform: 'rotate(-2deg)'}} />
+    <div style={{position: 'absolute', top: 1440, left: 90}}><Lista tam={42} gap={10} items={BENEF_EV} /></div>
+    <div style={{position: 'absolute', top: 1420, left: 700}}><Sello7 s={1} /></div>
     <Pie alto={150} />
   </AbsoluteFill>
 );
